@@ -101,7 +101,7 @@ If one day is too much, do ICT in the morning and Programming in the evening.
 | 8 | **Midterm revision and midterm test** | Practice paper and midterm (theory + coding) | **Ready** |
 | 9 | Lists (Python's arrays): index, loop, `append`, `len`, `sum`, `min`, `max` | Class marks analyser | **Ready** |
 | 10 | Strings in depth: index, slice, methods, loops over text | A message encoder (Caesar cipher) | **Ready** |
-| 11 | Searching and sorting: linear search, binary search, selection and bubble sort | Sort Uncle's products by hand and by code | Coming |
+| 11 | Searching and sorting: linear search, binary search, selection and bubble sort | Sort Uncle's products by hand and by code | **Ready** |
 | 12 | Tuples, dictionaries, and 2D lists | Shop stock manager | Coming |
 | 13 | Files: read and write text and CSV; save your code on GitHub | Save and load the stock manager | Coming |
 | 14 | Errors and exceptions; testing with `assert`; clean code style | Make your programs crash-proof | Coming |
