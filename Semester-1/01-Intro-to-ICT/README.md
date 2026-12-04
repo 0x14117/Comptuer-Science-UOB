@@ -84,7 +84,7 @@ Answers for quizzes and exercises are in a separate `Answers.md` file in each we
 | 9 | Spreadsheets 1: cells, rows, columns, formulas, SUM, AVERAGE | Household budget sheet | **Ready** |
 | 10 | Spreadsheets 2: MAX, MIN, IF, sorting, charts | Class marks sheet with grades and a chart | **Ready** |
 | 11 | Presentations: slides, design rules, speaking | 5-slide talk "My Village", the traders' talk | **Ready** |
-| 12 | Networks and the internet: LAN, WAN, IP address, web, browsers, search skills | Search challenges; check your IP address | Coming |
+| 12 | Networks and the internet: LAN, WAN, IP address, web, browsers, search skills | Search challenges; check your IP address | **Ready** |
 | 13 | Email and cloud: Gmail, attachments, Google Drive, polite emails; GitHub account | Send a formal email with a file | Coming |
 | 14 | Safety and security: passwords, viruses, phishing, backups | Make a safety checklist; set up 2-step login | Coming |
 | 15 | Computers and society: ethics, copyright, AI, cloud, IoT, careers in IT | Research a computer job and present it | Coming |
