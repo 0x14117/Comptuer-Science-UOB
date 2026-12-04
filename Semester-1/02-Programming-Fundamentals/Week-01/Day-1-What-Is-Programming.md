@@ -127,7 +127,7 @@ Then read it to someone at home and ask them to find a **missing** or **unclear*
 
 ### Why we need a special language
 
-Inside, a computer only understands **machine code** **[N4]**: long patterns of 0s and 1s (remember binary in ICT?). Writing that by hand would be terrible:
+Inside, a computer only understands **machine code** **[N4]**: long patterns of 0s and 1s, called **binary** (you'll learn binary properly in ICT Weeks 4 and 5). Writing that by hand would be terrible:
 
 ```
 10110000 01100001
@@ -210,7 +210,7 @@ Type each line in the Shell and press Enter:
 2 ** 8
 ```
 
-Results: `5`, `70`, `25.0`, `256`. (`**` means "to the power of". 2⁸ = 256: the number of patterns in a byte, from ICT!)
+Results: `5`, `70`, `25.0`, `256`. (`**` means "to the power of". 2⁸ = 256. In ICT Week 4 you'll find out why this number is so important.)
 
 ### 3. A real program in the editor
 
@@ -228,7 +228,7 @@ print("Today I wrote my first program.")
 
 (Of course, write **your** name and village.)
 
-3. **Save:** **File → Save** (or **Ctrl + S**). Go to your `BSCS\Semester-1\Programming` folder (from ICT Lab 1). Make a new folder `Week-01`. Save as `hello.py`. (**.py** is the extension for Python files.)
+3. **Save:** **File → Save** (or **Ctrl + S**). Go to **Documents**, then `BSCS\Semester-1\Programming`. (You make these folders in ICT Lab 1, on Day 3 of this week. If you haven't yet, use the **New folder** button in the Save window to make them now: `BSCS`, inside it `Semester-1`, inside that `Programming`.) Make a new folder `Week-01`. Save as `hello.py`. (**.py** is the extension for Python files.)
 4. **Run:** click the green ▶️ or press **F5**.
 5. Look at the **Shell**: your four lines appear, in order, top to bottom.
 
@@ -324,7 +324,7 @@ It's telling you: "This text started with `"` but never ended." Python stopped a
 
 - **ICT Week 1:** IPO and Baba's bag of stones: the same story, now as an algorithm.
 - **ICT Week 3:** installing software safely, from the official website.
-- **ICT Week 4:** machine code is binary; `2 ** 8` = 256.
+- **ICT Weeks 4 and 5 (coming soon):** bits, bytes and binary; you'll meet `2 ** 8` = 256 again there.
 - **Tomorrow:** more `print`, comments, and errors.
 - **Week 3:** algorithms, pseudocode and flowcharts in detail.
 - **Weeks 4 and 5:** the **if** and the **repeat** from Baba's algorithm.
