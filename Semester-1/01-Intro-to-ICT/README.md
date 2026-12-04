@@ -76,7 +76,7 @@ Answers for quizzes and exercises are in a separate `Answers.md` file in each we
 | 1 | Meet the computer: what a computer is, input, process, output; mouse and keyboard | Windows desktop, Notepad, your first folder | **Ready** |
 | 2 | Hardware: CPU, RAM, ROM, storage, input and output devices | Find your CPU, RAM and storage with Settings and Task Manager | **Ready** |
 | 3 | Software: operating system, application software, files and folders | File Explorer mastery, install Notepad++, messy folder challenge | **Ready** |
-| 4 | Data: bits, bytes, KB, MB, GB; how text and pictures are stored | Check file sizes; storage space on a USB | Coming |
+| 4 | Data: bits, bytes, KB, MB, GB; how text and pictures are stored | Measure letters, pixels and sounds; make an 8 × 8 picture; secret codes | **Ready** |
 | 5 | Number systems: binary, octal, hexadecimal conversions | Windows Calculator "Programmer" mode | Coming |
 | 6 | Word processing 1: typing, fonts, paragraphs, saving | Write a one-page story about Buner | Coming |
 | 7 | Word processing 2: tables, pictures, page layout, printing to PDF | Make your CV and an application letter | Coming |
