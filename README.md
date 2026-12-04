@@ -22,7 +22,7 @@ Welcome, my friend. This is **your** course. Four years of Computer Science, one
 
 | # | Subject | Status |
 |---|---|---|
-| 1 | [CS1316 Introduction to ICT](Semester-1/01-Intro-to-ICT/) | Weeks 1 to 5 ready |
+| 1 | [CS1316 Introduction to ICT](Semester-1/01-Intro-to-ICT/) | Weeks 1 to 6 ready |
 | 2 | CS1101 Programming Fundamentals | Coming next |
 | 3 | MTH1212 Calculus and Analytical Geometry | Coming |
 | 4 | ST1213 Probability and Statistics | Coming |
