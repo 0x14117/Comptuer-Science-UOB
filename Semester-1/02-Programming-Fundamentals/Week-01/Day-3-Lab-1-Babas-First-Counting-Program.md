@@ -206,7 +206,7 @@ Output:
 Animals in each of 3 fields: 15.0
 ```
 
-Another `.0`! In Python, **division with `/` always gives a decimal number**, even when it divides exactly. 45 ÷ 3 = `15.0`. That's normal. (Next week you'll meet `//`, which divides and keeps a whole number.)
+Another `.0`! In Python, **division with `/` always gives a decimal number**, even when it divides exactly. 45 ÷ 3 = `15.0`. That's normal. (In Week 3 you'll meet `//`, which divides and keeps a whole number.)
 
 ---
 
