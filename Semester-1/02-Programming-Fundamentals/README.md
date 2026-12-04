@@ -96,7 +96,7 @@ If one day is too much, do ICT in the morning and Programming in the evening.
 | 3 | Operators and expressions; algorithms, pseudocode and flowcharts | Plan first, code second: the tea stall | **Ready** |
 | 4 | Decisions: `if`, `elif`, `else`; comparison and logical operators | Grade calculator and a simple quiz game | **Ready** |
 | 5 | Loops 1: `while`; counters and totals; input checking | Baba's sheep counter, version 2 | **Ready** |
-| 6 | Loops 2: `for` and `range`; nested loops; `break`, `continue`; debugging in Thonny | Times tables and patterns | Coming |
+| 6 | Loops 2: `for` and `range`; nested loops; `break`, `continue`; debugging in Thonny | Times tables and patterns | **Ready** |
 | 7 | Functions: `def`, parameters, `return`, scope | A toolbox of useful functions | Coming |
 | 8 | **Midterm revision and midterm test** | Practice paper and midterm (theory + coding) | Coming |
 | 9 | Lists (Python's arrays): index, loop, `append`, `len`, `sum`, `min`, `max` | Class marks analyser | Coming |
