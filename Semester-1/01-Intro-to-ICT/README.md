@@ -88,7 +88,7 @@ Answers for quizzes and exercises are in a separate `Answers.md` file in each we
 | 13 | Email and cloud: Gmail, attachments, Google Drive, polite emails; GitHub account | Send a formal email with a file; share a sheet; first GitHub repo | **Ready** |
 | 14 | Safety and security: passwords, viruses, phishing, backups | Make a safety checklist; set up 2-step login | **Ready** |
 | 15 | Computers and society: ethics, copyright, AI, cloud, IoT, careers in IT | Research a computer job and present it | **Ready** |
-| 16 | **Final project and final revision test** | Final practical project | Coming |
+| 16 | **Final project and final revision test** | Final practical project: the computer corner | **Ready** |
 
 ---
 
