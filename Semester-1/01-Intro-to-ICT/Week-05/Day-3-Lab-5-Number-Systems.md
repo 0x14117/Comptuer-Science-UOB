@@ -48,6 +48,8 @@ Zarak felt a little embarrassed. Then Uncle said, "In my whole life, the best pr
 
 ## Part A: Meet Programmer mode properly
 
+Programmer mode **[N1]** is your checking tool for this whole week.
+
 1. Open **Calculator** → **☰** → **Programmer**.
 2. On the left you see four lines:
    - **HEX** (hexadecimal)
@@ -112,7 +114,7 @@ DEC   BIN     OCT   HEX
 
 3. Fill all 32 rows. Do them **from your head** where you can, and use Calculator only to check.
 4. Save as `number-chart.txt` in `ICT\Week-05`.
-5. **Look for patterns** and write 3 of them at the bottom of the file. (Example: "Every odd number ends in 1 in binary." Can you find others?)
+5. **Look for patterns** **[N2]** and write 3 of them at the bottom of the file. (Example: "Every odd number ends in 1 in binary." Can you find others?)
 
 This chart is a great revision sheet. Print it or copy it into the back of your notebook.
 

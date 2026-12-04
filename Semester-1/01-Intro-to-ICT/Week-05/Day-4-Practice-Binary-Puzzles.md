@@ -25,11 +25,11 @@ Zarak laughed out loud. Baba, who said he understood nothing about computers, ha
 The rows looked like this:
 
 ```
-Row 1: W B W W W B B W
-Row 2: W B W W W B W B
-Row 3: W B W W W B W W
-Row 4: W B W W W B W W
-Row 5: W B W W B B B B
+Row 1: W B W B W W W W
+Row 2: W B W B W W B W
+Row 3: W B W W B B B B
+Row 4: W B W B W B W B
+Row 5: W B W W W B W W
 ```
 
 > **Big question for you:** Baba said he didn't understand computers, but he listened every day, and then he made a binary message. Sometimes people understand more than they say. Who in your life listens quietly and understands more than you think? And what can *you* learn just by listening carefully?
