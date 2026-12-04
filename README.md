@@ -23,7 +23,7 @@ Welcome, my friend. This is **your** course. Four years of Computer Science, one
 | # | Subject | Status |
 |---|---|---|
 | 1 | [CS1316 Introduction to ICT](Semester-1/01-Intro-to-ICT/) | **Complete**: all 16 weeks (midterm and final included) |
-| 2 | CS1101 Programming Fundamentals | Coming next |
+| 2 | [CS1101 Programming Fundamentals](Semester-1/02-Programming-Fundamentals/) (Python) | In progress: study it week by week alongside ICT |
 | 3 | MTH1212 Calculus and Analytical Geometry | Coming |
 | 4 | ST1213 Probability and Statistics | Coming |
 | 5 | EN1317 Functional English | Coming |
