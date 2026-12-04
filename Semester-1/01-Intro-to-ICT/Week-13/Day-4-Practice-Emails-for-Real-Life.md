@@ -167,13 +167,13 @@ Check with [Answers.md](Answers.md) after trying.
 
 Uncle's email went to Lahore at 4 PM. At 6 PM, a reply came:
 
-> "Dear Sir, thank you for your inquiry. Please find our price list attached. For orders of 50 or more units per item, we offer a 7% discount. Kind regards, Sales Department."
+> "Dear Sir, thank you for your inquiry. Please find our price list attached. For orders of 50 or more units per item, we offer a 10% discount. Kind regards, Sales Department."
 
-Uncle read the 7% three times. Then he opened his account sheet, typed `7%` into a cell, and wrote a formula: `=C5*(1-$B$2)`.
+Uncle read the 10% three times. Then he opened his account sheet, typed `10%` into a cell, and wrote a formula: `=C5*(1-$B$2)`.
 
 Zarak stared. "Chacha! You wrote a formula! With a dollar sign!"
 
-Uncle tried to look modest. "I watch you. I learn." Then he grinned. "Thirty-five rupees saved on every charger. Fifty chargers. That's..." He paused.
+Uncle tried to look modest. "I watch you. I learn." Then he grinned. "Thirty-five rupees saved on every 350-rupee charger. Fifty chargers. That's..." He paused.
 
 "1,750 rupees," said Zarak.
 
