@@ -176,11 +176,11 @@ Tonight, read the lecture section for **each** weak post. Just those. Not everyt
 
 ## Skill tip
 
-**Active recall beats re-reading.** Covering the summary and answering from memory (what you did today) is far more powerful than reading notes again and again. Scientists call this "active recall". Use it for every subject.
+**Active recall beats re-reading.** Covering the summary and answering from memory (what you did today) is far more powerful than reading notes again and again. Scientists call this "active recall" **[N1]**. Use it for every subject.
 
 ## Study tip
 
-**Revise in short blocks.** 25 minutes of focused revision, then 5 minutes of rest. Repeat. This is called the "Pomodoro" method (named after a tomato-shaped kitchen timer!). Your brain stays fresh.
+**Revise in short blocks.** 25 minutes of focused revision, then 5 minutes of rest. Repeat. This is called the "Pomodoro" **[N2]** method (named after a tomato-shaped kitchen timer!). Your brain stays fresh.
 
 ---
 
@@ -203,3 +203,10 @@ Zarak found three weak posts: the order of the memory ladder (he kept swapping c
 ## A word for you
 
 Revision is not exciting. But it is where good students become excellent ones. Today you checked every fence post. Tomorrow, the other half of the field. You're doing exactly what a strong learner does.
+
+---
+
+## Notes (hard words explained)
+
+- **[N1] Active recall:** testing yourself by remembering an answer without looking, instead of just reading notes again.
+- **[N2] Pomodoro:** a study method: 25 minutes of focused work, then a 5-minute break. Repeat.
