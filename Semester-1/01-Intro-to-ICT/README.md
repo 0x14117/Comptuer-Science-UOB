@@ -80,7 +80,7 @@ Answers for quizzes and exercises are in a separate `Answers.md` file in each we
 | 5 | Number systems: binary, octal, hexadecimal conversions | Calculator Programmer mode, conversion chart, hex colours in Paint | **Ready** |
 | 6 | Word processing 1: typing, fonts, paragraphs, saving | A page about Buner (DOCX and PDF), fix the ugly notice | **Ready** |
 | 7 | Word processing 2: tables, pictures, page layout, printing to PDF | Your CV and application letter (PDF), study timetable, shop leaflet | **Ready** |
-| 8 | **Midterm revision and midterm test** | Practical test | Coming |
+| 8 | **Midterm revision and midterm test** | Practice paper, midterm (theory + practical), fix-it plan | **Ready** |
 | 9 | Spreadsheets 1: cells, rows, columns, formulas, SUM, AVERAGE | Household budget sheet | Coming |
 | 10 | Spreadsheets 2: MAX, MIN, IF, sorting, charts | Class marks sheet with grades and a chart | Coming |
 | 11 | Presentations: slides, design rules, speaking | 5-slide talk "My Village" | Coming |
