@@ -95,7 +95,7 @@ If one day is too much, do ICT in the morning and Programming in the evening.
 | 2 | Variables, data types (int, float, str, bool), `input`, type conversion | A shop receipt calculator | **Ready** |
 | 3 | Operators and expressions; algorithms, pseudocode and flowcharts | Plan first, code second: the tea stall | **Ready** |
 | 4 | Decisions: `if`, `elif`, `else`; comparison and logical operators | Grade calculator and a simple quiz game | **Ready** |
-| 5 | Loops 1: `while`; counters and totals; input checking | Baba's sheep counter, version 2 | Coming |
+| 5 | Loops 1: `while`; counters and totals; input checking | Baba's sheep counter, version 2 | **Ready** |
 | 6 | Loops 2: `for` and `range`; nested loops; `break`, `continue`; debugging in Thonny | Times tables and patterns | Coming |
 | 7 | Functions: `def`, parameters, `return`, scope | A toolbox of useful functions | Coming |
 | 8 | **Midterm revision and midterm test** | Practice paper and midterm (theory + coding) | Coming |
