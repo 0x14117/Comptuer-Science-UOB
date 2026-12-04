@@ -31,6 +31,27 @@ Update this after every Day 5 quiz.
 | 15 | Computers and society | | | |
 | 16 | Final | | | |
 
+### CS1101 Programming Fundamentals (Python)
+
+| Week | Topic | Lab done? | Quiz score (/20) | Practice (/25 without answers) |
+|---|---|---|---|---|
+| 1 | What is programming; print | | | |
+| 2 | Variables, types, input | | | |
+| 3 | Operators; pseudocode and flowcharts | | | |
+| 4 | if / elif / else | | | |
+| 5 | while loops | | | |
+| 6 | for loops; nested loops | | | |
+| 7 | Functions | | | |
+| 8 | Midterm | | | |
+| 9 | Lists | | | |
+| 10 | Strings | | | |
+| 11 | Searching and sorting | | | |
+| 12 | Tuples, dictionaries, 2D lists | | | |
+| 13 | Files and GitHub | | | |
+| 14 | Errors, testing, clean code | | | |
+| 15 | Recursion; planning | | | |
+| 16 | Final project and final test | | | |
+
 ### Other Semester 1 subjects
 
 Added when each subject starts.
