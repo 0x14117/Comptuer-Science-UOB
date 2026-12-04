@@ -87,7 +87,7 @@ Answers for quizzes and exercises are in a separate `Answers.md` file in each we
 | 12 | Networks and the internet: LAN, WAN, IP address, web, browsers, search skills | Search challenges; check your IP address | **Ready** |
 | 13 | Email and cloud: Gmail, attachments, Google Drive, polite emails; GitHub account | Send a formal email with a file; share a sheet; first GitHub repo | **Ready** |
 | 14 | Safety and security: passwords, viruses, phishing, backups | Make a safety checklist; set up 2-step login | **Ready** |
-| 15 | Computers and society: ethics, copyright, AI, cloud, IoT, careers in IT | Research a computer job and present it | Coming |
+| 15 | Computers and society: ethics, copyright, AI, cloud, IoT, careers in IT | Research a computer job and present it | **Ready** |
 | 16 | **Final project and final revision test** | Final practical project | Coming |
 
 ---
