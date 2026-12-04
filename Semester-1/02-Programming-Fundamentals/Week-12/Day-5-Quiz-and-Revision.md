@@ -213,7 +213,7 @@ Uncle grunted. Then he took the old notebook down from the shelf, and wrote, in 
 
 That night, the twelfth stone went into the green bag.
 
-Zarak tipped all twelve out onto the charpai, the way he did sometimes, just to look at them. Twelve weeks. He remembered the first one: `print("Hello")`, and how hard it had been to find the brackets on the keyboard.
+Zarak tipped all twelve out onto the charpai, the way he did sometimes, just to look at them. Twelve weeks. He remembered the first one: `print(45)`, Baba's flock, and how hard it had been to find the brackets on the keyboard.
 
 Baba sat down next to him. He picked up a stone, and turned it over in his fingers.
 
