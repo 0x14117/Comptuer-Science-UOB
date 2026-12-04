@@ -79,7 +79,7 @@ Answers for quizzes and exercises are in a separate `Answers.md` file in each we
 | 4 | Data: bits, bytes, KB, MB, GB; how text and pictures are stored | Measure letters, pixels and sounds; make an 8 × 8 picture; secret codes | **Ready** |
 | 5 | Number systems: binary, octal, hexadecimal conversions | Calculator Programmer mode, conversion chart, hex colours in Paint | **Ready** |
 | 6 | Word processing 1: typing, fonts, paragraphs, saving | A page about Buner (DOCX and PDF), fix the ugly notice | **Ready** |
-| 7 | Word processing 2: tables, pictures, page layout, printing to PDF | Make your CV and an application letter | Coming |
+| 7 | Word processing 2: tables, pictures, page layout, printing to PDF | Your CV and application letter (PDF), study timetable, shop leaflet | **Ready** |
 | 8 | **Midterm revision and midterm test** | Practical test | Coming |
 | 9 | Spreadsheets 1: cells, rows, columns, formulas, SUM, AVERAGE | Household budget sheet | Coming |
 | 10 | Spreadsheets 2: MAX, MIN, IF, sorting, charts | Class marks sheet with grades and a chart | Coming |
