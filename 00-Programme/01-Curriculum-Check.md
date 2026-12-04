@@ -27,17 +27,17 @@ Semester 1 (16 credit hours), as shown on the university page:
 | Question | What we found | What we do now |
 |---|---|---|
 | Which year's intake does this scheme belong to? | The university page shows no date or intake year. | We use it as our roadmap. |
-| Has the university moved to the new HEC 2025 curriculum? | HEC published a revised Computer Science curriculum in October 2025 ([ProPakistani news, 16 Oct 2025](https://propakistani.pk/2025/10/16/hec-introduces-new-syllabus-for-computer-science/)). It adds new specialisation areas (AI, Data Science, Cybersecurity and others) and a professional certificate part. The news did not give course-by-course changes. | **Ask the student** for his department's printed scheme or course outline. If it differs, we update this repo. |
+| Has the university moved to the new HEC 2025 curriculum? | HEC published a revised Computer Science curriculum in October 2025 ([ProPakistani news, 16 Oct 2025](https://propakistani.pk/2025/10/16/hec-introduces-new-syllabus-for-computer-science/)). It adds new specialisation areas (AI, Data Science, Cybersecurity and others) and a professional certificate part. The news did not give course-by-course changes. | We follow the university list as our guide and teach in our own way. If the student ever brings a printed outline, we compare it. |
 | What are the 5 electives? | The university page shows only empty slots (CS Elective I to V). No list. | We will suggest elective options later and mark them as "proposed, not official". |
 | Official course outlines (week by week topics)? | Not published on the university page. | We build model outlines from the HEC style and well-known textbooks, and label them as our own. |
 | Exam marks split (mid, final, sessional)? | Not published on that page. | We do not guess. Ask the student what his teachers told him. |
 
-## 3. Things to ask the student (Afaq, please help)
+## 3. Our approach (decided with Afaq, 4 December 2026)
 
-1. Which semester is he in right now, and when did classes start?
-2. Can he get the printed **course outline** for each Semester 1 subject from his teachers? A phone photo is enough.
-3. Which programming language does his Programming Fundamentals teacher use (C++, Python or something else)?
-4. Does he have his own laptop or computer? Windows or something else?
+- The university's subject list is our **guide**, not a cage. We teach every subject **our own way**, so the student truly understands it.
+- We do not wait for official course outlines. If the student brings one from his teacher, we use it to check we cover the same ground.
+- **Computer:** any Windows computer (his own or the university lab).
+- **Programming language for Programming Fundamentals:** **Python** (Afaq's choice). It is the easiest real language for a beginner. If his university class uses C++, the ideas are the same and we add a short C++ bridge later.
 
 ## 4. Sources
 
