@@ -1,1 +1,29 @@
-# Comptuer-Science-UOB
+# BS Computer Science: University of Buner
+
+Welcome, my friend. This is **your** course. Four years of Computer Science, one day at a time, written in easy English, with a story that walks beside you from the first day to the last.
+
+## Start here
+
+1. Read [HOW-TO-USE.md](HOW-TO-USE.md) once (10 minutes).
+2. Open **[Semester 1 → ICT → Week 1 → Day 1](Semester-1/01-Intro-to-ICT/Week-01/Day-1-What-Is-a-Computer.md)** and begin.
+3. After each week, write your quiz score in [PROGRESS.md](PROGRESS.md).
+
+## What is in this repo
+
+| Folder / file | What it is |
+|---|---|
+| [HOW-TO-USE.md](HOW-TO-USE.md) | How every lecture works, and your daily routine |
+| [PROGRESS.md](PROGRESS.md) | Your record: what you finished, your scores, weak areas |
+| [00-Programme/](00-Programme/) | The big picture: curriculum check, 4-year roadmap, how subjects connect |
+| [Semester-1/](Semester-1/) | Semester 1: five subjects, each in its own folder |
+| [MASTER_PROMPT.md](MASTER_PROMPT.md) | The full plan this course is built from |
+
+## Semester 1 subjects
+
+| # | Subject | Status |
+|---|---|---|
+| 1 | [CS1316 Introduction to ICT](Semester-1/01-Intro-to-ICT/) | Week 1 ready |
+| 2 | CS1101 Programming Fundamentals | Coming next |
+| 3 | MTH1212 Calculus and Analytical Geometry | Coming |
+| 4 | ST1213 Probability and Statistics | Coming |
+| 5 | EN1317 Functional English | Coming |
