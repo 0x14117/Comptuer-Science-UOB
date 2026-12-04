@@ -80,7 +80,7 @@ Here are four slides made by a student who didn't learn the rules. For each one,
 
 **Slide A**
 > Title: "Information"
-> Text (16 pt, 11 lines): "The University of Buner was established in 2012 and it has many departments including the Department of Computer Science which offers a four-year BS programme with eight semesters and 130 credit hours and students study many subjects such as programming, mathematics, statistics, English and..."
+> Text (16 pt, 11 lines): "The University of Buner is a public university in Khyber Pakhtunkhwa and it has many departments including the Department of Computer Science which offers a four-year BS programme with eight semesters and 130 credit hours and students study many subjects such as programming, mathematics, statistics, English and..."
 
 **Slide B**
 > Light yellow text on a white background. Title: "Our Results". Every letter spins in, one at a time, with a "whoosh" sound.
