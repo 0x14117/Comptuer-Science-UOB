@@ -99,7 +99,7 @@ If one day is too much, do ICT in the morning and Programming in the evening.
 | 6 | Loops 2: `for` and `range`; nested loops; `break`, `continue`; debugging in Thonny | Times tables and patterns | **Ready** |
 | 7 | Functions: `def`, parameters, `return`, scope | A toolbox of useful functions | **Ready** |
 | 8 | **Midterm revision and midterm test** | Practice paper and midterm (theory + coding) | **Ready** |
-| 9 | Lists (Python's arrays): index, loop, `append`, `len`, `sum`, `min`, `max` | Class marks analyser | Coming |
+| 9 | Lists (Python's arrays): index, loop, `append`, `len`, `sum`, `min`, `max` | Class marks analyser | **Ready** |
 | 10 | Strings in depth: index, slice, methods, loops over text | A message encoder (Caesar cipher) | Coming |
 | 11 | Searching and sorting: linear search, binary search, selection and bubble sort | Sort Uncle's products by hand and by code | Coming |
 | 12 | Tuples, dictionaries, and 2D lists | Shop stock manager | Coming |
