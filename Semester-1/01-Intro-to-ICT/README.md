@@ -82,7 +82,7 @@ Answers for quizzes and exercises are in a separate `Answers.md` file in each we
 | 7 | Word processing 2: tables, pictures, page layout, printing to PDF | Your CV and application letter (PDF), study timetable, shop leaflet | **Ready** |
 | 8 | **Midterm revision and midterm test** | Practice paper, midterm (theory + practical), fix-it plan | **Ready** |
 | 9 | Spreadsheets 1: cells, rows, columns, formulas, SUM, AVERAGE | Household budget sheet | **Ready** |
-| 10 | Spreadsheets 2: MAX, MIN, IF, sorting, charts | Class marks sheet with grades and a chart | Coming |
+| 10 | Spreadsheets 2: MAX, MIN, IF, sorting, charts | Class marks sheet with grades and a chart | **Ready** |
 | 11 | Presentations: slides, design rules, speaking | 5-slide talk "My Village" | Coming |
 | 12 | Networks and the internet: LAN, WAN, IP address, web, browsers, search skills | Search challenges; check your IP address | Coming |
 | 13 | Email and cloud: Gmail, attachments, Google Drive, polite emails; GitHub account | Send a formal email with a file | Coming |
