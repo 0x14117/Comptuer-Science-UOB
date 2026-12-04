@@ -65,7 +65,7 @@ For each message, write in your notebook: **Real** or **Fake**, and **which warn
 > "Dear customer, your bank account will be BLOCKED today due to incomplete biometric. Call 0300-XXXXXXX immediately and share the OTP to update."
 
 **Message 3** (WhatsApp, from an unknown number)
-> "Congratulations!!! 🎉 Your number has won Rs 2,50,000 in the Jeeto Pakistan lucky draw. To claim send your CNIC picture and Rs 1,000 processing fee to this Easypaisa number."
+> "Congratulations!!! 🎉 Your number has won Rs 2,50,000 in the TV Mega Lucky Draw. To claim send your CNIC picture and Rs 1,000 processing fee to this Easypaisa number."
 
 **Message 4** (email)
 > **From:** University of Buner <exams@uob-results-portal.com>
