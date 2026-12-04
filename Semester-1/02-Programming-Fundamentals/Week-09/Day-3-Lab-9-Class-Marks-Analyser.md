@@ -367,7 +367,7 @@ Save everything. Copy `Week-09` to your USB.
 
 - **Days 1 and 2:** every list tool, used in two real programs.
 - **Week 4:** `grade` again; **Week 5:** sentinel loops and validation; **Week 7:** functions, docstrings, `import` from your toolbox.
-- **ICT Week 9:** spreadsheets. The analyser does what a spreadsheet's `AVERAGE`, `MAX`, `MIN` and `COUNTIF` do, but now you know how they work inside.
+- **ICT Week 9:** spreadsheets. The analyser does what a spreadsheet's `AVERAGE`, `MAX` and `MIN` do, but now you know how they work inside.
 - **Week 11:** sorting and searching, written by you.
 - **Week 12:** dictionaries: keep each name **with** its mark, so sorting never breaks the link.
 - **Week 13:** save the class to a **file**, so you don't type it again every week.
