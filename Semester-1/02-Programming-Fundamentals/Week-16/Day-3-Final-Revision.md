@@ -173,7 +173,7 @@ Tips from the midterm (look at your own fix-it plan from Week 8, too):
 
 ## Your weak posts list
 
-Remember Baba's fence in Week 8: you don't rebuild the whole fence, you find the **weak posts**. Copy this into your notebook and fill it in today:
+Remember Week 8: you don't rebuild a whole fence; you find its **weak posts**, and fix those. Copy this into your notebook and fill it in today:
 
 | Week | What I got wrong or felt unsure about | What I did about it | Better now? |
 |---|---|---|---|
