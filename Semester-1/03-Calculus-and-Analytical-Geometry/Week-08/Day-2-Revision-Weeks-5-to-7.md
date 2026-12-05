@@ -49,7 +49,7 @@ For each week: read the summary aloud, cover it, answer the quick-fire questions
 - **Radians:** 180° = π. Degrees → radians: × π/180. Arc length s = rθ (θ in radians).
 - **SOH CAH TOA** in right-angled triangles. **Angle of elevation:** up from the horizontal. Inverse ratios (sin⁻¹ ...) find angles.
 - **Special angles:** sin 30° = 1/2, cos 30° = √3/2, tan 30° = 1/√3; sin 45° = cos 45° = √2/2, tan 45° = 1; sin 60° = √3/2, cos 60° = 1/2, tan 60° = √3.
-- **Unit circle:** P = (cos θ, sin θ). Signs by quadrant (All, Sin, Tan, Cos). Reference angles. **sin²θ + cos²θ = 1.**
+- **Unit circle:** P = (cos θ, sin θ). Signs by quadrant (from the signs of x and y). Reference angles. **sin²θ + cos²θ = 1.**
 - **Graphs:** sin and cos: period 2π (360°), range [−1, 1]. y = a sin(bx) + c: amplitude a, period 2π/b, middle c. tan: period π, asymptotes.
 - **Solving sin x = k:** calculator gives one answer; the unit circle gives the **other** one.
 - **Exponential:** y = a·bˣ; growth if b > 1, decay if 0 < b < 1; passes (0, a); asymptote y = 0. e ≈ 2.718.
