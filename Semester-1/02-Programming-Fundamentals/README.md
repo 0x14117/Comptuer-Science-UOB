@@ -105,7 +105,7 @@ If one day is too much, do ICT in the morning and Programming in the evening.
 | 12 | Tuples, dictionaries, and 2D lists | Shop stock manager | **Ready** |
 | 13 | Files: read and write text and CSV; save your code on GitHub | Save and load the stock manager | **Ready** |
 | 14 | Errors and exceptions; testing with `assert`; clean code style | Make your programs crash-proof | **Ready** |
-| 15 | Recursion; problem decomposition; planning a bigger program | Start the final project | Coming |
+| 15 | Recursion; problem decomposition; planning a bigger program | Start the final project | **Ready** |
 | 16 | **Final project and final test** | Final project: the Flock Manager | Coming |
 
 ---
