@@ -291,7 +291,7 @@ Keep the formal email. If it's real, and your teacher agrees, send it.
 ## Connections: how today links to everything else
 
 - **ICT Week 13:** email: the To, CC and BCC fields, the Subject, attachments, and Zarak's own email to the scholarship office (the one that led to the spring round). ICT shows you where the buttons are; English shows you what to write.
-- **ICT Week 7:** the formal letter in Word: alignment, margins, a clean page. Today, the words that go on it.
+- **ICT Week 7:** the formal letter in Word, and your first application letter (with a ninth part: *Enclosure: CV*). Today, the words that go on it.
 - **Week 11:** paragraphs. A formal letter is just three short paragraphs with an address on top: why, details, what you want.
 - **Week 12:** summaries. The first two lines of a good email are a **summary** of the whole message.
 - **Programming Week 13:** files. A program that writes a file has to follow a format exactly, or nothing can read it. A letter's layout is a format for people.
