@@ -171,7 +171,7 @@ Zarak found them by the gate, sitting on the wall in the sun, with Laila's exerc
 
 "Four," said Laila. "Down, across, down. Now six. Round, and round again."
 
-Baba wrote **46**. It was large and shaky, and the 6 was the wrong way round at first, and he crossed it out and did it again.
+Baba had written numbers in his flock book every evening for forty years, but in Urdu numerals, the way his father had taught him. These English ones were new. He wrote **46**. It was large and shaky, and the 6 was the wrong way round at first, and he crossed it out and did it again.
 
 "Now the word," said Laila. "S. H. E. E. P."
 

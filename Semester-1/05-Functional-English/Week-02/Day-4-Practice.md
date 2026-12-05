@@ -32,7 +32,7 @@ Laila's pencil stopped. "You didn't go to school?"
 
 "Then how did you learn to count?"
 
-Baba held up his bag of stones. "Sheep," he said. "One stone for each sheep. Forty, fifty, sixty. Every evening for sixty years. You learn to count." He put the bag down. "Letters, no. Numbers, yes. Sheep teach numbers. They don't teach letters."
+Baba held up his bag of stones. "Sheep," he said. "One stone for each sheep. Forty, fifty, sixty. Every evening for sixty years. You learn to count." He put the bag down. "Numbers, yes. My father taught me to write the number in the book, and a few words in Pashto. But reading, real reading? No. Sheep teach numbers. They don't teach letters."
 
 Laila looked at her exercise book for a long time. Then she wrote, slowly, in English: *Baba did not go to school. He learned to count with sheep.*
 
