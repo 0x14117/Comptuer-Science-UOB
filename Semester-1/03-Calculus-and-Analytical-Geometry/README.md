@@ -103,7 +103,7 @@ That's a lot. If it's too much in one go, do Calculus in the morning, when your 
 | 3 | Coordinate geometry: points, distance, midpoint, slope, straight lines, circles, conic sections | The path to the spring | **Ready** |
 | 4 | Functions and their graphs: domain, range, composition, inverse | From sheep to rupees | **Ready** |
 | 5 | Trigonometry, exponentials and logarithms | Shadows, sunlight and dahi | **Ready** |
-| 6 | Limits | Coming | Coming |
+| 6 | Limits: tables, algebra, infinity, ε–δ | The shadow at sunset | **Ready** |
 | 7 | Continuity, and the derivative from first principles | Coming | Coming |
 | 8 | **Midterm revision and midterm test** | Coming | Coming |
 | 9 | Rules of differentiation: power, sum, product, quotient | Coming | Coming |
