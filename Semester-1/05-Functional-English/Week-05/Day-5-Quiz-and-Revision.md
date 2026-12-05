@@ -130,7 +130,7 @@ Close everything. Timer: **30 minutes**.
 Read Zarak's note:
 
 > *Dear Madam Gulnaz,*
-> *I'm going to apply for the scholarship in March. I'm meeting the officer on 2 March, at ten o'clock. I think the interview will be in April. I'm going to practise with Imran every Friday. I promise I won't be late with my homework again.*
+> *I'm going to apply for the scholarship in March. I'm seeing you on Wednesday at ten o'clock, about my letter. I think the interview will be in April. I'm going to practise with Imran every Friday. I promise I won't be late with my homework again.*
 > *Zarak*
 
 (a) When is Zarak going to apply? Answer in a full sentence. (1 mark)
