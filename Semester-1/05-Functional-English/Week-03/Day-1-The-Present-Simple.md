@@ -268,7 +268,7 @@ How often does Imran do homework?   He sometimes does his homework.
 
 1. Present simple or not? Which sentences are habits or facts? (a) Baba counts the sheep every evening. (b) Water boils at 100 degrees. (c) Look! The goat is eating the homework.
 2. Write the he/she/it form: (a) watch (b) study (c) play (d) go (e) have (f) fix.
-3. Correct the mistake: (a) Laila studys every evening. (b) Shahzeb watchs the goat. (c) Bibi haves a red dictionary.
+3. Correct the mistake: (a) Laila studys every evening. (b) Shahzeb watchs the goat. (c) Bibi haves a new notebook.
 4. Put the adverb in the right place: (a) Baba wakes up at five. (always) (b) Imran is late. (often) (c) Bibi drinks coffee. (never)
 5. Correct the mistake: (a) Baba doesn't never use a phone. (b) Always I walk to the Wagon. (c) The sheep are hungry always in the morning.
 6. Make a "How often" question, and answer it: (a) Imran plays cricket on Fridays. (b) Bibi takes her tablet every morning.

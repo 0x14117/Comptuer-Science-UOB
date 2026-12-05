@@ -22,7 +22,7 @@ Mark your answers in a different colour. When an answer is wrong, read the **rea
 
 **2.** (a) watch**es** (b) stud**ies** (c) play**s** (d) go**es** (e) **has** (f) fix**es**.
 
-**3.** (a) *Laila **studies** every evening.* (consonant + y → ies) (b) *Shahzeb **watches** the goat.* (ch → es) (c) *Bibi **has** a red dictionary.* (have → has)
+**3.** (a) *Laila **studies** every evening.* (consonant + y → ies) (b) *Shahzeb **watches** the goat.* (ch → es) (c) *Bibi **has** a new notebook.* (have → has)
 
 **4.** (a) *Baba **always** wakes up at five.* (before the main verb) (b) *Imran is **often** late.* (after be) (c) *Bibi **never** drinks coffee.*
 

@@ -167,7 +167,7 @@ Write your mark in [PROGRESS.md](../../../PROGRESS.md), under English, Week 3.
 
 ## End of English, Chapter 13
 
-When Zarak got home, Bibi was sitting at the kitchen table with her medicine leaflet, a pencil, and the red dictionary. Her finger was under one word.
+When Zarak got home, Bibi was sitting at the kitchen table with her medicine leaflet, a pencil, and Zarak's dictionary. Her finger was under one word.
 
 Zarak decided to test her. "Bibi. What are you doing?"
 
