@@ -227,7 +227,7 @@ into        Bibi went into the kitchen.     (from outside to inside)
 out of      The goat ran out of the house.  (from inside to outside)
 up / down   Baba walked up the hill. The sheep came down the hill.
 across      They walked across the bridge.  (from one side to the other)
-through     The Wagon goes through Pir Baba. (in one side and out the other)
+through     The road to Mingora goes through the mountains. (in one side and out the other)
 along       We walked along the river.
 from ... to The Wagon goes from Daggar to Mingora.
 ```
@@ -298,7 +298,7 @@ from ... to The Wagon goes from Daggar to Mingora.
 - **Week 1:** *"I want to learn English well."* Today you know why it's "well".
 - **Week 3:** frequency adverbs (always, usually). They're adverbs too, with their own place.
 - **Yesterday:** adjectives describe nouns; today, adverbs describe verbs. Two halves of one idea.
-- **Programming Week 7:** functions and **parameters**. A function call like `count_sheep(slowly=True)` has an adverb hiding in it. And Python is strict about **where** things go, just like prepositions.
+- **Programming Week 7:** functions and **parameters**. A **parameter** gives a function extra information about **how** to do its job, the way an adverb tells you how someone does something. And Python is strict about **where** things go, just like prepositions.
 - **Tomorrow:** the workshop: describe a real place, with adjectives, comparisons, adverbs and prepositions.
 
 ## End of English, Chapter 32
