@@ -103,7 +103,7 @@ That's a full day, like a real university timetable. If it's too much, do the tw
 | 11 | The Poisson distribution; continuous random variables | Wolves and waiting | **Ready** |
 | 12 | The normal distribution | The egg basket | **Ready** |
 | 13 | Sampling, the central limit theorem, confidence intervals | A thousand samples | **Ready** |
-| 14 | Hypothesis testing | Coming | Coming |
+| 14 | Hypothesis testing | The hook scale | **Ready** |
 | 15 | Correlation and regression | Coming | Coming |
 | 16 | **Final revision and final test** | Coming | Coming |
 
