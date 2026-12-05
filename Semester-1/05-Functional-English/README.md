@@ -103,7 +103,7 @@ That's a full day, like a real university timetable. English fits well at the **
 | 7 | Adjectives, adverbs and comparison; prepositions of place and time | Describing a place | **Ready** |
 | 8 | **Midterm revision and midterm test** | Practice midterm and midterm | **Ready** |
 | 9 | Reading skills: skimming, scanning, the main idea, words from context | The medicine leaflet | **Ready** |
-| 10 | Joining ideas: conjunctions; compound and complex sentences; punctuation | Join the sentences | Coming |
+| 10 | Joining ideas: conjunctions; compound and complex sentences; punctuation | Join the sentences | **Ready** |
 | 11 | Paragraph writing: topic sentence, support, conclusion; linking words | My first paragraph | Coming |
 | 12 | Summary and paraphrase; using sources honestly | Summarise the news | Coming |
 | 13 | Emails and formal letters; the application letter | The scholarship letter | Coming |
