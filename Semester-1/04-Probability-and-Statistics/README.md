@@ -99,7 +99,7 @@ That's a full day, like a real university timetable. If it's too much, do the tw
 | 7 | Counting and conditional probability: tree diagrams, independence, permutations, combinations | Trees and counting in the flock | **Ready** |
 | 8 | **Midterm revision and midterm test** | Practice midterm and midterm | **Ready** |
 | 9 | Bayes' theorem: tests, evidence and changing your mind | The vet's letter | **Ready** |
-| 10 | Random variables, expected value, the binomial distribution | Coming | Coming |
+| 10 | Random variables, expected value, the binomial distribution | Twins in the flock | **Ready** |
 | 11 | The Poisson distribution; continuous random variables | Coming | Coming |
 | 12 | The normal distribution | Coming | Coming |
 | 13 | Sampling, the central limit theorem, confidence intervals | Coming | Coming |
