@@ -18,7 +18,7 @@ On Thursday at four o'clock, Bibi and Zarak walked into the eye clinic at the Di
 
 The first thing Bibi saw was the wall.
 
-Beside the letter chart, the one with the big E at the top that she'd read in Week 12, there was a frame. Plain wood, and glass. And inside it, a sheet of paper with eight sentences in small, careful letters, and a signature at the bottom pressed so hard it had nearly gone through.
+Beside the letter chart (the same kind, with the big E at the top, that she'd read at the camp in Week 12), there was a frame. Plain wood, and glass. And inside it, a sheet of paper with eight sentences in small, careful letters, and a signature at the bottom pressed so hard it had nearly gone through.
 
 Bibi stopped in the doorway and looked at it for a long time.
 
