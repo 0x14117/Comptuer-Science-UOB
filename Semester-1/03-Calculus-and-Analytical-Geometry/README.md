@@ -100,7 +100,7 @@ That's a lot. If it's too much in one go, do Calculus in the morning, when your 
 |---|---|---|---|
 | 1 | Numbers and algebra: the number line, fractions, negatives, order of operations, powers and roots, expanding and factorising | Baba's grazing shares | **Ready** |
 | 2 | Equations and inequalities: linear, simultaneous, quadratic; absolute value | Bibi's storeroom | **Ready** |
-| 3 | Coordinate geometry: points, distance, midpoint, slope, straight lines, circles, conic sections | The path to the spring | Coming |
+| 3 | Coordinate geometry: points, distance, midpoint, slope, straight lines, circles, conic sections | The path to the spring | **Ready** |
 | 4 | Functions and their graphs: domain, range, composition, inverse | Coming | Coming |
 | 5 | Trigonometry, exponentials and logarithms | Coming | Coming |
 | 6 | Limits | Coming | Coming |
