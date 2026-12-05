@@ -14,7 +14,7 @@
 
 ## Our story: The shadow of the rock (Calculus, Chapter 20)
 
-The quiz came back on Tuesday: **22/24**. Not one circle sign wrong; not one sign wrong at all. Two marks lost on a domain: he'd found that x² − 16 can't be zero when x = 4, and forgotten that it's also zero when x = −4.
+The quiz came back on Tuesday: **22/24**. Not one circle sign wrong; not one sign wrong at all. One mark lost on a domain: he'd found that x² − 16 is zero when x = 4, and forgotten that it's also zero when x = −4. And one mark in Part C, where he'd worked out both costs and then forgotten to say whether Sana's idea was sensible.
 
 He wrote it in his mistake diary before Madam Shazia even reached his desk: *Week 4. Look for the other answer.* Then he looked back up the page: *Signs. Finishing. Circle signs are opposite.* Four weeks, four things. And three of them, he realised, he hadn't got wrong for a while.
 
@@ -145,7 +145,7 @@ Ustad Gul sells tea at Rs 60 a cup. But if you buy **5 or more** cups at once, e
 
 ## Skill tip
 
-**Look for the other answer.** Square roots have two answers (±). Quadratics usually have two. x² − 16 = 0 has two. Absolute value equations have two. Whenever a square or an absolute value is involved, stop and ask: is there another answer I've missed? Zarak lost two marks this week by forgetting −4.
+**Look for the other answer.** Square roots have two answers (±). Quadratics usually have two. x² − 16 = 0 has two. Absolute value equations have two. Whenever a square or an absolute value is involved, stop and ask: is there another answer I've missed? Zarak lost a mark this week by forgetting −4.
 
 ## Study tip
 
