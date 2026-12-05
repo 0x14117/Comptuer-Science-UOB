@@ -234,7 +234,7 @@ When Imran left, it was dark. Zarak walked him down to the road, where the last 
 
 "Your grandmother," said Imran, at the door of the Wagon. He stopped, and seemed to be looking for the right words, in English, on purpose. "She is... the bravest learner I know."
 
-Zarak looked at him. It was the topic sentence from Sana's paragraph, in Week 11. Imran had remembered it.
+Zarak looked at him. It was one of the model topic sentences from Week 11, the week of paragraphs. Imran had remembered it.
 
 "I know," said Zarak.
 
