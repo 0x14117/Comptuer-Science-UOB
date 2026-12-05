@@ -92,7 +92,7 @@ That's a full day, like a real university timetable. If it's too much, do the tw
 |---|---|---|---|
 | 1 | What is statistics? Data, variables, kinds of data, populations and samples, collecting data | The flock book | **Ready** |
 | 2 | Organising data: frequency tables, bar charts, pie charts, histograms, stem-and-leaf | Pictures of the flock | **Ready** |
-| 3 | Averages: mean, median, mode; grouped data; which average to use | Coming | Coming |
+| 3 | Averages: mean, median, mode; grouped data; which average to use | Averages of the flock | **Ready** |
 | 4 | Spread: range, quartiles, box plots, variance, standard deviation | Coming | Coming |
 | 5 | Shape and position: skewness, outliers, percentiles, z-scores, describing a data set | Coming | Coming |
 | 6 | Probability: experiments, sample spaces, events, the basic rules | Coming | Coming |
