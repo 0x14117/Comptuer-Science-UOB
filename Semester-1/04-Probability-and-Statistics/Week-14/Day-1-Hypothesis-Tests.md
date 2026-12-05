@@ -24,7 +24,7 @@ Baba brought it out from under the bed: green, dented, tied with string. He open
 
 Sir Javed turned the pages of the oldest book very slowly, the way Baba had turned the wolf sticks.
 
-"Fourteen weeks ago," he said to Baba, "you asked a question in my classroom. Are your lambs bigger than they used to be?"
+"Fourteen weeks ago," he said to Baba, "you asked a question, and Zarak brought it to my classroom. Are your lambs bigger than they used to be?"
 
 "And my wife said I only remember the big ones."
 
@@ -281,7 +281,7 @@ When Sir Javed finally stood up to leave, it was dark, and Zarak walked him down
 
 At the gate, Sir Javed stopped.
 
-"Your father loves those books," he said.
+"Your grandfather loves those books," he said.
 
 "His father started them."
 

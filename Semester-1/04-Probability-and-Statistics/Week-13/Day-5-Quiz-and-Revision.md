@@ -183,7 +183,7 @@ Zarak thought about the intervals in his notebook, folded under the cover: the o
 
 Baba nodded slowly, as if that were a sensible answer, as if he'd expected it.
 
-"Your grandfather," he said, "used to say: a man who says he's sure is selling something."
+"My father," he said, "used to say: a man who says he's sure is selling something."
 
 He put the tin away, unopened, and they walked back down through the snow.
 

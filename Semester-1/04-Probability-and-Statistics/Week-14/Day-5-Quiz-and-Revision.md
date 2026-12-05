@@ -191,7 +191,7 @@ That evening, Shahzeb chose the fourteenth stone for the jar. He'd been looking 
 
 "Why that one?" asked Laila.
 
-"It's from the place where Dada[N1] used to wash the sheep," said Shahzeb. "Baba showed me." He put it in the jar, very carefully, next to the dark stone from the vet's letter. "It's an old stone. For the old lambs."
+"It's from the place where Baba's father used to wash the sheep," said Shahzeb. "Baba showed me." He put it in the jar, very carefully, next to the dark stone from the vet's letter. "It's an old stone. For the old lambs."
 
 ---
 
@@ -199,8 +199,3 @@ That evening, Shahzeb chose the fourteenth stone for the jar. He'd been looking 
 
 Fourteen weeks. This week, you learned the hypothesis test: the jirga of statistics. Assume nothing has changed, ask how surprising the data is, and only say "something has changed" when it would be very surprising. You learned the two mistakes, tests for means, proportions and two samples, and the most important sentence in statistics: "not enough evidence" is not the same as "no". And you answered the question Baba asked in Week 1. Next week, the question he asked this week: why?
 
----
-
-## Notes (hard words explained)
-
-- **[N1] Dada:** grandfather (your father's father), in Urdu.
