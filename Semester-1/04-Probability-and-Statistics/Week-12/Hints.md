@@ -54,6 +54,6 @@ Open this file only when you've been stuck on a problem for **10 minutes**. Read
 
 **D18.** P(one lamb is **not** under 3.0) = 0.9641. P(none of 10) = 0.9641¹⁰.
 
-**D19.** Bottom 10%: 1000 = μ − 1.2816σ. Top 5%: 1030 = μ + 1.6449σ. Subtract the first from the second: σ disappears from... no, **μ** disappears.
+**D19.** Bottom 10%: 1000 = μ − 1.2816σ. Top 5%: 1030 = μ + 1.6449σ. Subtract the first equation from the second: **μ** disappears, and you can find σ.
 
 **D20.** (a) z = (4.0 − 3.35) ÷ 0.42 ≈ 1.55. (b) 20 × your answer to (a). (d) Week 1: the old lambs were weighed on the hook scale in the bazaar.

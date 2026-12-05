@@ -101,7 +101,7 @@ That's a full day, like a real university timetable. If it's too much, do the tw
 | 9 | Bayes' theorem: tests, evidence and changing your mind | The vet's letter | **Ready** |
 | 10 | Random variables, expected value, the binomial distribution | Twins in the flock | **Ready** |
 | 11 | The Poisson distribution; continuous random variables | Wolves and waiting | **Ready** |
-| 12 | The normal distribution | Coming | Coming |
+| 12 | The normal distribution | The egg basket | **Ready** |
 | 13 | Sampling, the central limit theorem, confidence intervals | Coming | Coming |
 | 14 | Hypothesis testing | Coming | Coming |
 | 15 | Correlation and regression | Coming | Coming |
