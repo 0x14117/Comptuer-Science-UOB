@@ -119,7 +119,7 @@ Also look at your **midterm paper**. Every mark you lost there: can you do that 
 
 ## Week 5: Trigonometry, exponentials and logs
 
-- **SOH CAH TOA.** Radians: π = 180°. **Unit circle:** (cos θ, sin θ). **CAST:** which are positive in each quarter.
+- **sin = opposite/hypotenuse, cos = adjacent/hypotenuse, tan = opposite/adjacent.** Radians: π = 180°. **Unit circle:** (cos θ, sin θ). **CAST:** which are positive in each quarter.
 - **Exponentials:** aˣ, and eˣ. Growth and decay.
 - **Logs:** log_a(x) = y means aʸ = x. **ln** is log base e. log(ab) = log a + log b; log(aⁿ) = n log a.
 
