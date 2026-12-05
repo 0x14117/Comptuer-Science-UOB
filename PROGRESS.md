@@ -73,6 +73,27 @@ Update this after every Day 5 quiz.
 | 15 | Sequences, series, vectors | | | |
 | 16 | Final test | | | |
 
+### ST1213 Probability and Statistics
+
+| Week | Topic | Data lab done? | Quiz score (/20) | Practice (/20 without answers) |
+|---|---|---|---|---|
+| 1 | Data and variables | | | |
+| 2 | Tables and charts | | | |
+| 3 | Averages | | | |
+| 4 | Spread | | | |
+| 5 | Shape, outliers, z-scores | | | |
+| 6 | Probability rules | | | |
+| 7 | Counting; conditional probability | | | |
+| 8 | Midterm | | | |
+| 9 | Bayes' theorem | | | |
+| 10 | Random variables; binomial | | | |
+| 11 | Poisson; continuous variables | | | |
+| 12 | The normal distribution | | | |
+| 13 | Sampling; confidence intervals | | | |
+| 14 | Hypothesis testing | | | |
+| 15 | Correlation and regression | | | |
+| 16 | Final test | | | |
+
 ### Other Semester 1 subjects
 
 Added when each subject starts.
