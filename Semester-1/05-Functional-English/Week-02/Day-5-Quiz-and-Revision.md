@@ -107,7 +107,7 @@ Read Imran's paragraph:
 
 (a) Does Imran's father sell phones? Give a **short answer**. (1 mark)
 (b) Write a **wh- question** about the paragraph, and its answer, in full sentences. (1 mark)
-(c) Imran wrote one negative sentence about himself. Write a **different** true negative sentence about him, from the paragraph. (1 mark)
+(c) Imran wrote: *I don't like mathematics.* Write a **different** true negative sentence about him, from the paragraph. (1 mark)
 (d) Write **three** sentences about **your own** week: one statement, one negative and one question with a short answer. Capitals, full stops, and no commas joining sentences. (3 marks)
 
 ---

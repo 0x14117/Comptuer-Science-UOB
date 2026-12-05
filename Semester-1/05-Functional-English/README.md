@@ -95,7 +95,7 @@ That's a full day, like a real university timetable. English fits well at the **
 | Week | Topic | Workshop | Status |
 |---|---|---|---|
 | 1 | Learning English: the alphabet and its sounds, the dictionary, nouns and verbs | My dictionary notebook | **Ready** |
-| 2 | The sentence: subject, verb, object; capital letters and full stops; questions and negatives | Ten sentences about my family | Coming |
+| 2 | The sentence: subject, verb, object; capital letters and full stops; questions and negatives | Ten sentences about my family | **Ready** |
 | 3 | The present: present simple and present continuous | A day in Daggar | Coming |
 | 4 | The past: past simple and past continuous; regular and irregular verbs | Telling a story | Coming |
 | 5 | The future (will, going to); articles: a, an, the | Plans for the spring | Coming |

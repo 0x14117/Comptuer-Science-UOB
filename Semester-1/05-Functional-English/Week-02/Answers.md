@@ -150,9 +150,9 @@ Corrected:
 
 **D19.** (a) *Bibi doesn't **drink** coffee.* (b) *I don't know **anything** about it.* (One "not" is enough.) (c) *Shahzeb **doesn't like** homework.* (d) *The sheep **aren't** in the field.* (46 of them: plural.) (e) *Zarak **doesn't** speak French.*
 
-**D20.** (1) **can** (2) **is** (3) **am** (4) **Does** (5) **does** (6) **Do** (7) **don't** (8) **aren't** (9) **don't**
+**D20.** (1) **can** (2) **is** (3) **am** (4) **Does** (or **Is**) (5) **does** (or **is**) (6) **Do** (7) **don't** (8) **aren't** (9) **don't**
 
-Reasons: (4) "the spring round" is **it**, and "open" here is a verb, so **Does** the spring round open? (5) The short answer uses the same helper: *Yes, it does.* (6) **you** → **Do**. (7) Short answer to "Do you...?": *No, I don't.* (8) "The results" is plural, and "out" is not a verb, so **be**: *aren't*. (9) *You don't need them* (you → do).
+Reasons: (4) "the spring round" is **it**. If "open" is a verb (the round **opens**), the question is *Does the spring round open in March?* If "open" is a describing word (the round **is open**), it's *Is the spring round open in March?* Both are correct English. (5) The short answer uses the same helper as (4): *Yes, it does.* or *Yes, it is.* (6) **you** → **Do**. (7) Short answer to "Do you...?": *No, I don't.* (8) "The results" is plural, and "out" is not a verb, so **be**: *aren't*. (9) *You don't need them* (you → do).
 
 Your four lines: for example,
 
@@ -198,6 +198,6 @@ Check: correct helpers, capitals, full stops and question marks, and **polite**.
 
 (b) For example: *Where does Imran live? He lives in Daggar.* or *How many brothers does Imran have? He has two brothers.* (1 mark: correct question **and** full-sentence answer, both true.)
 
-(c) *Imran doesn't play cricket well.* (1 mark. Not "He doesn't like mathematics": Imran already wrote that one.)
+(c) *Imran doesn't play cricket well.* (1 mark. Any true negative from the paragraph is fine, such as *Imran doesn't live alone.* Not "He doesn't like mathematics": Imran already wrote that one.)
 
 (d) Your own three sentences. 1 mark each, if it's the right kind (statement / negative / question with short answer), correct, and has a capital and a full stop or question mark. For example: *I study English every evening. I don't watch television. Do I like my classes? Yes, I do.*
