@@ -255,7 +255,7 @@ I have few friends in Peshawar.        (almost none: sad)
 - **Week 1:** nouns: the "the" test. Today, nouns split into two families: the ones you can count, and the ones you can't.
 - **Week 5:** a, an and the. Today you know **why** "a rice" is wrong: rice is uncountable.
 - **Statistics:** counting is the beginning of Statistics. Sheep are **discrete**[N2] (you count them: 46). Rice is **continuous** (you measure it: 2.5 kg). Countable and uncountable nouns follow the same line.
-- **Programming:** a **list** in Python holds countable things: `["egg", "egg", "egg"]`. For rice, you'd store a number: `rice_kg = 2.5`. Even Python treats them differently.
+- **Programming Week 6:** `for` loops. A loop can count countable things, one by one: `for sheep in range(46):`. You can't loop over 2.5 kilos of rice. You'd store it as a number instead: `rice_kg = 2.5`. Even Python treats them differently.
 - **Tomorrow:** pronouns and agreement.
 
 ## End of English, Chapter 26
