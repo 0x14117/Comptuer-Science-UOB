@@ -70,15 +70,15 @@ Write only the letter.
 2. The gradient of the line 3x + 2y = 6 is
    (a) 3  (b) −3/2  (c) 2/3  (d) −2/3
 3. lim x→0 (sin x)/x (x in radians) =
-   (a) 0  (b) 1  (c) ∞  (d) it does not exist
+   (a) 1  (b) 0  (c) ∞  (d) it does not exist
 4. d/dx (x⁵) =
-   (a) x⁴  (b) 5x⁴  (c) x⁶/6  (d) 5x⁵
+   (a) x⁴  (b) x⁶/6  (c) 5x⁵  (d) 5x⁴
 5. d/dx sin(2x) =
    (a) cos(2x)  (b) 2cos(2x)  (c) −2cos(2x)  (d) 2sin(2x)
 6. ∫ cos x dx =
    (a) sin x + C  (b) −sin x + C  (c) cos x + C  (d) −cos x + C
 7. ∫₀¹ x² dx =
-   (a) 1/2  (b) 1/3  (c) 1  (d) 2
+   (a) 1/2  (b) 1  (c) 2  (d) 1/3
 8. The average value of f on [a, b] is
    (a) f(b) − f(a)  (b) (f(a) + f(b))/2  (c) (1/(b − a)) ∫ₐᵇ f dx  (d) ∫ₐᵇ f dx
 9. The sum to infinity of 1 + 1/3 + 1/9 + 1/27 + ... is
