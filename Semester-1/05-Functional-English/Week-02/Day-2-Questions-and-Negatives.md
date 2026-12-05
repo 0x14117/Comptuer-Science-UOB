@@ -287,7 +287,7 @@ Try it aloud. If you say a yes/no question with a falling voice, it can sound ru
 ## Connections: how today links to everything else
 
 - **Yesterday:** S V O. Today, questions break that order on purpose, so the listener knows it's a question.
-- **Programming:** in Python, `if`, `while` and `input()` are all about **questions** the program asks. `input("What is your name? ")` is a wh- question!
+- **Programming Week 2:** `input()` asks the user a question. `input("What is your name? ")` is a wh- question, with a question mark! (In Week 4, `if` will let the program ask itself yes/no questions.)
 - **ICT Week 13:** polite emails often contain questions: "Could you please tell me...?" (Week 13 of English will add more.)
 - **Statistics Week 1:** "Ask" is the first of the four steps. A good question, asked clearly, is where all research starts.
 - **The story:** the scholarship interview, in March. Zarak's list of questions has begun.
