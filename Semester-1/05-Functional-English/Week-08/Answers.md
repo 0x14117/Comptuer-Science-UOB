@@ -236,7 +236,7 @@ Why it scores 8: it does all three parts (looks / is like, every day, one thing 
 
 ### Section C3: Writing (8 marks)
 
-Use the four-part guide below. Here is an example answer (Zarak's paragraph, with his two mistakes corrected, 118 words):
+Use the four-part guide below. Here is an example answer (Zarak's paragraph, with his two mistakes corrected, 117 words):
 
 > Three weeks ago, I went to my little sister's school for her assembly. Two hundred children were standing in rows in the yard. My grandfather was waiting at the very back, by the gate, in his wedding waistcoat. Nobody knew who he was. Laila read a story about the big snow and a lamb that lived for two days under the stones. When she finished, her teacher asked for the shepherd. Baba stepped forward, and two hundred heads turned round. A small boy asked, "Is the lamb still alive?" Everyone laughed at Baba's answer. I felt proud and shy. My grandfather didn't go to school when he was a boy, but that day, at sixty-eight, he came.
 
