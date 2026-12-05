@@ -96,7 +96,7 @@ That's a full day, like a real university timetable. If it's too much, do the tw
 | 4 | Spread: range, quartiles, box plots, variance, standard deviation | The spread of the flock | **Ready** |
 | 5 | Shape and position: skewness, outliers, percentiles, z-scores, describing a data set | How unusual is each lamb? | **Ready** |
 | 6 | Probability: experiments, sample spaces, events, the basic rules | Chance in the flock | **Ready** |
-| 7 | Counting and conditional probability: tree diagrams, independence, permutations, combinations | Coming | Coming |
+| 7 | Counting and conditional probability: tree diagrams, independence, permutations, combinations | Trees and counting in the flock | **Ready** |
 | 8 | **Midterm revision and midterm test** | Coming | Coming |
 | 9 | Bayes' theorem: tests, evidence and changing your mind | Coming | Coming |
 | 10 | Random variables, expected value, the binomial distribution | Coming | Coming |
