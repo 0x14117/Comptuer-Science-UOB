@@ -30,13 +30,13 @@ Imran looked embarrassed. "Part C. I read the whole text, every word, from the b
 
 "You didn't read the questions first?"
 
-"I forgot." Imran sighed. "I've been reading every word from the beginning for nineteen years. It's hard to stop in one week."
+"I forgot." Imran sighed. "I've been reading every word from the beginning all my life. It's hard to stop in one week."
 
 That evening, Zarak wrote the ninth line in his mistake diary:
 
 *Week 9. Questions first. Skim, scan, then read slowly only the part I need. Guess from the sentence, check the important ones. A word that LOOKS like an opinion can be a fact: can I check it? Read every NOT twice.*
 
-> **Big question for you:** Imran has been reading every word, from the beginning, for nineteen years, and found it hard to stop in one week. Zarak scanned for opinion "shapes" and stopped thinking. Both are habits. Which habits help you read, and which get in the way? Is it possible to change a nineteen-year habit in a week? In a semester?
+> **Big question for you:** Imran has been reading every word, from the beginning, all his life, and found it hard to stop in one week. Zarak scanned for opinion "shapes" and stopped thinking. Both are habits. Which habits help you read, and which get in the way? Is it possible to change a lifelong habit in a week? In a semester?
 
 ---
 
@@ -162,7 +162,7 @@ Close everything. Timer: **30 minutes**. **Read the questions in Part C before y
 
 ## Study tip
 
-**Change one habit at a time.** Imran couldn't change nineteen years of reading in one week, and neither can you. So choose **one** new habit, and do it every time, until it's automatic: **read the questions first**. Every quiz, every exam, every form, every day for a month. When that one's automatic, add the next.
+**Change one habit at a time.** Imran couldn't change a lifetime of reading in one week, and neither can you. So choose **one** new habit, and do it every time, until it's automatic: **read the questions first**. Every quiz, every exam, every form, every day for a month. When that one's automatic, add the next.
 
 ---
 
