@@ -285,7 +285,7 @@ The test: **could your grandmother understand it?** If yes, you understand it to
 - **Week 11:** linking words. Signposts are linking words for the ears.
 - **Week 14:** speaking: stress, intonation, slow and clear, and the practice interview.
 - **Programming:** every term in Part 4, and every error in Part 5, comes from your Programming course. Programming Week 15: **recursion**, Kaka Nai's mirrors.
-- **ICT Week 11:** presentations ("My Village Talk"). Today's talk uses the same skills, without the slides.
+- **ICT Week 11:** presentations (the *My Village* talk). Today's talk uses the same skills, without the slides.
 - **ICT Week 15:** AI and the future of work. Explaining technology simply is a skill no machine has replaced.
 - **Tomorrow:** the workshop: **Why I want to study computer science**: the essay, and the talk.
 
