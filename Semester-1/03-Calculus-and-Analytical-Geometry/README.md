@@ -98,7 +98,7 @@ That's a lot. If it's too much in one go, do Calculus in the morning, when your 
 
 | Week | Topic | Problem class | Status |
 |---|---|---|---|
-| 1 | Numbers and algebra: the number line, fractions, negatives, order of operations, powers and roots, expanding and factorising | Baba's grazing shares | Coming |
+| 1 | Numbers and algebra: the number line, fractions, negatives, order of operations, powers and roots, expanding and factorising | Baba's grazing shares | **Ready** |
 | 2 | Equations and inequalities: linear, simultaneous, quadratic; absolute value | Coming | Coming |
 | 3 | Coordinate geometry: points, distance, midpoint, slope, straight lines, circles, conic sections | Coming | Coming |
 | 4 | Functions and their graphs: domain, range, composition, inverse | Coming | Coming |
