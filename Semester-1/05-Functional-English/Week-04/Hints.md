@@ -12,7 +12,7 @@ Open this file only when you've been stuck on an exercise for **10 minutes**. Re
 
 **A3.** Say the base verb and listen to its **last sound**. t or d → **/ɪd/** (an extra syllable). p, k, s, sh, ch, f → **/t/**. Anything else → **/d/**. Watch: the **sound**, not the letter. "Watch" ends in a "ch" sound.
 
-**A4.** Three of these verbs are irregular: make, give, read, be, sleep... check which. Stop: double the p. Study: y → ied.
+**A4.** Five of these verbs are irregular: make, give, read, be and sleep. Check them on your card. Stop: double the p. Study: y → ied.
 
 **A5.** Start with *Last Saturday, I ...* Use your card: went, saw, ate, met, bought, came. *I was tired. My friends were...*
 
