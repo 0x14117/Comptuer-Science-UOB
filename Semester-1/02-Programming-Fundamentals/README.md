@@ -104,7 +104,7 @@ If one day is too much, do ICT in the morning and Programming in the evening.
 | 11 | Searching and sorting: linear search, binary search, selection and bubble sort | Sort Uncle's products by hand and by code | **Ready** |
 | 12 | Tuples, dictionaries, and 2D lists | Shop stock manager | **Ready** |
 | 13 | Files: read and write text and CSV; save your code on GitHub | Save and load the stock manager | **Ready** |
-| 14 | Errors and exceptions; testing with `assert`; clean code style | Make your programs crash-proof | Coming |
+| 14 | Errors and exceptions; testing with `assert`; clean code style | Make your programs crash-proof | **Ready** |
 | 15 | Recursion; problem decomposition; planning a bigger program | Start the final project | Coming |
 | 16 | **Final project and final test** | Final project: the Flock Manager | Coming |
 
