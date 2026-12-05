@@ -14,7 +14,7 @@
 
 ## Our story: Shahzeb's cup again (Statistics, Chapter 61)
 
-On Monday, Zarak took Laila's question to Sir Javed. *She measured 30 girls, not 300. How sure can she be?*
+On Monday, Zarak took Laila's question to Sir Javed. *She measured 30 children, not 300. How sure can she be?*
 
 Sir Javed listened, and nodded, and then asked something strange. "Do you still have your brother's cup? With the slips?"
 
@@ -68,11 +68,11 @@ Remember Week 1: the **population** is everyone (or everything) we want to know 
 - A **parameter** is a number about the **population**: its mean **μ**, its SD **σ**. Usually we **don't** know it. (That's why we take a sample.)
 - A **statistic** is a number worked out from a **sample**: its mean **x̄** ("x bar"), its SD **s**. We **do** know it.
 
-We use the statistic to **estimate** the parameter. Laila's 30 girls had x̄ = 140 cm. The mean height of **all** 300 girls, μ, is unknown. Laila's 140 is her estimate of μ.
+We use the statistic to **estimate** the parameter. Laila's 30 children had x̄ = 125 cm. The mean height of **all** 300 children, μ, is unknown. Laila's 125 is her estimate of μ.
 
-The problem: a **different** 30 girls would give a **different** x̄. So before we take the sample, X̄ is a **random variable**, just like the number on a dice. It has a distribution, called the **sampling distribution of the mean**.
+The problem: a **different** 30 children would give a **different** x̄. So before we take the sample, X̄ is a **random variable**, just like the number on a dice. It has a distribution, called the **sampling distribution of the mean**.
 
-> 💭 **Pause and think:** Why is μ **not** a random variable, but X̄ **is**? (Hint: if you measured all 300 girls twice, would you get the same μ? If you picked two different samples of 30, would you get the same x̄?)
+> 💭 **Pause and think:** Why is μ **not** a random variable, but X̄ **is**? (Hint: if you measured all 300 children twice, would you get the same μ? If you picked two different samples of 30, would you get the same x̄?)
 
 ---
 
@@ -201,17 +201,17 @@ P(X̄ > 12) = 1 − Φ(2.08) = 1 − 0.9812 = 0.0188
 
 **In words:** one wait over 12 minutes is common (40% of mornings). But a **mean** over 12 minutes, across 36 mornings, would happen less than 2 times in 100.
 
-### Worked example 5: Laila's 30 girls
+### Worked example 5: Laila's 30 children
 
-Laila's school has girls' heights with SD about 8 cm. She measured n = 30. The standard error is:
+The children at Laila's school have heights with SD about 10 cm. She measured n = 30. The standard error is:
 
 ```
-SD(X̄) = 8 ÷ √30 = 8 ÷ 5.477 = 1.46 cm
+SD(X̄) = 10 ÷ √30 = 10 ÷ 5.477 = 1.83 cm
 ```
 
-By the CLT, X̄ is about normal, so 95% of samples of 30 have a mean within 1.96 × 1.46 = **2.86 cm** of the true mean μ.
+By the CLT, X̄ is about normal, so 95% of samples of 30 have a mean within 1.96 × 1.83 = **3.58 cm** of the true mean μ.
 
-**In words:** Laila's 140 cm is probably within about 3 cm of the true mean height of all 300 girls. That's the answer to her question. Tomorrow, we'll turn it into a **confidence interval**.
+**In words:** Laila's 125 cm is probably within about 3½ cm of the true mean height of all 300 children. That's the answer to her question. Tomorrow, we'll turn it into a **confidence interval**.
 
 > 💭 **Pause and think:** Wolf visits in a week are Po(1.2): very skewed (lots of 0s and 1s, a few 4s). Would the mean of **3** weeks be close to normal? The mean of **30** weeks? Why does a more skewed population need a bigger n?
 
@@ -249,7 +249,7 @@ By the CLT, X̄ is about normal, so 95% of samples of 30 have a mean within 1.96
 
 ## Revision questions
 
-1. Which are parameters and which are statistics? (a) The mean height of all 300 girls at Laila's school. (b) The mean of Laila's 30 girls. (c) The SD of the 8 sample means in Zarak's table. (d) The proportion of all lambs in Buner born as twins.
+1. Which are parameters and which are statistics? (a) The mean height of all 300 children at Laila's school. (b) The mean of Laila's 30 children. (c) The SD of the 8 sample means in Zarak's table. (d) The proportion of all lambs in Buner born as twins.
 2. A population has μ = 50 and σ = 12. For samples of size n = 16, find E(X̄) and SD(X̄). What happens to SD(X̄) if n = 64?
 3. Bibi's eggs are N(56, 5²). Find the probability that (a) one egg weighs more than 58 g; (b) the mean of 25 eggs is more than 58 g.
 4. Lamb weights are N(3.9, 0.5²). Next spring, Baba will have about 16 lambs. Find the probability that their mean weight is between 3.8 and 4.0 kg.
@@ -276,7 +276,7 @@ By the CLT, X̄ is about normal, so 95% of samples of 30 have a mean within 1.96
 
 That evening, Zarak told Laila.
 
-"Your 140," he said. "It's probably within about three centimetres of the truth. For all three hundred girls."
+"Your 125," he said. "It's probably within about three and a half centimetres of the truth. For all three hundred children."
 
 "Probably," said Laila. "How probably?"
 
@@ -284,9 +284,9 @@ That evening, Zarak told Laila.
 
 Laila thought about that. "And the other five?"
 
-"Further away. Unlucky samples. Too many tall girls by chance, or too many small ones."
+"Further away. Unlucky samples. Too many tall children by chance, or too many small ones."
 
-"I measured them at break," said Laila slowly. "By the water tap. Class 9 and 10 go there first. Then the little ones come after."
+"I measured them at break," said Laila slowly. "By the water tap. Class 4 and 5 go there first. Then the little ones come after."
 
 Zarak stopped. "How many little ones did you measure?"
 
@@ -294,11 +294,11 @@ Laila counted on her fingers. "Not many. Break was nearly over."
 
 They looked at each other.
 
-"The formula only works," said Zarak, "if the sample is **random**. If it's the girls who get to the tap first..." He didn't finish. Week 1. Shahzeb's cup. The spoon of daal from a pot nobody had stirred.
+"The formula only works," said Zarak, "if the sample is **random**. If it's the children who get to the tap first..." He didn't finish. Week 1. Shahzeb's cup. The spoon of daal from a pot nobody had stirred.
 
 Laila was quiet for a moment. Then she said, "The sweaters still fitted. Only two left over."
 
-"Then you were lucky," said Zarak, "or the big girls and the little girls aren't as different as you think." He smiled. "Next time, use the cup."
+"Then you were lucky," said Zarak, "or the big ones and the little ones balanced out somehow." He smiled. "Next time, use the cup."
 
 On the shelf above the stove, Shahzeb's cup sat with its twenty slips, small and honest, waiting.
 

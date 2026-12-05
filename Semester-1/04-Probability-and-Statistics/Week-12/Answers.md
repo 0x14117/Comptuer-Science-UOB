@@ -144,7 +144,7 @@ P(−0.5 < Z < 1.5) = 0.9332 − (1 − 0.6915) = 0.9332 − 0.3085 = **0.6247**
 **A3.** P(W > 4.2): z = 0.6. 1 − 0.7257 = **0.2743**.
 P(3.6 < W < 4.6): z = −0.6 and 1.4. Φ(1.4) − Φ(−0.6) = 0.9192 − 0.2743 = **0.6449**.
 
-**A4.** z = (150 − 140) ÷ 8 = 1.25. P = 1 − 0.8944 = **0.1056**. 300 × 0.1056 ≈ **32 girls**.
+**A4.** z = (140 − 125) ÷ 10 = 1.5. P = 1 − 0.9332 = **0.0668**. 300 × 0.0668 ≈ **20 children**.
 
 **A5.** (a) **Yes**: measured; the small random errors of the scoop make a bell around its average.
 (b) **No**: a small **count**. Poisson.
@@ -173,8 +173,8 @@ P(175 < T < 185) = Φ(1.67) − Φ(−1.67) = 0.9525 − 0.0475 = **0.905**. Abo
 **C13.** (a) P(one over 4.5) = 0.1151. Both: 0.1151 × 0.1151 = **0.0132**.
 (b) P(one is **not** under 3.0) = 1 − 0.0359 = 0.9641. P(neither) = 0.9641² = 0.9295. P(at least one) = 1 − 0.9295 = **0.0705**.
 
-**C14.** z = (158 − 140) ÷ 8 = **2.25**. That's outside −1.96 to 1.96, so **yes**, Laila is unusually tall for her school.
-P(taller) = 1 − Φ(2.25) = 1 − 0.9878 = **0.0122**. Only about 1 girl in 80 is taller than Laila.
+**C14.** z = (145 − 125) ÷ 10 = **2**. That's just outside −1.96 to 1.96, so **yes**, Laila is unusually tall for her school (only just).
+P(taller) = 1 − Φ(2) = 1 − 0.9772 = **0.0228**. Only about 1 child in 44 is taller than Laila.
 
 **C15.** Maths: z = (70 − 60) ÷ 5 = **2**. Φ(2) = 0.9772: she beat about **97.7%** of the class.
 Physics: z = (80 − 65) ÷ 10 = **1.5**. Φ(1.5) = 0.9332: she beat about **93.3%**.
@@ -184,11 +184,11 @@ She did **better in maths**, compared with the class, even though her physics ma
 
 **D16.** 68% is within 1 SD. **μ = 50** (halfway), **σ = 10**.
 
-**D17.** Small: z = (135 − 140) ÷ 8 = −0.625 ≈ −0.63. P = 1 − Φ(0.63) = 1 − 0.7357 = **0.2643**.
-Large: z = (150 − 140) ÷ 8 = 1.25. P = 1 − 0.8944 = **0.1056**.
-Medium: 1 − 0.2643 − 0.1056 = **0.6301**.
-For 300 girls: small 300 × 0.2643 = 79.3; medium 300 × 0.6301 = 189.0; large 300 × 0.1056 = 31.7.
-Order about **79 small, 189 medium and 32 large**. (A careful Miss Saima might order one or two extra of each.)
+**D17.** Small: z = (120 − 125) ÷ 10 = −0.5. P = 1 − Φ(0.5) = 1 − 0.6915 = **0.3085**.
+Large: z = (135 − 125) ÷ 10 = 1. P = 1 − 0.8413 = **0.1587**.
+Medium: 1 − 0.3085 − 0.1587 = **0.5328**.
+For 300 children: small 300 × 0.3085 = 92.6; medium 300 × 0.5328 = 159.8; large 300 × 0.1587 = 47.6.
+Order about **93 small, 160 medium and 48 large**. (A careful Miss Saima might order one or two extra of each.)
 
 **D18.** P(none of 10 under 3.0) = 0.9641¹⁰ = 0.694. P(at least one) = 1 − 0.694 = **0.306**. There's about a 30% chance that at least one of 10 lambs is under 3 kg.
 

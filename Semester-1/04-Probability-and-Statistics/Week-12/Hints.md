@@ -12,7 +12,7 @@ Open this file only when you've been stuck on a problem for **10 minutes**. Read
 
 **A3.** z for 4.2 is 0.6. For 3.6 and 4.6: z = −0.6 and 1.4.
 
-**A4.** z = (150 − 140) ÷ 8 = 1.25. Then multiply the probability by 300.
+**A4.** z = (140 − 125) ÷ 10 = 1.5. Then multiply the probability by 300.
 
 **A5.** Ask: measured or counted? One peak, symmetric? Or a long tail on one side?
 
@@ -40,7 +40,7 @@ Open this file only when you've been stuck on a problem for **10 minutes**. Read
 
 **C13.** (a) P(one over 4.5) = 0.1151. Independent: multiply. (b) 1 − P(neither under 3.0).
 
-**C14.** z = (158 − 140) ÷ 8. The middle 95% is z from −1.96 to 1.96.
+**C14.** z = (145 − 125) ÷ 10. The middle 95% is z from −1.96 to 1.96.
 
 **C15.** Work out both z-scores. The bigger z is the better result, compared with the class. "Beat" = Φ(z).
 
@@ -50,7 +50,7 @@ Open this file only when you've been stuck on a problem for **10 minutes**. Read
 
 **D16.** 68% is within 1 SD. The mean is halfway between 40 and 60.
 
-**D17.** Small: z = (135 − 140) ÷ 8 = −0.625 ≈ −0.63. Large: z = 1.25. Medium = 1 − small − large.
+**D17.** Small: z = (120 − 125) ÷ 10 = −0.5. Large: z = 1. Medium = 1 − small − large.
 
 **D18.** P(one lamb is **not** under 3.0) = 0.9641. P(none of 10) = 0.9641¹⁰.
 

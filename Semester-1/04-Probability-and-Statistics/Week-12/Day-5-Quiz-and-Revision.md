@@ -10,7 +10,7 @@
 
 - **Yesterday:** 20 practice problems on the normal distribution. And Laila's sweaters.
 - **Today:** revise the week in 20 minutes, a 30-minute quiz, then mark it.
-- **Next week:** **samples**. Laila measured 30 girls, not 300. How close is a sample's mean to the truth? The **central limit theorem**, and **confidence intervals**.
+- **Next week:** **samples**. Laila measured 30 children, not 300. How close is a sample's mean to the truth? The **central limit theorem**, and **confidence intervals**.
 
 ## Our story: The second number (Statistics, Chapter 60)
 
@@ -47,7 +47,7 @@ Twelve "one things".
 | 1 | **Normal** X ~ N(μ, σ²): bell, symmetric, one peak, mean = median = mode = μ; **second number = variance**. **68–95–99.7** within 1, 2, 3 SDs. **Standardise:** z = (x − μ) ÷ σ, Z ~ N(0, 1). **Table:** Φ(z) = area to the left. P(Z > z) = 1 − Φ(z); Φ(−z) = 1 − Φ(z); between = Φ(b) − Φ(a). **Sketch, shade, standardise, table, sentence.** Lambs N(3.9, 0.5²): P(W < 4.5) = 0.8849. Sir Javed's board with nails. |
 | 2 | **Backwards:** probability → z → **x = μ + zσ**. "Top 10%" → area to the left 0.90. **Middle 95%: μ ± 1.96σ.** Unknown μ or σ: solve x = μ + zσ. Haji Rahim's tin: σ = 15 → μ = 1035 g; σ = 5 → μ = 1012 g. Khan Coach σ = 3.65. |
 | 3 | 100 eggs: mean 56.0, SD 5.0; 68, 97, 100 within 1, 2, 3 SDs. Small 10 (model 11.5), medium 68 (67.3), large 22 (21.2). Expected price Rs 30.70. Jumbo line 64.2 g. `normal.py`: `phi` with 1000 rectangles; the board with nails is B(12, ½). |
-| 4 | 20 problems. Laila's sweaters: 79, 189, 32. Old lambs N(3.35, 0.42²): 10 of 20 over 4.0 kg has P ≈ 0.00000007. "Top means turn it round." |
+| 4 | 20 problems. Laila's sweaters: 93, 160, 48. Old lambs N(3.35, 0.42²): 10 of 20 over 4.0 kg has P ≈ 0.00000007. "Top means turn it round." |
 
 ### Quick self-test (out loud)
 

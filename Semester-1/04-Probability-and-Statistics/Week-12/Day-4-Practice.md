@@ -16,15 +16,15 @@
 
 On Tuesday, Laila came home with a job.
 
-"Miss Saima has to order winter sweaters for the whole school," she said, taking off her shoes at the door. "Three hundred girls. Small, medium and large. The shop in Mingora needs to know how many of each by Friday, or they won't come before the snow." She put her bag down. "Last year she guessed, and forty girls had sweaters down to their knees, and the big girls in Class 10 couldn't get their arms in."
+"Miss Saima has to order winter sweaters for the whole school," she said, taking off her shoes at the door. "Three hundred children. Small, medium and large. The shop in Mingora needs to know how many of each by Friday, or they won't come before the snow." She put her bag down. "Last year she guessed, and forty children had sweaters down to their knees, and the big ones in Class 5 couldn't get their arms in."
 
 "So what's the job?"
 
-"She asked me to measure some girls. Because I measured the walking times." Laila looked proud and worried at the same time. "But I can't measure three hundred. I measured thirty, at break."
+"She asked me to measure some children. Because I measured the walking times." Laila looked proud and worried at the same time. "But I can't measure three hundred. I measured thirty, at break."
 
-She showed Zarak her list. Thirty heights, in centimetres. Zarak found the mean and SD: **140 cm** and **8 cm**. He drew the histogram. A bell, roughly. A little bumpy, as thirty always are, but a bell.
+She showed Zarak her list. Thirty heights, in centimetres. Zarak found the mean and SD: **125 cm** and **10 cm**. He drew the histogram. A bell, roughly. A little bumpy, as thirty always are, but a bell.
 
-"The shop says small is for girls under 135 cm," said Laila, "and large for over 150. Medium in between."
+"The shop says small is for children under 120 cm," said Laila, "and large for over 135. Medium in between."
 
 They sat at the kitchen table together, with the normal table and Zarak's calculator, and worked it out. It's problem D17 today, so you can do it too.
 
@@ -34,7 +34,7 @@ That afternoon, Zarak did the twenty problems. He got 19½. He lost half a mark 
 
 *Top means turn it round*, he wrote in the margin. *Sketch first. A "top" answer must be above μ.*
 
-> **Big question for you:** Laila measured only 30 girls, but the order is for 300. Miss Saima will spend the school's money on Laila's three numbers. How sure can Laila be? What would make you trust her numbers more? (You'll learn how to put a number on "how sure" next week.)
+> **Big question for you:** Laila measured only 30 children, but the order is for 300. Miss Saima will spend the school's money on Laila's three numbers. How sure can Laila be? What would make you trust her numbers more? (You'll learn how to put a number on "how sure" next week.)
 
 ---
 
@@ -59,7 +59,7 @@ That afternoon, Zarak did the twenty problems. He got 19½. He lost half a mark 
 
 **A3 🟡** Lamb weights W ~ N(3.9, 0.5²). Find P(W > 4.2) and P(3.6 < W < 4.6).
 
-**A4 🟡** The heights of the girls at Laila's school are N(140, 8²) cm. Find the probability that a girl is taller than 150 cm. About how many of the 300 girls is that?
+**A4 🟡** The heights of the children at Laila's school are N(125, 10²) cm. Find the probability that a child is taller than 140 cm. About how many of the 300 children is that?
 
 **A5 🟠** Which of these could be modelled by a normal distribution? For each one that can't, say why.
 (a) The weights of "1 kg" flour bags from Haji Rahim's tin.
@@ -91,7 +91,7 @@ That afternoon, Zarak did the twenty problems. He got 19½. He lost half a mark 
 
 **C13 🟡** Two lambs are born, and their weights are independent, each N(3.9, 0.5²). Find the probability that (a) **both** weigh more than 4.5 kg; (b) **at least one** weighs less than 3.0 kg.
 
-**C14 🟡** Laila is 158 cm tall. Using N(140, 8²), find her z-score. Is she unusually tall for her school (outside the middle 95%)? What proportion of girls are taller than her?
+**C14 🟡** Laila is 145 cm tall. Using N(125, 10²), find her z-score. Is she unusually tall for her school (outside the middle 95%)? What proportion of the children are taller than her?
 
 **C15 🟠** Sana got 70 in a maths test where the marks were N(60, 5²), and 80 in a physics test where the marks were N(65, 10²). In which test did she do better, **compared with the class**? Use z-scores, and find the proportion of the class she beat in each.
 
@@ -101,7 +101,7 @@ That afternoon, Zarak did the twenty problems. He got 19½. He lost half a mark 
 
 **D16 🟢** A normal distribution has 68% of its values between 40 and 60. Find μ and σ.
 
-**D17 🟡** **Laila's sweaters.** Heights are N(140, 8²) cm. Small is for girls under 135 cm, large for girls over 150 cm, and medium for the rest. Find the probability of each size (use z to 2 decimal places), and how many sweaters of each size Miss Saima should order for 300 girls.
+**D17 🟡** **Laila's sweaters.** Heights are N(125, 10²) cm. Small is for children under 120 cm, large for children over 135 cm, and medium for the rest. Find the probability of each size, and how many sweaters of each size Miss Saima should order for 300 children.
 
 **D18 🟡** P(a lamb weighs less than 3.0 kg) = 0.0359 (Day 1). Next spring, 10 lambs are born, independently. Find the probability that **at least one** weighs less than 3.0 kg. (Week 10: 1 − P(none).)
 
@@ -160,15 +160,15 @@ Add each mistake to your mistake diary.
 - **Week 5:** z-scores to compare across groups (C15).
 - **Week 10:** the binomial, joined with the normal (D18, D20).
 - **Week 1:** measurement bias: the hook scale and the digital scale (D20d).
-- **Weeks 13 and 14:** D20(c) is the start of a hypothesis test, and Laila's 30 girls are a **sample**: next week asks how sure a sample can make us.
+- **Weeks 13 and 14:** D20(c) is the start of a hypothesis test, and Laila's 30 children are a **sample**: next week asks how sure a sample can make us.
 
 ## End of Statistics, Chapter 59
 
 The sweaters came on the Thursday before the snow, on the roof of a Flying Coach, in three big plastic bags tied with string.
 
-Miss Saima and Laila gave them out in the yard, class by class. Laila had a list. Small: **79**. Medium: **189**. Large: **32**.
+Miss Saima and Laila gave them out in the yard, class by class. Laila had a list. Small: **93**. Medium: **160**. Large: **48**.
 
-At the end, there were two small sweaters left over, and the medium bag was empty. One girl in Class 9 needed a large and there wasn't one, so she swapped with a girl in Class 10 whose large was too big, and it worked out.
+At the end, there were two small sweaters left over, and the medium bag was empty. One boy in Class 5 needed a large and there wasn't one, so he swapped with a girl in Class 4 whose large was too big, and it worked out.
 
 "Two left over," said Miss Saima. "Out of three hundred." She looked at Laila. "Last year it was forty."
 
