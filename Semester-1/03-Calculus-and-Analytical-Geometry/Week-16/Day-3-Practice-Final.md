@@ -24,7 +24,7 @@ Zarak read the whole paper first. Then Section C, as always, because that was wh
 
 C2, the curve sketch, went well, until the end. He found the intercepts, the stationary points, and the shape. He drew a careful sketch. He moved on.
 
-When they marked it, he got **63/70**. He'd lost two marks in C2: he'd found the inflection point at x = 1, and then never put it on his sketch, or written it in the answer. He'd done the work, and left it in the margin. Two marks in B, a slip in a chain rule (he wrote e^(3x) for its derivative, and forgot the 3), and three marks spread around the rest: a missing + C, a missing unit, and a rounding.
+When they marked it, he got **63/70**. He'd lost two marks in C2: he'd found the inflection point at x = 1, and then never put it on his sketch, or written it in the answer. He'd done the work, and left it in the margin. One more mark in B6: a slip in the chain rule (he wrote e^(3x) for the derivative of e^(3x), and forgot the 3). And four more, one at a time, spread round the paper: a missing + C, a missing unit, a rounding, and a sign.
 
 "The easy steps," he said. "And the last line. Number fifteen and number eight."
 
