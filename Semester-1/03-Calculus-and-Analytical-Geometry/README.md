@@ -111,7 +111,7 @@ That's a lot. If it's too much in one go, do Calculus in the morning, when your 
 | 11 | Applications of derivatives: rates of change, maxima and minima, curve sketching, Newton's method | How deep is the well? | **Ready** |
 | 12 | Integration: antiderivatives, indefinite integrals, substitution | The flock on the road | **Ready** |
 | 13 | The definite integral: Riemann sums, area, the Fundamental Theorem | Baba's field, exactly | **Ready** |
-| 14 | Applications of integration: area between curves, volumes, average value, numerical integration | Coming | Coming |
+| 14 | Applications of integration: area between curves, volumes, average value, numerical integration | Fourteen and a quarter | **Ready** |
 | 15 | Sequences and series; vectors; a first look at functions of two variables | Coming | Coming |
 | 16 | **Final revision and final test** | Coming | Coming |
 
