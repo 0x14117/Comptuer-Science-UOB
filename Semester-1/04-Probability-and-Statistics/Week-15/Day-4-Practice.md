@@ -149,7 +149,7 @@ Problems B8, B9, C11 and C15 are Chacha's phones.
 
 **C14 🟡** Bibi measures one ewe's milk (litres a day) every 2 weeks after lambing, and Zarak fits a straight line. The residuals, in order of weeks, are:
 
-−0.3, +0.1, +0.3, +0.2, −0.1, −0.4
+−0.3, +0.1, +0.3, +0.2, −0.1, −0.2
 
 (a) Check that they add up to 0 (they always do).
 (b) Describe the pattern. What does it tell you about the line?

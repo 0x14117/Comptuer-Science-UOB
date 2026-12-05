@@ -104,7 +104,7 @@ That's a full day, like a real university timetable. If it's too much, do the tw
 | 12 | The normal distribution | The egg basket | **Ready** |
 | 13 | Sampling, the central limit theorem, confidence intervals | A thousand samples | **Ready** |
 | 14 | Hypothesis testing | The hook scale | **Ready** |
-| 15 | Correlation and regression | Coming | Coming |
+| 15 | Correlation and regression | Eleven books | **Ready** |
 | 16 | **Final revision and final test** | Coming | Coming |
 
 ---
