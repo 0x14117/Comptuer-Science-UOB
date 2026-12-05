@@ -22,11 +22,11 @@ He drew a big circle on the board, and inside it, a small one.
 
 "The big circle is everyone you want to know about. The **population**. The small circle is the people you actually ask. The **sample**. All of statistics is about one question: when can the small circle tell you the truth about the big one?"
 
-He turned to the class. "Here's a story. Before an election, a newspaper wanted to know who would win. It telephoned ten thousand people and asked them. Ten thousand! A huge sample. It said party A would win easily. Party B won easily. Why?"
+He turned to the class. "Here's a story. Before an election, a newspaper wanted to know who would win. It took names from telephone books and lists of car owners, and posted questions to ten million people. More than two million answered. Two million! A huge sample. It said party A would win easily. Party B won easily. Why?"
 
 Silence. Then Sana: "Sir, maybe only rich people had telephones?"
 
-Sir Javed pointed at her with the marker. "Exactly that. It really happened, in America, nearly a hundred years ago. In those days, only richer families had telephones, and richer families voted differently. Ten thousand people, all from the wrong part of the big circle. The sample was **big**, but it was **biased**. A big biased sample is just a big mistake."
+Sir Javed pointed at her with the marker. "Exactly that. It really happened, in America, nearly a hundred years ago. In those days, only richer families had telephones and cars, and richer families voted differently. Two million people, mostly from the wrong part of the big circle. The sample was **big**, but it was **biased**. A big biased sample is just a big mistake."
 
 Zarak sat very still. He was thinking of Bibi, at the gate, with the washing.
 
@@ -137,7 +137,7 @@ Sir Javed's census work used **clusters**: the country is split into small areas
 
 ## Part 3: How samples lie: bias
 
-**Bias** **[N8]** is a mistake in the **method** that pushes the answer the **same wrong way** every time. Taking a bigger sample does **not** fix bias. (Remember the telephone poll: 10 000 people, still wrong.)
+**Bias** **[N8]** is a mistake in the **method** that pushes the answer the **same wrong way** every time. Taking a bigger sample does **not** fix bias. (Remember the telephone poll: two million answers, still wrong.)
 
 Here are the most common kinds. Learn to spot them: they're everywhere.
 
@@ -145,7 +145,7 @@ Here are the most common kinds. Learn to spot them: they're everywhere.
 
 The sample doesn't represent the population, because of **how** it was chosen.
 
-- The telephone poll (only richer families had phones).
+- The telephone poll (names from telephone books and car lists: only richer families had phones and cars).
 - Asking about bus services, but only asking people **at the bus stop** (people who gave up on buses aren't there).
 - Baba's memory (keeps the big lambs, loses the small ones). This is sometimes called **survivorship bias**: you only see the ones that "survived" in your memory.
 
