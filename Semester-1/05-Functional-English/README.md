@@ -105,7 +105,7 @@ That's a full day, like a real university timetable. English fits well at the **
 | 9 | Reading skills: skimming, scanning, the main idea, words from context | The medicine leaflet | **Ready** |
 | 10 | Joining ideas: conjunctions; compound and complex sentences; punctuation | Join the sentences | **Ready** |
 | 11 | Paragraph writing: topic sentence, support, conclusion; linking words | My first paragraph | **Ready** |
-| 12 | Summary and paraphrase; using sources honestly | Summarise the news | Coming |
+| 12 | Summary and paraphrase; using sources honestly | Summarise the news | **Ready** |
 | 13 | Emails and formal letters; the application letter | The scholarship letter | Coming |
 | 14 | Speaking and listening: introductions, questions, telephone English, pronunciation | The practice interview | Coming |
 | 15 | The short essay and the short talk; English for computer science | Why I want to study computer science | Coming |
