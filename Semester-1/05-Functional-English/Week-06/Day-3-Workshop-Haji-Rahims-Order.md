@@ -23,7 +23,7 @@ The top was easy: the date, Haji Rahim's name, the shop's address in Daggar. The
 *Dear Sir or Madam,*
 *I would like to order the following goods:*
 
-Then the list. He made it a table, the way he'd learned on Monday, with three columns: **Item**, **Quantity**, and **Notes**.
+Then the list. He wanted a table, but tables were next week's ICT lesson, so he made a neat list instead, one item per line, with the quantity in **bold**, the way he'd learned on Tuesday.
 
 *Rice. 50 kg. (Basmati, in 10 kg bags.)*
 *Sugar. 30 kg.*
@@ -97,7 +97,7 @@ These are Haji Rahim's notes, translated from Urdu, but not yet in correct Engli
 
 ## Task 2: Write the order (15 minutes)
 
-Write Haji Rahim's complete order to the wholesaler. If you have a computer, type it in Word, with the items in a **table** (ICT Week 6). Otherwise, write it neatly in your notebook.
+Write Haji Rahim's complete order to the wholesaler. If you have a computer, type it in Word, as a neat list with one item per line and the quantities in **bold** (ICT Week 6). Otherwise, write it neatly in your notebook. (Next week, in ICT Week 7, you'll learn tables: come back then and turn your list into a table.)
 
 Include, in this order:
 1. The **date**, and Haji Rahim's **name** and **address** (*Haji Rahim General Store, Main Bazaar, Daggar, Buner*).
@@ -180,7 +180,7 @@ Write your mark in [PROGRESS.md](../../../PROGRESS.md), under English, Week 6.
 ## Checklist: tick when done
 
 - [ ] Sorted Haji Rahim's ten items, and wrote every quantity correctly.
-- [ ] Wrote (or typed) the full order, with a table and three questions.
+- [ ] Wrote (or typed) the full order, with a neat list and three questions.
 - [ ] Wrote my family's shopping list and eight sentences about it.
 - [ ] Found Shahzeb's 10 mistakes.
 - [ ] Recorded my phone order and my four answers, and improved one line.
@@ -199,7 +199,7 @@ Write your mark in [PROGRESS.md](../../../PROGRESS.md), under English, Week 6.
 ## Connections: how today links to everything else
 
 - **Days 1 and 2:** quantities, countable and uncountable, pronouns and agreement, all in one real document.
-- **ICT Week 6:** Word. Your order uses a table, bold headings and a clear layout: exactly what you're learning there.
+- **ICT Weeks 6 and 7:** Word. Your order uses bold, a clear layout and one item per line: exactly what you're learning in Week 6. Next week's tables will make it even clearer.
 - **Statistics:** an order is data: items (categories) and quantities (numbers). Haji Rahim's thirty years of orders would show which goods sell best, and when.
 - **Week 13 (later):** formal letters and emails. *Dear Sir or Madam ... Yours faithfully* is your first formal letter.
 
