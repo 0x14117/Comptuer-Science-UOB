@@ -157,10 +157,10 @@ Check it with the directions we know:
 
 **Step 3: the steepest.** By the dot product, ∇h · **u** = |∇h| × |**u**| × cos θ = |∇h| cos θ, where θ is the angle between **u** and ∇h. This is biggest when cos θ = 1, that is, θ = 0: when you walk **in the direction of ∇h**.
 
-- Steepest direction: along ⟨−0.6, −0.8⟩: 0.6 west and 0.8 south for each metre. That points straight towards the **top** (0, 0) from (120, 80), which makes sense for a round dome.
+- Steepest direction: along ⟨−0.6, −0.8⟩: 0.6 west and 0.8 south for each metre. Surprise: that is **not** straight at the top! From (120, 80), the top is along ⟨−120, −80⟩, which is the direction ⟨−3, −2⟩, but ∇h is ⟨−3, −4⟩. The steepest way turns more to the **south**, because the hill is steeper north–south (Problem 2). On an oval hill, the steepest way up doesn't aim at the top. (Practice problem D20 measures how much steepness you lose by aiming at the top.)
 - Steepest slope: |∇h| = √(0.36 + 0.64) = √1 = **1**. A gradient of 1: **45°**.
 
-So: the path, going west, is 31°. Straight south is 38.7°. Straight at the top is **45°**, the steepest of all.
+So: the path, going west, is 31°. Straight south is 38.7°. Along ∇h it is **45°**, the steepest of all.
 
 > 💭 **Pause and think:** Goats go straight up. People zigzag. Why? (A zigzag path doesn't point at ∇h. What does that do to cos θ?)
 
