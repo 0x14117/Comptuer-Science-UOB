@@ -24,7 +24,7 @@ Open this file only when you've been stuck on an exercise for **10 minutes**. Re
 
 **B7.** Capitals go on: names of people, places, days, months, languages, and **I**. "Sheep", "teacher" and "river" are ordinary nouns. "Madam Gulnaz" is a name: both words get a capital.
 
-**B8.** Each line has **two** verbs and **two** subjects. Change the comma into a full stop, and give the second sentence a capital. (Keep "Wagon" with a capital in (b): it's the name of the bus in our story.)
+**B8.** Each line has **two** verbs and **two** subjects. Change the comma into a full stop, and give the second sentence a capital. (Keep "Wagon" with a capital in (b): it's the name of the minibus Zarak takes to college.)
 
 **B9.** **Place, then time.** Which bracket answers "where?" and which answers "when?"
 
