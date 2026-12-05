@@ -167,7 +167,7 @@ Write your mark in [PROGRESS.md](../../../PROGRESS.md), under English, Week 5.
 ## Connections: how today links to everything else
 
 - **Days 1 and 2:** all three futures, and every article checked.
-- **ICT Week 5:** if you've learned to make a table in Word (or you're about to), type your three-month plan as a neat table, and print it.
+- **ICT Week 5:** number systems. Your calendar is a number system too: 12 months, 7 days, 24 hours. Next week, in ICT Week 6, you'll start Word: type your three-month plan as a neat table, and print it.
 - **Programming:** a plan with steps and dates is like an **algorithm** with a timeline. And a "?" in a plan is like a value you'll get from `input()` later.
 - **Statistics:** "I think I'll pass" is a guess. "I've passed 4 of 4 quizzes, so I'll probably pass" is a prediction from **data**. Statistics turns "will" into "how likely".
 
