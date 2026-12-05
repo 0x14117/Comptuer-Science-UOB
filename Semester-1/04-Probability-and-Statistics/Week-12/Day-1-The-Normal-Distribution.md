@@ -257,7 +257,7 @@ A normal model is a **bad** idea when:
 
 ### Worked example 6: Bibi's eggs
 
-Bibi's hens lay eggs whose weights are about N(56, 5²) grams. Chacha calls an egg **large** if it weighs over 60 g. What proportion of Bibi's eggs are large?
+Bibi's hens lay eggs whose weights are about N(56, 5²) grams. Haji Rahim, who buys eggs for his shop in the bazaar, calls an egg **large** if it weighs over 60 g. What proportion of Bibi's eggs are large?
 
 ```
 z = (60 − 56) ÷ 5 = 0.8
