@@ -30,7 +30,7 @@ And half a mark in Part C, the phone message. His helper had been Imran, who'd r
 
 They looked at each other, and both started laughing, because each of them was a little bit right. *Teens and tens*, Zarak wrote in his diary. *If in doubt, ask: "Is that one-five or five-oh?"*
 
-Imran had 21. He'd written *Good night* for arriving at a dinner at eight. "In Pashto, it's polite," he said. "In English, apparently, it means I'm leaving before I've arrived." But he didn't seem to mind much. On Wednesday, after his practice interview, Sir Rahim had told him he was the most natural speaker in the class, and that if he could learn to **stop**, he'd be the best.
+Imran had 21. He'd written *Good night* for arriving at a dinner at eight. "Half the people I know say it like that," he said. "In English, apparently, it means I'm leaving before I've arrived." But he didn't seem to mind much. On Wednesday, after his practice interview, Sir Rahim had told him he was the most natural speaker in the class, and that if he could learn to **stop**, he'd be the best.
 
 "I'm learning to stop," said Imran. "It's the hardest thing I've ever done."
 

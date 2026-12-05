@@ -150,10 +150,10 @@ That evening, Zarak did the twenty exercises, and got **19 out of 20**. Half a m
 ## Section C: The telephone
 
 **C11 🟢** Put this phone call in order.
-(a) *"Of course. Could I have your name, please?"*
+(a) *"Of course. Could you spell your name, please?"*
 (b) *"Good morning, University of Buner library. How can I help you?"*
 (c) *"Thank you for your help. Goodbye."*
-(d) *"Good morning. I'm calling about the laptop service. Could you tell me how I can book a laptop?"*
+(d) *"Good morning. My name is Zarak Khan. I'm calling about the laptop service. Could you tell me how I can book a laptop?"*
 (e) *"Zarak Khan. Z for zebra, A for apple, R for radio, A for apple, K for king."*
 (f) *"Thank you, Mr Khan. You're booked for Monday at two. Goodbye."*
 (g) *"You can book at the front desk, or I can book one for you now."*

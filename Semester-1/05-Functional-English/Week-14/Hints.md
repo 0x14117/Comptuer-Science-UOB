@@ -34,7 +34,7 @@ Open this file only when you've been stuck on an exercise for **10 minutes**. Re
 
 ## Section C: The telephone
 
-**C11.** It starts with the person who **answers** (the library). The caller says who they are and why they're calling. The booking comes after the name. Two goodbyes end it.
+**C11.** It starts with the person who **answers** (the library). The caller says who they are and why they're calling. The spelling comes just before the booking is confirmed. Two goodbyes end it.
 
 **C12.** The six words you need, mixed up: *back, take, again, speak, back, on*. Say each sentence aloud; the right word will sound right.
 
