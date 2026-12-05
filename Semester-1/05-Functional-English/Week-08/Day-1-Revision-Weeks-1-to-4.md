@@ -95,7 +95,7 @@ Don't skip the weeks you feel good about. The weak spots you don't know about ar
 
 ### Warm-up exercises
 
-**W1.** Write the five nouns and three verbs in this sentence, and say which nouns are proper: *Every evening, Baba opens the gate in Daggar and counts the sheep while Laila reads to Bibi.*
+**W1.** Write the seven nouns and three verbs in this sentence, and say which nouns are proper: *Every evening, Baba opens the gate in Daggar and counts the sheep while Laila reads to Bibi.*
 
 **W2.** Look up "scholarship" in your dictionary (or remember it). Write: (a) its number of syllables and which one is stressed; (b) its part of speech; (c) your own sentence with it.
 

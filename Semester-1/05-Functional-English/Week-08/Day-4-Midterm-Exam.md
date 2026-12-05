@@ -129,7 +129,7 @@ Zarak read the whole paper. Three minutes. Then he wrote his time plan at the to
 
 *A day you will never forget.*
 
-He didn't even have to think. He saw it: two hundred children on the ground in Laila's school, Miss Saima at the front, and Baba standing up at the back in his brown waistcoat with the gold thread.
+He didn't even have to think. He saw it: two hundred children in rows in the yard of Laila's school, Miss Saima at the front, and Baba at the very back, by the gate, in his brown waistcoat with the gold thread.
 
 He planned for five minutes: the **scene** in the past continuous, the **events** in the past simple, then how he felt. Then he wrote. When he counted, it was 118 words, and the last sentence was the one he'd been saving all week:
 

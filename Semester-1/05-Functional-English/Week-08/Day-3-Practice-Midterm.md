@@ -215,7 +215,7 @@ Now, in the evening, at the kitchen table, he took his grammar card and wrote on
 
 *C3 FIRST. 25 MINUTES. COUNT THE WORDS.*
 
-Then he took a clean page, watched the kitchen clock for twenty-five minutes, and wrote about Baba again. All of it, this time. The grey beard, the flock book, the snow, the lamb. One hundred and twelve words, and a last sentence that he was proud of.
+Then he took a clean page, watched the kitchen clock for twenty-five minutes, and wrote about Baba again. All of it, this time. The grey beard, the flock book, the snow, the lamb. One hundred and seventeen words, and a last sentence that he was proud of.
 
 *He has never been to school, but he can read a whole hillside of sheep.*
 

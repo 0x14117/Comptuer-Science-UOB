@@ -24,7 +24,7 @@ On Monday, Madam Gulnaz gave back the papers.
 
 Zarak went through it slowly, one red mark at a time, the way he'd learned to do in Statistics.
 
-C3: **6 out of 8**. Madam Gulnaz had written at the bottom: *118 words. A real story, and a last sentence I'll remember. Finished on time. Well done.* And then, underneath: *But.* Two red lines. In the middle of the paragraph, a comma joining two sentences: *Baba was standing at the back, nobody knew who he was.* One mark. And one sentence where the past had gone missing: *When Miss Saima asked for the shepherd, Baba stand up.* One mark.
+C3: **6 out of 8**. Madam Gulnaz had written at the bottom: *118 words. A real story, and a last sentence I'll remember. Finished on time. Well done.* And then, underneath: *But.* Two red lines. In the middle of the paragraph, a comma joining two sentences: *Baba was standing by the gate, nobody knew who he was.* One mark. And one sentence where the past had gone missing: *When Miss Saima asked for the shepherd, Baba step forward.* One mark.
 
 B6(a): *What Shahzeb broke?* No **did**. He'd known it since Week 4. One mark.
 
