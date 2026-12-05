@@ -221,7 +221,7 @@ Tomorrow evening, redo every item, and cross off the ones you now get right.
 
 ## End of English, Chapter 76
 
-Later that night, Zarak found Bibi still at the wall. She'd taken the oldest sentence down, BIBI TAKES ONE TABLET DAILY, from Week 1, and she was holding it next to her letter to Dr Khan, the copy she'd kept, in small letters.
+Later that night, Zarak found Bibi still at the wall. She'd taken the oldest sentence down, BIBI TAKES ONE TABLET DAILY, from Week 1, and she was holding it next to the first draft of her letter to Dr Khan, on the back of the old calendar page, in small letters.
 
 "Look," she said.
 
