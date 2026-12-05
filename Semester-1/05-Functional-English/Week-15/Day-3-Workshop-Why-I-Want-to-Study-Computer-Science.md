@@ -36,7 +36,7 @@ At twenty-eight minutes, he reached the conclusion, and stopped. He had the thes
 
 He thought about Baba, rolling a stone between his fingers. *Find out what kind of shepherd you want to be.*
 
-He wrote it down. Then he counted his words: **388**. He read it once, as the committee. He changed two words. He didn't change the last sentence.
+He wrote it down. Then he counted his words: **354**. He read it once, as the committee. He changed two words. He didn't change the last sentence.
 
 When the time was up, Madam Gulnaz walked round the room, reading over shoulders. She stopped behind Zarak, read his last line, and didn't say anything at all. But she put her hand, for a moment, on the back of his chair.
 
