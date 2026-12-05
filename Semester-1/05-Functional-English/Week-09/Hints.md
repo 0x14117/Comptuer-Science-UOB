@@ -28,7 +28,7 @@ Open this file only when you've been stuck on an exercise for **10 minutes**. Re
 
 **B9.** (a) a year: four digits, starting 19 or 20. (b) a big number near **students**. (c) **capital letters** in the middle of a sentence, near **head teacher**. (d) **Rs**.
 
-**B10.** Use the **section headings** to jump. (a) "What it contains" (b) section 3, near **hospital** (c) section 4, near **common** (d) section 4, the words in **bold**.
+**B10.** Use the **section headings** to jump. (a) "What it contains" (b) section 3, near **hospital** (c) section 4, near **common** (d) section 4: scan for **lips**.
 
 ---
 

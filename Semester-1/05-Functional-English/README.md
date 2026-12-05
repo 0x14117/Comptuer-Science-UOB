@@ -102,7 +102,7 @@ That's a full day, like a real university timetable. English fits well at the **
 | 6 | Nouns and pronouns; countable and uncountable; subject–verb agreement | Haji Rahim's order | **Ready** |
 | 7 | Adjectives, adverbs and comparison; prepositions of place and time | Describing a place | **Ready** |
 | 8 | **Midterm revision and midterm test** | Practice midterm and midterm | **Ready** |
-| 9 | Reading skills: skimming, scanning, the main idea, words from context | The medicine leaflet | Coming |
+| 9 | Reading skills: skimming, scanning, the main idea, words from context | The medicine leaflet | **Ready** |
 | 10 | Joining ideas: conjunctions; compound and complex sentences; punctuation | Join the sentences | Coming |
 | 11 | Paragraph writing: topic sentence, support, conclusion; linking words | My first paragraph | Coming |
 | 12 | Summary and paraphrase; using sources honestly | Summarise the news | Coming |

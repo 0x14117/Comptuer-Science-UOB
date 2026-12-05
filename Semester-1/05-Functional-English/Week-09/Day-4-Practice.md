@@ -131,7 +131,7 @@ Fare: Rs 120 each way. Students with a university card: Rs 90.
 (a) Which section number tells you what's inside the tablet?
 (b) What does the leaflet say to take with you if you go to hospital?
 (c) How many people in 10, at most, may get the common side effects?
-(d) What two words in **bold** tell you what to do if your lips swell?
+(d) What does the leaflet tell you to do if your lips swell?
 
 ---
 
