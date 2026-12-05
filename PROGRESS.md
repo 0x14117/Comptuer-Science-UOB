@@ -52,6 +52,27 @@ Update this after every Day 5 quiz.
 | 15 | Recursion; planning | | | |
 | 16 | Final project and final test | | | |
 
+### MTH1212 Calculus and Analytical Geometry
+
+| Week | Topic | Problem class done? | Quiz score (/20) | Practice (/20 without answers) |
+|---|---|---|---|---|
+| 1 | Numbers and algebra | | | |
+| 2 | Equations and inequalities | | | |
+| 3 | Coordinate geometry | | | |
+| 4 | Functions and graphs | | | |
+| 5 | Trigonometry, exponentials, logarithms | | | |
+| 6 | Limits | | | |
+| 7 | Continuity; the derivative | | | |
+| 8 | Midterm | | | |
+| 9 | Rules of differentiation | | | |
+| 10 | Chain rule; more derivatives | | | |
+| 11 | Applications of derivatives | | | |
+| 12 | Integration | | | |
+| 13 | The definite integral | | | |
+| 14 | Applications of integration | | | |
+| 15 | Sequences, series, vectors | | | |
+| 16 | Final test | | | |
+
 ### Other Semester 1 subjects
 
 Added when each subject starts.

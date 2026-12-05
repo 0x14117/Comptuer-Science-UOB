@@ -6,7 +6,7 @@ Codes and credit hours are official, from the University of Buner scheme of stud
 |---|---|---|---|---|
 | 1 | CS1316 | Introduction to Information and Communication Technology | 3 (2+1) | [01-Intro-to-ICT](01-Intro-to-ICT/) |
 | 2 | CS1101 | Programming Fundamentals (Python) | 4 (3+1) | [02-Programming-Fundamentals](02-Programming-Fundamentals/) |
-| 3 | MTH1212 | Calculus and Analytical Geometry | 3 (3+0) | coming |
+| 3 | MTH1212 | Calculus and Analytical Geometry | 3 (3+0) | [03-Calculus-and-Analytical-Geometry](03-Calculus-and-Analytical-Geometry/) |
 | 4 | ST1213 | Probability and Statistics | 3 (3+0) | coming |
 | 5 | EN1317 | Functional English | 3 (3+0) | coming |
 
