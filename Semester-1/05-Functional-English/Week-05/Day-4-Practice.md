@@ -68,7 +68,7 @@ Later, Zarak did the twenty exercises and got 19 out of 20. He lost half a mark 
 (a) "This bag is very heavy." (b) "There's no tea left." (c) "The phone's ringing." (d) "I don't understand this word."
 
 **A3 🟡** What does each sentence do? Write **prediction**, **promise**, **offer**, **quick decision** or **fact**.
-(a) I'll carry that for you. (b) I promise I won't be late. (c) I think Laila will read very well. (d) "Tea or coffee?" "I'll have tea, please." (e) Baba will be sixty-eight in April.
+(a) I'll carry that for you. (b) I promise I won't be late. (c) I think Laila will read very well. (d) "Tea or coffee?" "I'll have tea, please." (e) Baba will be sixty-nine in April.
 
 **A4 🟡** Each sentence has one mistake. Correct it.
 (a) She will comes tomorrow. (b) I will to study tonight. (c) Will you to help me? (d) It willn't rain today. (e) I think Imran wins the match tomorrow.
