@@ -102,7 +102,7 @@ That's a lot. If it's too much in one go, do Calculus in the morning, when your 
 | 2 | Equations and inequalities: linear, simultaneous, quadratic; absolute value | Bibi's storeroom | **Ready** |
 | 3 | Coordinate geometry: points, distance, midpoint, slope, straight lines, circles, conic sections | The path to the spring | **Ready** |
 | 4 | Functions and their graphs: domain, range, composition, inverse | From sheep to rupees | **Ready** |
-| 5 | Trigonometry, exponentials and logarithms | Shadows, sunlight and dahi | Coming |
+| 5 | Trigonometry, exponentials and logarithms | Shadows, sunlight and dahi | **Ready** |
 | 6 | Limits | Coming | Coming |
 | 7 | Continuity, and the derivative from first principles | Coming | Coming |
 | 8 | **Midterm revision and midterm test** | Coming | Coming |
