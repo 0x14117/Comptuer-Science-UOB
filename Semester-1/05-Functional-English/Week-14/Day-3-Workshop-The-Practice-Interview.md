@@ -149,7 +149,7 @@ Here is part of Imran's practice interview, written down exactly as he said it. 
 
 (a) **Take a message.** Ask your helper to read this call aloud to you **once**, at normal speed, while you take a message (five things). You may ask them to repeat or spell, as you would on a real phone. (On your own: read it **once**, cover it, then write the message from memory.)
 
-> *"Good afternoon. This is Mrs Farida Shah, from the Scholarship Office at the University of Buner. I'm calling for Zarak Khan. Could you tell him that the practice interviews for the spring scholarship will be on Saturday the twenty-first of March, at ten a.m., in Room 12 of the Admin Block? He should bring his CNIC and a copy of his results. If he has any questions, he can call me on 0942 412 335. Thank you."*
+> *"Good afternoon. This is Mrs Farida Shah, from the Scholarship Office at the University of Buner. I'm calling for Zarak Khan. Could you tell him that the practice interviews for the spring scholarship will be on Saturday the twentieth of March, at ten a.m., in Room 12 of the Admin Block? He should bring his CNIC and a copy of his results. If he has any questions, he can call me on 0311 555 0123. Thank you."*
 > *(Practice call written for this course.)*
 
 Read your message back, as you would on the phone: *Let me read that back to you...*
