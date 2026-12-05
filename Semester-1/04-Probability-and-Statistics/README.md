@@ -94,7 +94,7 @@ That's a full day, like a real university timetable. If it's too much, do the tw
 | 2 | Organising data: frequency tables, bar charts, pie charts, histograms, stem-and-leaf | Pictures of the flock | **Ready** |
 | 3 | Averages: mean, median, mode; grouped data; which average to use | Averages of the flock | **Ready** |
 | 4 | Spread: range, quartiles, box plots, variance, standard deviation | The spread of the flock | **Ready** |
-| 5 | Shape and position: skewness, outliers, percentiles, z-scores, describing a data set | Coming | Coming |
+| 5 | Shape and position: skewness, outliers, percentiles, z-scores, describing a data set | How unusual is each lamb? | **Ready** |
 | 6 | Probability: experiments, sample spaces, events, the basic rules | Coming | Coming |
 | 7 | Counting and conditional probability: tree diagrams, independence, permutations, combinations | Coming | Coming |
 | 8 | **Midterm revision and midterm test** | Coming | Coming |
