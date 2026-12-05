@@ -56,4 +56,4 @@ Open this file only when you've been stuck on an exercise for **10 minutes**. Re
 
 **D19.** For (a), (c): try "are" or "is". For (b), (d): what does Bibi **do** with tea? What did Shahzeb **do** with the label?
 
-**D20.** (a) There are 8 different nouns and 6 different verbs. ("Do not" contains a verb too: "do".) (c) Try three sentences: what to do, what not to do, and what to do if you feel ill.
+**D20.** (a) There are 4 different nouns ("tablet" comes twice) and 5 different verbs (count "take" and "taking" as one; "Do not" contains a verb too: "do"). (c) Try three sentences: what to do, what not to do, and what to do if you feel ill.

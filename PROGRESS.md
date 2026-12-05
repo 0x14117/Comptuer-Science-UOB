@@ -94,9 +94,27 @@ Update this after every Day 5 quiz.
 | 15 | Correlation and regression | | | |
 | 16 | Final test | | | |
 
-### Other Semester 1 subjects
+### EN1317 Functional English
 
-Added when each subject starts.
+| Week | Topic | Workshop (/10) | Quiz score (/20) | Practice (/20) |
+|---|---|---|---|---|
+| 1 | Letters, sounds, dictionary; nouns and verbs | | | |
+| 2 | The sentence | | | |
+| 3 | The present | | | |
+| 4 | The past | | | |
+| 5 | The future; articles | | | |
+| 6 | Nouns, pronouns, agreement | | | |
+| 7 | Adjectives, adverbs, prepositions | | | |
+| 8 | Midterm | | | |
+| 9 | Reading skills | | | |
+| 10 | Joining ideas; punctuation | | | |
+| 11 | Paragraph writing | | | |
+| 12 | Summary and paraphrase | | | |
+| 13 | Emails and formal letters | | | |
+| 14 | Speaking and listening | | | |
+| 15 | The short essay and talk | | | |
+| 16 | Final test | | | |
+
 
 ## Projects finished
 
