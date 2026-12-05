@@ -165,7 +165,7 @@ But Bibi didn't even slow down.
 
 Then she sat back, and looked at them all.
 
-Zarak remembered, all at once: Week 1. The very first word in Bibi's notebook, the first word he'd ever looked up for her, before *tablet*, before *take*, before anything.
+Zarak remembered, all at once: Week 1. The very first word in his vocabulary notebook, the first word he'd ever looked up for her, before *tablet*, before *take*, before anything. And in Week 3, the first word she'd ever read by herself, one word a day, with her finger on the page.
 
 The longest word on the line was the one she'd known for the longest.
 
