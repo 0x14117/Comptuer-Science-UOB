@@ -230,7 +230,7 @@ Before he went to sleep, Zarak took out his "Things I have done" page and read i
 It had started on Day 2 of Week 13, with eight lines. Now it had fourteen. Some of them he'd forgotten he'd done:
 
 *Taught Bibi to skim her leaflet (Week 9).*
-*Wrote a paragraph that Madam Gulnaz read to the class (Week 11).*
+*Wrote a description of Daggar that Madam Gulnaz read to the class (Week 7).*
 *Called the hospital back and took a message correctly (Week 14).*
 *Gave a two-minute talk to five people and a goat (Week 15).*
 
