@@ -36,13 +36,13 @@ Open this file only when you've been stuck on an exercise for **10 minutes**. Re
 
 **C11.** It starts with the person who **answers** (the library). The caller says who they are and why they're calling. The booking comes after the name. Two goodbyes end it.
 
-**C12.** *speak, on, take, again, back, back*: but not in that order. Say each sentence aloud; the right word will sound right.
+**C12.** The six words you need, mixed up: *back, take, again, speak, back, on*. Say each sentence aloud; the right word will sound right.
 
 **C13.** Who called? What's their number? What's the message (what changed)? When? Where?
 
 **C14.** Phone numbers: each digit, in groups, *oh* for 0, *double* for two the same. Times: *half past*, *quarter to*, or *three thirty p.m.* Dates: *the fourteenth of December*. Spelling: a simple word for each letter.
 
-**C15.** Codes, passwords, PINs and card numbers: **never**. Information **you** asked for, from an office **you** contacted (a meeting time, a name for an appointment you booked): usually safe. Three are not safe... or more. Read each one carefully.
+**C15.** Codes, passwords, PINs and card numbers: **never**. Information **you** asked for, from an office **you** contacted (a meeting time, a name for an appointment you booked): usually safe. Two are safe; four are not.
 
 ---
 
