@@ -105,7 +105,7 @@ That's a lot. If it's too much in one go, do Calculus in the morning, when your 
 | 5 | Trigonometry, exponentials and logarithms | Shadows, sunlight and dahi | **Ready** |
 | 6 | Limits: tables, algebra, infinity, ε–δ | The shadow at sunset | **Ready** |
 | 7 | Continuity, and the derivative from first principles | The steepest step | **Ready** |
-| 8 | **Midterm revision and midterm test** | Coming | Coming |
+| 8 | **Midterm revision and midterm test** | Practice midterm | **Ready** |
 | 9 | Rules of differentiation: power, sum, product, quotient | Coming | Coming |
 | 10 | The chain rule; derivatives of trig, exponential and log functions; implicit differentiation | Coming | Coming |
 | 11 | Applications of derivatives: rates of change, maxima and minima, curve sketching, Newton's method | Coming | Coming |
