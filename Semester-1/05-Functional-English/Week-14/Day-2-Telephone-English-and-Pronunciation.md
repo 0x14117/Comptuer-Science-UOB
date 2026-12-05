@@ -313,7 +313,7 @@ Music. Then the same fast voice from yesterday. "Adnan speaking."
 
 Mr Adnan laughed, kindly, and told him again. A little more slowly.
 
-Zarak wrote. Twice he said, *Sorry, could you repeat that?* Once he said, *Could you spell your name, please?* and wrote *A-D-N-A-N* in capitals. And at the end, his heart going like Shahzeb's drum, he said:
+Zarak wrote. Twice he said, *Sorry, could you repeat that?* Once he said, *Could you spell your name, please?* and wrote *A-D-N-A-N* in capitals. And at the end, his heart going like the Wagon on the mountain road, he said:
 
 "Let me read that back to you. Dr Saeed Khan read my grandmother's letter to his whole team at their meeting. He would like to put it on the wall of the eye clinic, if she agrees, so that other patients can read it. And he would like to meet her, on Thursday, at four p.m., at the eye clinic, at the District Headquarters Hospital in Daggar. Is that right?"
 
