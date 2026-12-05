@@ -37,7 +37,7 @@ Nobody could tell. Thirty numbers, in a jumble. Your eye slides off them.
 
 You could **see** it. The long row in the thirties. The forties almost as long. Only two in the teens.
 
-Zarak found his own mark. **3 | 3**. The fourth and fifth leaves on the long row: there were two 33s. He was not near the bottom at all. He was right in the middle of the biggest group in the class. Eight people had scored less than him.
+Zarak found his own mark. **3 | 3**. The fourth and fifth leaves on the long row: there were two 33s. He was not near the bottom at all. He was right in the middle of the biggest group in the class. Eleven people had scored less than him.
 
 He'd carried that 33 around for months as if it were a stone in his shoe. And it had been an ordinary, middle, perfectly respectable mark the whole time. He'd just never seen it **next to** the others.
 
