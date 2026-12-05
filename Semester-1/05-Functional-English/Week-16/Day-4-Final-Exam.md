@@ -210,13 +210,13 @@ He knew at once who it would be. He wrote the hook: *Twenty years ago, my grandm
 
 Three stones. Never too late to learn. Learning is braver than knowing. And the one he'd only understood that morning, by the stove: *you can teach the person who is teaching you*.
 
-The conclusion echoed the hook. *Now the letter isn't in the trunk. It's in a frame, on a wall in the eye clinic, and my grandmother reads it to visitors.*
+The conclusion echoed the hook. *Twenty years later, she wrote a letter of her own. It hangs in a frame on the wall of the eye clinic, where people waiting for new glasses can read it.*
 
 He counted: 291 words. He looked at the clock. 10:36.
 
 B, then A. Then, with eleven minutes left, he checked by type. Capitals at the start of every sentence. Question marks **inside** the speech marks: in B5 there were none, because there was no question, and he checked anyway. *Doesn't*, not *don't*, in B1. The pair in C3. The last line of C4.
 
-He found one mistake: in C4, he'd written *my grandmother taught me that it is never too late to learn, she learned to read at...* Two sentences, glued together with a comma. He made it a full stop and a capital S, and thought of Week 10, and Madam Gulnaz drawing a comma with a little sad face.
+He found one mistake: in C4, he'd written *my grandmother taught me that it is never too late to learn, she started learning English this year...* Two sentences, glued together with a comma. He made it a full stop and a capital S, and thought of Week 10, and Madam Gulnaz drawing a comma with a little sad face.
 
 "Stop," said Madam Gulnaz. "Pens down."
 

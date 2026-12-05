@@ -109,7 +109,7 @@ That's a full day, like a real university timetable. English fits well at the **
 | 13 | Emails and formal letters; the application letter | The scholarship letter | **Ready** |
 | 14 | Speaking and listening: introductions, questions, telephone English, pronunciation | The practice interview | **Ready** |
 | 15 | The short essay and the short talk; English for computer science | Why I want to study computer science | **Ready** |
-| 16 | **Final revision and final test** | Practice final and final test | Coming |
+| 16 | **Final revision and final test** | Practice final and final test | **Ready** |
 
 ---
 

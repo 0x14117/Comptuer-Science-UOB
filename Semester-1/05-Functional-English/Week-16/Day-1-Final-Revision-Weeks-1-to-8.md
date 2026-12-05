@@ -144,7 +144,7 @@ Then take out your **grammar card** from Week 8. Is every line still a mistake y
 
 **Quick-fire:** (1) Correct it: *She gave me some good advices.* (2) Correct it: *One of my friends live in Swat.* (3) *its* or *it's*: *___ cold today. The goat hurt ___ leg.*
 
-**Warm-up W6.** Correct the five mistakes: *My grandmother is very kind. He always give me many informations, and one of his sayings are on our wall. Me and Laila love her.*
+**Warm-up W6.** Correct the six mistakes: *My grandmother is very kind. He always give me many informations, and one of his sayings are on our wall. Me and Laila love her.*
 
 ---
 
