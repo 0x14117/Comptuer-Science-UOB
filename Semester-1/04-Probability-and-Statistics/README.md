@@ -90,7 +90,7 @@ That's a full day, like a real university timetable. If it's too much, do the tw
 
 | Week | Topic | Data lab | Status |
 |---|---|---|---|
-| 1 | What is statistics? Data, variables, kinds of data, populations and samples, collecting data | Coming | Coming |
+| 1 | What is statistics? Data, variables, kinds of data, populations and samples, collecting data | The flock book | **Ready** |
 | 2 | Organising data: frequency tables, bar charts, pie charts, histograms, stem-and-leaf | Coming | Coming |
 | 3 | Averages: mean, median, mode; grouped data; which average to use | Coming | Coming |
 | 4 | Spread: range, quartiles, box plots, variance, standard deviation | Coming | Coming |
