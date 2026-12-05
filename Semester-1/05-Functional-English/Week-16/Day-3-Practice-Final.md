@@ -234,11 +234,11 @@ On the way home, the sky over the hills had gone the colour of an old knife.
 
 Baba was at the gate when Zarak came up the path. He wasn't looking at the sheep. He was looking at the sky, the way he'd looked at it every winter evening for sixty years.
 
-"Snow," he said. "Tomorrow night. Thursday."
+"Snow," he said. "Tonight."
 
-"I have Statistics on Thursday," said Zarak. "And English on Friday."
+"I have Statistics tomorrow," said Zarak. "And English on Friday."
 
-Baba nodded. "Then you'll walk down in it on Friday. I'll come with you, with the lantern."
+Baba nodded. "Then you'll walk down in it. Both days. I'll come with you, with the lantern."
 
 That evening, Zarak redid C4 from the beginning, against the clock. Five paragraphs, thirty-five minutes, every one good enough, none perfect. 284 words. The conclusion echoed the hook: the four minutes it took to type his own name in Week 1, and the four minutes it now took to type a whole paragraph.
 
