@@ -350,7 +350,7 @@ On Saturday, Zarak walked up behind the house with Baba, to the terraces.
 
 He stood on one terrace wall and looked along it. It curved away round the hill, perfectly level, and the next wall above curved with it, and the next.
 
-"Your grandfather built these," said Baba. "His father too. With a bowl of water to check the level. If the water ran, the wall was wrong."
+"My grandfather built these," said Baba. "His father too. With a bowl of water to check the level. If the water ran, the wall was wrong."
 
 "They're contour lines," said Zarak. "Exactly. Every wall is a line of the same height. And the steepest way up is always at right angles to them."
 

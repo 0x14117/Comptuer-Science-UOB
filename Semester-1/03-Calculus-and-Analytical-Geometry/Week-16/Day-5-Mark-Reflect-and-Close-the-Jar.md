@@ -192,7 +192,7 @@ Baba looked at the stone. Then at Zarak. He didn't ask. He'd learned, this year,
 
 "That's where the question was," said Zarak. "At the start. I wanted the last stone to go back to the beginning."
 
-Baba nodded slowly. He looked down the path, at the village, at the terraces curving level round the hill, at the river, at the road, at the college somewhere beyond the hills where his son was learning things he couldn't name.
+Baba nodded slowly. He looked down the path, at the village, at the terraces curving level round the hill, at the river, at the road, at the college somewhere beyond the hills where his grandson was learning things he couldn't name.
 
 Then he bent down, picked up a second stone from beside the path, and put it on top of Zarak's.
 

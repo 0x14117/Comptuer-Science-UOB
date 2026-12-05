@@ -22,7 +22,7 @@ On Thursday evening, Laila came to Zarak with a plan, written very neatly in her
 
 "Ten rupees this week. Then every week, five more than the week before. Fifteen, twenty, twenty-five." She looked at him seriously. "When will I have three thousand?"
 
-Zarak opened his mouth to say "that's an arithmetic series", and then shut it, because Laila was eleven, and didn't want a lecture. She wanted a date.
+Zarak opened his mouth to say "that's an arithmetic series", and then shut it, because Laila was ten, and didn't want a lecture. She wanted a date.
 
 "Give me five minutes," he said.
 

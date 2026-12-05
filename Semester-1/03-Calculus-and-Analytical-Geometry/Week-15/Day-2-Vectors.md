@@ -491,13 +491,13 @@ Notice how `length` uses `dot`: |**a**| = √(**a** · **a**). Small functions b
 
 At dinner, Zarak told Baba about the ferry: point upstream at 30°, and you land exactly opposite.
 
-Baba put down his bread. "Old Sher Khan," he said. "The ferryman. When I was a boy. He always pointed the boat up the river, never across. We thought he was being stubborn. The river's over **there**, we said. Why are you pointing **that** way?"
+Baba put down his bread. "Old Dilawar," he said. "The ferryman. When I was a boy. He always pointed the boat up the river, never across. We thought he was being stubborn. The river's over **there**, we said. Why are you pointing **that** way?"
 
 "What did he say?"
 
 "He said: 'The river pushes. I push back. Together, we go across.'" Baba smiled. "He couldn't read. But he knew your thirty degrees in his arms."
 
-Zarak thought about Madam Shazia's engineers at Tarbela, with their experience in their heads, and old Sher Khan, with his in his arms. And the river, pushing, always, in its own direction, whether anyone drew the arrows or not.
+Zarak thought about Madam Shazia's engineers at Tarbela, with their experience in their heads, and old Dilawar, with his in his arms. And the river, pushing, always, in its own direction, whether anyone drew the arrows or not.
 
 In the corner, Kali was eating the edge of Bibi's prayer mat. Nobody had drawn an arrow for that.
 
