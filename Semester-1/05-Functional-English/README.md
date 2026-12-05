@@ -100,7 +100,7 @@ That's a full day, like a real university timetable. English fits well at the **
 | 4 | The past: past simple and past continuous; regular and irregular verbs | Telling a story | **Ready** |
 | 5 | The future (will, going to); articles: a, an, the | Plans for the spring | **Ready** |
 | 6 | Nouns and pronouns; countable and uncountable; subject–verb agreement | Haji Rahim's order | **Ready** |
-| 7 | Adjectives, adverbs and comparison; prepositions of place and time | Describing a place | Coming |
+| 7 | Adjectives, adverbs and comparison; prepositions of place and time | Describing a place | **Ready** |
 | 8 | **Midterm revision and midterm test** | Practice midterm and midterm | Coming |
 | 9 | Reading skills: skimming, scanning, the main idea, words from context | The medicine leaflet | Coming |
 | 10 | Joining ideas: conjunctions; compound and complex sentences; punctuation | Join the sentences | Coming |
