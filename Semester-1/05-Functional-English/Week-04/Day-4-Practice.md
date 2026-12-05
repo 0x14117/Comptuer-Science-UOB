@@ -103,7 +103,7 @@ helped, counted, played, washed, needed, opened, watched, started, lived, walked
 (c) What / Imran / do / at nine o'clock? → a past continuous question.
 (d) You were listening. → question, with the short answer "no".
 
-**B9 🟡** Join the two sentences with the word in brackets. Change one verb if you need to.
+**B9 🟡** Join the two sentences with the word in brackets. Use a comma if the word in brackets comes first.
 (a) Bibi was making bread. The pots fell off the shelf. (when)
 (b) Baba was climbing onto the roof. The goat jumped onto the wall. (while)
 (c) I was walking to the Wagon. It started to rain. (when)
