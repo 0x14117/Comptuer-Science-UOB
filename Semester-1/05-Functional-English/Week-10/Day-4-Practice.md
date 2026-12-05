@@ -153,7 +153,7 @@ She pinned it back on the wall, the joined side out. One sentence where there ha
 (a) Madam Gulnaz is a teacher who she learned English late.
 (b) Haji Rahim is the man which owns the shop.
 (c) This is the notebook which Laila wrote on it.
-(d) I know a farmer who his sheep are very big.
+(d) The ewe which she has a torn ear always walks by the stream.
 
 **C14 🟡** Add the **two** commas where the information is **extra** (the sentence is complete without it). One sentence needs **no** commas: which one, and why?
 (a) Daggar which is in Buner has one main road.
