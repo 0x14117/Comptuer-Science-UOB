@@ -32,7 +32,7 @@ Sir Javed smiled. "What was the average lamb forty years ago?"
 
 "So 0.65 kg was a bigger step in the old flock than 0.69 is in the new one. Forty years ago, the lambs were packed a little closer together, so standing out by 0.65 kg was more remarkable." He drew a little ruler on the board, marked off in SDs. "The question is: how many **standard deviations** above his own flock was each lamb? That number has a name. It's called a **z-score**."
 
-Zarak worked it out on the spot. Black ram: 0.65 ÷ 0.42 ≈ **1.56**. Kala: 0.69 ÷ 0.48 ≈ **1.43**.
+Zarak worked it out on the spot. Black ram: 0.65 ÷ 0.42 ≈ **1.55**. Kala: 0.69 ÷ 0.48 ≈ **1.44**.
 
 He stared at the numbers.
 
@@ -72,13 +72,13 @@ A **z-score** **[N1]** says how many standard deviations a value is above or bel
 
 ```
 Black ram (old book):  x = 4.0, x̄ = 3.35, σ = 0.42
-  z = (4.0 − 3.35) ÷ 0.42 = 0.65 ÷ 0.42 ≈ 1.56
+  z = (4.0 − 3.35) ÷ 0.42 = 0.65 ÷ 0.42 ≈ 1.55
 
 Kala (this spring):    x = 4.6, x̄ = 3.91, σ = 0.48
-  z = (4.6 − 3.91) ÷ 0.48 = 0.69 ÷ 0.48 ≈ 1.43
+  z = (4.6 − 3.91) ÷ 0.48 = 0.69 ÷ 0.48 ≈ 1.44
 ```
 
-**In words:** "The black ram was about 1.56 standard deviations above the average lamb of his time. Kala is about 1.43 standard deviations above the average lamb of his time. Kala is heavier, but the black ram stood out a little more from his flock."
+**In words:** "The black ram was about 1.55 standard deviations above the average lamb of his time. Kala is about 1.44 standard deviations above the average lamb of his time. Kala is heavier, but the black ram stood out a little more from his flock."
 
 ### Worked example 2: Little One
 
@@ -135,8 +135,8 @@ For most data sets (especially ones that are roughly symmetric, with one hump), 
 
 | Lamb | z-score | Verdict |
 |---|---|---|
-| Kala (4.6 kg) | +1.43 | big, but not unusual |
-| Black ram (4.0 kg, old) | +1.56 | big, but not unusual |
+| Kala (4.6 kg) | +1.44 | big, but not unusual |
+| Black ram (4.0 kg, old) | +1.55 | big, but not unusual |
 | Lamb 14 (4.8 kg) | (4.8 − 3.91) ÷ 0.48 ≈ +1.85 | the biggest this spring, still not unusual |
 | Little One (2.9 kg) | −2.10 | **unusual**: more than 2 SDs below |
 
@@ -247,7 +247,7 @@ The z-scores add up to 0 (so their mean is 0), and their SD is exactly 1. This i
 - **Percentile rank** = (number below x) ÷ n × 100. Q1, median, Q3 = 25th, 50th, 75th percentiles.
 - **Percent ≠ percentile.**
 - **Standardising:** z-scores of a whole data set have mean 0 and SD 1.
-- **The black ram:** z ≈ 1.56 (old flock); **Kala:** z ≈ 1.43. Kala is heavier; the black ram was more remarkable.
+- **The black ram:** z ≈ 1.55 (old flock); **Kala:** z ≈ 1.44. Kala is heavier; the black ram was more remarkable.
 
 ## Checklist: tick when done
 
@@ -261,7 +261,7 @@ The z-scores add up to 0 (so their mean is 0), and their SD is exactly 1. This i
 
 ## Skill tip
 
-**Say the sign.** Always write the + or − on a z-score, even when it's positive: "+1.43", not "1.43". And always say it in words with "above" or "below": "1.43 SDs **above** the mean". The sign carries half the meaning, and it's the half people forget.
+**Say the sign.** Always write the + or − on a z-score, even when it's positive: "+1.44", not "1.44". And always say it in words with "above" or "below": "1.44 SDs **above** the mean". The sign carries half the meaning, and it's the half people forget.
 
 ## Study tip
 
@@ -298,7 +298,7 @@ The z-scores add up to 0 (so their mean is 0), and their SD is exactly 1. This i
 
 That evening, Zarak told Baba the answer.
 
-"Kala is heavier. 4.6 against 4.0. The scale is right about that." He saw Baba's jaw tighten, and went on quickly. "But your black ram was further above the other lambs of his time. 1.56 standard deviations, against Kala's 1.43. He stood out more. He was the bigger **surprise**."
+"Kala is heavier. 4.6 against 4.0. The scale is right about that." He saw Baba's jaw tighten, and went on quickly. "But your black ram was further above the other lambs of his time. 1.55 standard deviations, against Kala's 1.44. He stood out more. He was the bigger **surprise**."
 
 Baba said nothing for a while. Then he reached for the old book, and found the page, and put his finger on lamb 4, the way he had the night before.
 
