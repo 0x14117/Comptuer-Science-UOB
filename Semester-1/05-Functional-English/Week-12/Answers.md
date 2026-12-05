@@ -224,7 +224,7 @@ Check: source first; one number; one **short** quotation with a reporting verb; 
 
 (b) For example: *A girls' school in Daggar has opened its first library, with books given by families in the village.* (1; 0 if it has a number.)
 
-(c) For example (52 words):
+(c) For example (55 words):
 > *According to a news story in the Buner Weekly (18 December), the girls' primary school in Daggar opened its first library on Saturday. The head teacher, Miss Saima, asked every family to give a book, and more than 400 arrived. Pupils can borrow books every week, and she hopes adults will use it one day.*
 
 (3 marks: 1 for the source first and the main idea first; 1 for the key points, with no opinion and nothing extra; 1 for your own words, 40 to 60 words, and one number at most.)
