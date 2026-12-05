@@ -107,7 +107,7 @@ That's a lot. If it's too much in one go, do Calculus in the morning, when your 
 | 7 | Continuity, and the derivative from first principles | The steepest step | **Ready** |
 | 8 | **Midterm revision and midterm test** | Practice midterm | **Ready** |
 | 9 | Rules of differentiation: power, sum, product, quotient | The lambs' new pen | **Ready** |
-| 10 | The chain rule; derivatives of trig, exponential and log functions; implicit differentiation | Coming | Coming |
+| 10 | The chain rule; derivatives of trig, exponential and log functions; implicit differentiation | Exactly at last | **Ready** |
 | 11 | Applications of derivatives: rates of change, maxima and minima, curve sketching, Newton's method | Coming | Coming |
 | 12 | Integration: antiderivatives, indefinite integrals, substitution | Coming | Coming |
 | 13 | The definite integral: Riemann sums, area, the Fundamental Theorem | Coming | Coming |
