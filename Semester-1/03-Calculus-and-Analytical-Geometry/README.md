@@ -108,7 +108,7 @@ That's a lot. If it's too much in one go, do Calculus in the morning, when your 
 | 8 | **Midterm revision and midterm test** | Practice midterm | **Ready** |
 | 9 | Rules of differentiation: power, sum, product, quotient | The lambs' new pen | **Ready** |
 | 10 | The chain rule; derivatives of trig, exponential and log functions; implicit differentiation | Exactly at last | **Ready** |
-| 11 | Applications of derivatives: rates of change, maxima and minima, curve sketching, Newton's method | Coming | Coming |
+| 11 | Applications of derivatives: rates of change, maxima and minima, curve sketching, Newton's method | How deep is the well? | **Ready** |
 | 12 | Integration: antiderivatives, indefinite integrals, substitution | Coming | Coming |
 | 13 | The definite integral: Riemann sums, area, the Fundamental Theorem | Coming | Coming |
 | 14 | Applications of integration: area between curves, volumes, average value, numerical integration | Coming | Coming |
