@@ -9,7 +9,7 @@
 ## Yesterday, today, tomorrow
 
 - **Last week:** antiderivatives: going backwards from a rate to an amount, the + C, and substitution.
-- **Today:** the other big question of calculus: **area**. How to find the area under a curve by cutting it into thin rectangles (**Riemann sums**), and what happens when the rectangles get thinner and thinner: the **definite integral**.
+- **Today:** the other big question of calculus: **area**. How to find the area under a curve by cutting it into thin rectangles (**Riemann sums**), and what happens when the rectangles get thinner and thinner: the **definite integral** **[N1]**.
 - **Tomorrow:** the **Fundamental Theorem of Calculus**: the astonishing link between today's areas and last week's antiderivatives.
 
 ## Our story: Nine numbers (Calculus, Chapter 61)
@@ -52,7 +52,7 @@ Madam Shazia nodded, and wrote one word at the top of the board, very large, and
 
 1. Estimate the area of a curved shape by adding up **rectangles**: left and right sums.
 2. See that thinner rectangles give better estimates, and that the limit is the **exact** area.
-3. Read **sigma notation**: Σ.
+3. Read **sigma notation**: Σ **[N2]**.
 4. Understand the **definite integral**: ∫ₐᵇ f(x) dx, the limit of the sums.
 5. Find some definite integrals from **geometry** (triangles, trapezia, circles), and understand **negative area**.
 6. Compute Riemann sums in Python, and watch them close in on the exact answer.
@@ -110,9 +110,9 @@ Use the width at each strip's **right** edge instead:
 Right sum = 10 × (39 + 45 + 49 + 50 + 49 + 45 + 39 + 30) = 10 × 346 = 3460 m²
 ```
 
-The same! That's because Baba's field is **symmetric**: the left half is a mirror of the right half. On the way up (0 to 40), the left rectangles are too short, and on the way down (40 to 80), they're too tall. The errors cancel out.
+The same! That's because Baba's field is **symmetric** **[N3]**: the left half is a mirror of the right half. On the way up (0 to 40), the left rectangles are too short, and on the way down (40 to 80), they're too tall. The errors cancel out.
 
-**Answer:** Baba's field is about **3460 m²** (about a third of a hectare). This is an **estimate**. Tomorrow, we'll find the exact answer.
+**Answer:** Baba's field is about **3460 m²** (about a third of a hectare **[N4]**). This is an **estimate**. Tomorrow, we'll find the exact answer.
 
 > 💭 **Pause and think:** Baba said the field is "big enough for twelve sheep for a month in spring". That's his unit of area. How many square metres is that per sheep for a month? (About 290.) Baba's answer and Zarak's answer are both right; they're in different units, for different jobs.
 
@@ -171,7 +171,7 @@ The lab (below) does the adding for you. Here's what it finds:
 
 Both columns are closing in on the same number: **2.6666...** = **8/3**. The gap between them shrinks as the strips get thinner. In the limit, as n → ∞, both become **exactly 8/3**.
 
-> 💭 **Pause and think:** About 2250 years ago, **Archimedes** of Syracuse found the area under a parabola in almost exactly this way, by filling it with smaller and smaller triangles and adding them up. He had no algebra, no calculator, and no computer. It took him a whole book. You'll do it tomorrow in one line.
+> 💭 **Pause and think:** About 2250 years ago, **Archimedes** **[N5]** of Syracuse found the area under a parabola in almost exactly this way, by filling it with smaller and smaller triangles and adding them up. He had no algebra, no calculator, and no computer. It took him a whole book. You'll do it tomorrow in one line.
 
 ---
 
@@ -195,7 +195,7 @@ for i in range(1, 5):
     total = total + i ** 2
 ```
 
-A **Riemann sum** in sigma notation, with n strips of width Δx (say "delta x": a small change in x):
+A **Riemann sum** **[N6]** in sigma notation, with n strips of width Δx **[N7]** (say "delta x": a small change in x):
 
 ```
   n
@@ -203,7 +203,7 @@ A **Riemann sum** in sigma notation, with n strips of width Δx (say "delta x": 
  i=1
 ```
 
-Height × width, added up for every strip. (Named after **Bernhard Riemann**, a German mathematician who made the idea exact in 1854.)
+Height × width, added up for every strip. (Named after **Bernhard Riemann** **[N8]**, a German mathematician who made the idea exact in 1854.)
 
 ---
 
@@ -225,7 +225,7 @@ Look how the notation copies the sum:
 | f(xᵢ): the height | f(x): the height |
 | Δx: a small width | dx: an infinitely thin width |
 
-The numbers **a** and **b** are the **limits of integration**: where the area starts and stops. (A different meaning of "limit" from Week 6. Sorry: mathematicians reuse words.)
+The numbers **a** and **b** are the **limits of integration** **[N9]**: where the area starts and stops. (A different meaning of "limit" from Week 6. Sorry: mathematicians reuse words.)
 
 So:
 
@@ -406,7 +406,7 @@ Look at the code: it's the sigma notation, Σ f(xᵢ)Δx, written as a `for` loo
 - **Left** and **right** sums: use the height at the left or right edge of each strip. For an increasing function, left is too small and right too big.
 - **Thinner strips → better estimate.** In the limit, the sum gives the exact area.
 - **Σ** means "add up". Σ f(xᵢ)Δx is a `for` loop.
-- **Definite integral:** ∫ₐᵇ f(x) dx = the limit of the Riemann sums. It's a **number**: the **signed area** (above the axis +, below −).
+- **Definite integral:** ∫ₐᵇ f(x) dx = the limit of the Riemann sums. It's a **number**: the **signed area** **[N10]** (above the axis +, below −).
 - Some integrals can be done by **geometry**: triangles, trapezia, half circles, odd functions.
 - **The area under a rate graph is the amount**: under velocity, distance.
 - Baba's field ≈ **3460 m²** (8 strips).
@@ -492,13 +492,13 @@ Today you met the second great idea of calculus. The first was the derivative: t
 
 ## Notes (hard words explained)
 
-- **Riemann sum:** an estimate of an area, made by adding up thin rectangles.
-- **Σ (sigma):** the Greek capital S; means "add up all of these".
-- **Δx (delta x):** a small change in x; here, the width of each strip.
-- **Definite integral:** ∫ₐᵇ f(x) dx; a number: the signed area under f from a to b.
-- **Limits of integration:** a and b, where the area starts and stops.
-- **Signed area:** area above the x-axis counts as positive, below as negative.
-- **Symmetric:** the same on both sides, like a mirror image.
-- **Hectare:** 10,000 m², a unit for measuring land (about 2.5 acres).
-- **Archimedes (about 287–212 BC):** a Greek mathematician and engineer from Syracuse, in Sicily.
-- **Bernhard Riemann (1826–1866):** a German mathematician who made the idea of the integral exact.
+- **[N1] Definite integral:** ∫ₐᵇ f(x) dx; a number: the signed area under f from a to b.
+- **[N2] Σ (sigma):** the Greek capital S; means "add up all of these".
+- **[N3] Symmetric:** the same on both sides, like a mirror image.
+- **[N4] Hectare:** 10,000 m², a unit for measuring land (about 2.5 acres).
+- **[N5] Archimedes (about 287–212 BC):** a Greek mathematician and engineer from Syracuse, in Sicily.
+- **[N6] Riemann sum:** an estimate of an area, made by adding up thin rectangles.
+- **[N7] Δx (delta x):** a small change in x; here, the width of each strip.
+- **[N8] Bernhard Riemann (1826–1866):** a German mathematician who made the idea of the integral exact.
+- **[N9] Limits of integration:** a and b, where the area starts and stops.
+- **[N10] Signed area:** area above the x-axis counts as positive, below as negative.

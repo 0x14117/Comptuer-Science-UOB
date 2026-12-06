@@ -41,7 +41,7 @@ They did it with the formula. u = 4.3478. d = u² = 18.903. The same answer, exa
 ## How to work today
 
 1. **Draw a picture** for every problem. Label what's fixed with numbers, and what changes with letters.
-2. **Related rates** (things changing in time): write an equation linking the letters, then **differentiate with respect to t**. Every letter that changes gets its own d/dt. Put the numbers in **after** you differentiate.
+2. **Related rates** **[N1]** (things changing in time): write an equation linking the letters, then **differentiate with respect to t**. Every letter that changes gets its own d/dt. Put the numbers in **after** you differentiate.
 3. **Optimisation:** the five steps from Day 1. Check the **ends**.
 4. Write the **units** of every answer, and say what it **means**.
 
@@ -130,7 +130,7 @@ dy/dt = −4.899 × 0.3 / 1 = −1.47 m/s
           x        s     tip
 ```
 
-**Step 2. Similar triangles.** The big triangle (lamp, pole foot, tip) and the small one (Laila's head, her feet, tip) have the same shape:
+**Step 2. Similar triangles.** **[N2]** The big triangle (lamp, pole foot, tip) and the small one (Laila's head, her feet, tip) have the same shape:
 
 ```
 s / 1.2 = (x + s) / 4.8
@@ -159,7 +159,7 @@ d(x + s)/dt = 1 + 1/3 = 1.333 m/s
 
 ## Worked problem 4: Uncle's water tank (related rates with a cone)
 
-**Problem:** On Uncle's roof is a water tank shaped like an upside-down cone: 2 m deep, 1 m radius at the top. Water is pumped in at 0.1 m³ per minute. How fast is the water level rising when the water is 1 m deep?
+**Problem:** On Uncle's roof is a water tank shaped like an upside-down cone **[N3]**: 2 m deep, 1 m radius at the top. Water is pumped in at 0.1 m³ per minute. How fast is the water level rising when the water is 1 m deep?
 
 **Step 1. Draw.** Let h be the depth of water and r the radius of the water's surface. By similar triangles, r/h = 1/2, so r = h/2.
 
@@ -330,7 +330,7 @@ Splash after 3 s:  depth 41.42 m   (without sound: 45 m)
 Splash after 4 s:  depth 71.78 m   (without sound: 80 m)
 ```
 
-(`SOUND` is in capitals because it's a **constant**: a value that never changes in the program. That's a Python habit, not a rule.)
+(`SOUND` is in capitals because it's a **constant** **[N4]**: a value that never changes in the program. That's a Python habit, not a rule.)
 
 ### Part 2: The cheapest pipe, by searching
 
@@ -405,7 +405,7 @@ If you have a well (or a deep dry hole, or a high bridge over water, with an adu
 
 ## Study tip
 
-**Try a substitution when you see a pattern.** Sana saw √d and d in the same equation, and called √d "u". Whenever an equation has something and its square (eˣ and e²ˣ, √x and x, sin x and sin²x), try giving it a new name. A scary equation often turns into a quadratic.
+**Try a substitution when you see a pattern.** **[N5]** Sana saw √d and d in the same equation, and called √d "u". Whenever an equation has something and its square (eˣ and e²ˣ, √x and x, sin x and sin²x), try giving it a new name. A scary equation often turns into a quadratic.
 
 ---
 
@@ -452,8 +452,8 @@ Six problems, and each one was a real thing: a well, a ladder, a shadow, a tank,
 
 ## Notes (hard words explained)
 
-- **Related rates:** problems where two or more quantities change in time, linked by an equation; you find one rate from another.
-- **Similar triangles:** triangles with the same shape (same angles) but different sizes. Their sides are in the same ratio.
-- **Cone:** a shape with a circle at one end and a point at the other, like an ice cream cone. Volume ⅓πr²h.
-- **Substitution:** replacing part of an expression with a new letter, to make it simpler.
-- **Constant (in Python):** a value that never changes while the program runs; written in CAPITALS by habit.
+- **[N1] Related rates:** problems where two or more quantities change in time, linked by an equation; you find one rate from another.
+- **[N2] Similar triangles:** triangles with the same shape (same angles) but different sizes. Their sides are in the same ratio.
+- **[N3] Cone:** a shape with a circle at one end and a point at the other, like an ice cream cone. Volume ⅓πr²h.
+- **[N4] Constant (in Python):** a value that never changes while the program runs; written in CAPITALS by habit.
+- **[N5] Substitution:** replacing part of an expression with a new letter, to make it simpler.

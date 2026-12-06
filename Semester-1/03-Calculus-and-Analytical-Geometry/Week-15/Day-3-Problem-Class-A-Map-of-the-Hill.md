@@ -9,14 +9,14 @@
 ## Yesterday, today, tomorrow
 
 - **Yesterday:** vectors: arrows, components, adding, the river crossing, and the dot product.
-- **Today:** a **function of two variables**: the height of the hill, which depends on how far **east** and how far **north** you are. Six problems: reading the hill, **contour lines**, slicing the hill, the **steepest way up**, why the terraces follow the hill, and how much earth is in it. Then a program that draws a map of the hill.
+- **Today:** a **function of two variables** **[N1]**: the height of the hill, which depends on how far **east** and how far **north** you are. Six problems: reading the hill, **contour lines**, slicing the hill, the **steepest way up**, why the terraces follow the hill, and how much earth is in it. Then a program that draws a map of the hill.
 - **Tomorrow:** 20 practice problems on your own.
 
 ## Our story: The map with the wavy lines (Calculus, Chapter 73)
 
 On Wednesday, Madam Shazia unrolled a large, soft, old map on her desk, and held the corners down with four board markers.
 
-"Survey of Pakistan," she said. "Buner. Nineteen seventy-something. I used maps like this at Tarbela."
+"Survey of Pakistan **[N2]**," she said. "Buner. Nineteen seventy-something. I used maps like this at Tarbela."
 
 The class crowded round. It was covered in thin brown lines: wavy, closed loops, one inside another, like the rings of a cut tree, or the ripples when Shahzeb drops a stone in the pond.
 
@@ -80,7 +80,7 @@ The top is at (0, 0). The **spring** is at (0, 80). The **house** is at (120, 80
 (x² + 2y²)/400 = 100 − c
 **x² + 2y² = 400(100 − c)**
 
-**Step 2: recognise the shape.** x² + 2y² = a number is an **ellipse** (Week 3: conics), centred at the top. Where does it cross the axes?
+**Step 2: recognise the shape.** x² + 2y² = a number is an **ellipse** **[N3]** (Week 3: conics), centred at the top. Where does it cross the axes?
 
 - On the x-axis (y = 0): x² = 400(100 − c), so x = ±√(400(100 − c)).
 - On the y-axis (x = 0): 2y² = 400(100 − c), so y = ±√(200(100 − c)).
@@ -105,7 +105,7 @@ The top is at (0, 0). The **spring** is at (0, 80). The **house** is at (120, 80
 
 ## Worked problem 3: Slicing the hill: slopes east and north
 
-**Problem:** How steep is the hill at the house, going **east–west**? And going **north–south**? Give each as a gradient and an angle.
+**Problem:** How steep is the hill at the house, going **east–west**? And going **north–south**? Give each as a gradient **[N4]** and an angle.
 
 **East–west:** walk along the line y = 80 (keep y **fixed**). Then
 
@@ -127,7 +127,7 @@ dh/dy = −2y/200 = **−y/100**
 
 At y = 80: **−0.8**. Going **south** (towards the top), it rises 0.8 m per metre. Angle: tan⁻¹(0.8) = **38.7°**. Steeper than the path!
 
-These two slopes have a name: **partial derivatives**, written ∂h/∂x and ∂h/∂y. "Partial", because each one only looks in **one** direction. To find one, you treat the other variable as a constant:
+These two slopes have a name: **partial derivatives** **[N5]**, written ∂h/∂x and ∂h/∂y. "Partial", because each one only looks in **one** direction. To find one, you treat the other variable as a constant:
 
 - ∂h/∂x = −2x/400 = **−x/200** (y is a constant, so 2y²/400 differentiates to 0)
 - ∂h/∂y = −4y/400 = **−y/100** (x is a constant)
@@ -144,7 +144,7 @@ These two slopes have a name: **partial derivatives**, written ∂h/∂x and ∂
 
 **∇h** = ⟨∂h/∂x, ∂h/∂y⟩ = ⟨−0.6, −0.8⟩
 
-(The symbol ∇ is called "del" or "nabla".)
+(The symbol ∇ **[N6]** is called "del" or "nabla".)
 
 **Step 2: the slope in any direction.** Here's a fact you'll prove in Semester 2: if **u** is a **unit** vector pointing the way you walk, the slope in that direction is
 
@@ -176,7 +176,7 @@ So: the path, going west, is 31°. Straight south is 38.7°. Along ∇h it is **
 
 So walking 0.8 east and 0.6 south (or the opposite way, 0.8 west and 0.6 north) is **level**. That direction runs **along the contour** through the house.
 
-**Step 3: the terraces.** A terrace is a flat step of field. If it ran **downhill**, rainwater would rush along it and wash the soil away. If it runs **along the contour**, the water has nowhere to run: it stands, and soaks in. So the terraces follow the contours, and the contours are always **perpendicular** to the steepest direction.
+**Step 3: the terraces.** A terrace **[N7]** is a flat step of field. If it ran **downhill**, rainwater would rush along it and wash the soil away. If it runs **along the contour**, the water has nowhere to run: it stands, and soaks in. So the terraces follow the contours, and the contours are always **perpendicular** to the steepest direction.
 
 Baba's grandfather never heard of ∇h. He built every wall level, by eye and by water, and the walls came out as contour lines.
 
@@ -338,7 +338,7 @@ Notes:
 ## Connections: how today links to everything else
 
 - **Week 1:** the big question, "how steep is the path to the spring?" Now: steep in **every** direction.
-- **Week 3:** the ellipse, now as a contour line. **Week 5:** tan⁻¹ of a gradient gives an angle: 31° again.
+- **Week 3:** the ellipse, now as a contour line **[N8]**. **Week 5:** tan⁻¹ of a gradient gives an angle: 31° again.
 - **Week 7 and 9:** the derivative, now partial. **Week 14:** volume by slices, now horizontal ones.
 - **Yesterday:** vectors and the dot product, which find the slope in any direction, and the level direction (dot product 0).
 - **Programming Week 15:** decomposition: one function knows the hill, others measure and draw.
@@ -376,11 +376,11 @@ Today a function grew a second input, and a curve became a hill. You found its c
 
 ## Notes (hard words explained)
 
-- **Partial derivative:** the slope of a function of two (or more) variables in one direction only, found by treating the other variables as constants. Written with a curly d: ∂h/∂x.
-- **∇ (del or nabla):** the symbol for the gradient vector, ⟨∂h/∂x, ∂h/∂y⟩. "Nabla" is an old word for a harp, which has this shape.
-- **Area of an ellipse:** πab, where a and b are the half-widths. You'll prove it in Semester 2, by integration.
-- **Contour line:** a line on a map joining points at the same height.
-- **Function of two variables:** a rule that takes two numbers in and gives one number out, like h(x, y).
-- **Gradient (vector):** ∇h. It points in the steepest uphill direction, and its length is the steepest slope.
-- **Terrace:** a flat step cut into a hillside, for farming.
-- **Survey of Pakistan:** the government department that makes official maps of the country.
+- **[N1] Function of two variables:** a rule that takes two numbers in and gives one number out, like h(x, y).
+- **[N2] Survey of Pakistan:** the government department that makes official maps of the country.
+- **[N3] Area of an ellipse:** πab, where a and b are the half-widths. You'll prove it in Semester 2, by integration.
+- **[N4] Gradient (vector):** ∇h. It points in the steepest uphill direction, and its length is the steepest slope.
+- **[N5] Partial derivative:** the slope of a function of two (or more) variables in one direction only, found by treating the other variables as constants. Written with a curly d: ∂h/∂x.
+- **[N6] ∇ (del or nabla):** the symbol for the gradient vector, ⟨∂h/∂x, ∂h/∂y⟩. "Nabla" is an old word for a harp, which has this shape.
+- **[N7] Terrace:** a flat step cut into a hillside, for farming.
+- **[N8] Contour line:** a line on a map joining points at the same height.

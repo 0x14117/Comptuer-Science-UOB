@@ -9,7 +9,7 @@
 ## Yesterday, today, tomorrow
 
 - **Last week:** the power, sum, product and quotient rules.
-- **Today:** the **chain rule**, for a function **inside** another function, like (3x + 1)⁵ or √(1 + x²). Then the chain rule with the product and quotient rules, and with **time** (how fast a ripple's area grows).
+- **Today:** the **chain rule** **[N2]**, for a function **inside** another function, like (3x + 1)⁵ or √(1 + x²). Then the chain rule with the product and quotient rules, and with **time** (how fast a ripple's area grows).
 - **Tomorrow:** the derivatives of **sin, cos, eˣ and ln x**, and **implicit** differentiation.
 
 ## Our story: Faheem's bicycle (Calculus, Chapter 46)
@@ -18,7 +18,7 @@ On Monday, Faheem rode up to the house on a bicycle that had belonged to Uncle w
 
 "Calculus boy," he said. "Uncle says you can tell me how fast I'm going without a speedometer."
 
-Zarak looked at the bicycle. Pedals. A big gear wheel at the pedals, a chain, a small gear wheel at the back. He counted the teeth: 44 at the front, 16 at the back. "Every time you turn the pedals once, the chain pulls 44 teeth round. The back wheel has 16 teeth, so it turns 44 ÷ 16 = 2.75 times."
+Zarak looked at the bicycle. Pedals. A big gear **[N3]** wheel at the pedals, a chain, a small gear wheel at the back. He counted the teeth: 44 at the front, 16 at the back. "Every time you turn the pedals once, the chain pulls 44 teeth round. The back wheel has 16 teeth, so it turns 44 ÷ 16 = 2.75 times."
 
 He measured the back wheel with Baba's tape. About 2.1 metres round. "And every time the back wheel turns once, you move 2.1 metres. So every time you turn the pedals once..." He multiplied. "2.75 times 2.1. About 5.8 metres."
 
@@ -217,7 +217,7 @@ dA/dt = dA/dr × dr/dt = 2πr × 0.5 = πr
 At r = 3:   dA/dt = 3π ≈ 9.42 m² per second
 ```
 
-**What it means:** even though the radius grows **steadily**, the area grows **faster and faster**, because the ripple's edge (2πr, the circumference) gets longer. Each new ring of water is longer than the last. (It's Baba's lambs' pen again, in a circle!)
+**What it means:** even though the radius grows **steadily**, the area grows **faster and faster**, because the ripple's edge (2πr, the circumference **[N4]**) gets longer. Each new ring of water is longer than the last. (It's Baba's lambs' pen again, in a circle!)
 
 This kind of problem is called **related rates** [N1]. You'll do more in Week 11.
 
@@ -265,7 +265,7 @@ At x = 1.0: the rule gives 3840.000, a chord gives 3840.006
 
 ## Summary (read twice)
 
-- **Composite function:** a function inside a function. Name the **inside** (u) and the **outside**.
+- **Composite function:** **[N5]** a function inside a function. Name the **inside** (u) and the **outside**.
 - **Chain rule:** dy/dx = dy/du × du/dx. Differentiate the outside (leave the inside alone), **times the derivative of the inside**.
 - (ax + b)ⁿ → n(ax + b)ⁿ⁻¹ × a. Roots and fractions: rewrite as powers first.
 - **With other rules:** use the u-v box, and the chain rule for u' or v'. Then **take out common factors**.
@@ -341,7 +341,7 @@ Today, the last of the big differentiation rules: the chain rule. With it, you c
 ## Notes (hard words explained)
 
 - **[N1] Related rates:** problems where two quantities are linked, and you find how fast one changes from how fast the other changes.
-- **Composite function:** a function made by putting one function inside another, like f(g(x)).
-- **Chain rule:** the rule for differentiating a composite function: dy/dx = dy/du × du/dx.
-- **Gear:** a wheel with teeth that turns another wheel (directly or with a chain).
-- **Circumference:** the distance around a circle: 2πr.
+- **[N2] Chain rule:** the rule for differentiating a composite function: dy/dx = dy/du × du/dx.
+- **[N3] Gear:** a wheel with teeth that turns another wheel (directly or with a chain).
+- **[N4] Circumference:** the distance around a circle: 2πr.
+- **[N5] Composite function:** a function made by putting one function inside another, like f(g(x)).

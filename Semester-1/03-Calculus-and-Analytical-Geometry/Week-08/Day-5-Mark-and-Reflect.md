@@ -13,7 +13,7 @@ The exam is over. Today is not about the score: it's about what the score **tell
 ## Yesterday, today, tomorrow
 
 - **Yesterday:** the midterm exam.
-- **Today:** mark it, understand every lost mark, make a fix-it plan, and write a note to your future self.
+- **Today:** mark it, understand every lost mark, make a fix-it plan **[N1]**, and write a note to your future self.
 - **Next week:** Week 9: the **rules of differentiation**. The four steps of first principles become one line.
 
 ## Our story: The last line (Calculus, Chapter 40)
@@ -58,7 +58,7 @@ He came over to Zarak's desk, still holding it up. On the back of his hand, the 
 1. Open [Answers.md](Answers.md), section **Day 4: Midterm**.
 2. Mark each answer **strictly**, in a different colour. Use the marking notes for partial marks.
 3. Write the total: ___ / 50.
-4. **Convert to course marks:** your score ÷ 50 × 25 = ___ / 25 (the midterm is 25 of the 100 course marks). Write it in [PROGRESS.md](../../../PROGRESS.md) as your Calculus midterm score.
+4. **Convert to course marks:** **[N2]** your score ÷ 50 × 25 = ___ / 25 (the midterm is 25 of the 100 course marks). Write it in [PROGRESS.md](../../../PROGRESS.md) as your Calculus midterm score.
 
 ---
 
@@ -68,7 +68,7 @@ Make this table in your notebook for **every** lost mark:
 
 | Question | Marks lost | What went wrong (one sentence) | Type |
 |---|---|---|---|
-| e.g. B3 | 1 | Drew an open circle for ≤; it should be filled | Careless (last line) |
+| e.g. B3 | 1 | Drew an open circle for ≤; it should be filled | Careless **[N3]** (last line) |
 | e.g. B6 | 1 | sin 210° is negative in quadrant III; I wrote + | Careless (sign) |
 | e.g. C4 | 2 | Didn't know how to start first principles with two terms | Didn't know |
 | ... | | | |
@@ -209,6 +209,6 @@ Halfway. Eight weeks ago, you started with the kinds of numbers. Today, you've s
 
 ## Notes (hard words explained)
 
-- **Careless mistake:** a mistake in something you know how to do, from rushing or not checking.
-- **Fix-it plan:** a list of what you'll do, and when, to fix each kind of lost mark.
-- **Course marks:** the marks that count towards your final grade for the whole subject.
+- **[N1] Fix-it plan:** a list of what you'll do, and when, to fix each kind of lost mark.
+- **[N2] Course marks:** the marks that count towards your final grade for the whole subject.
+- **[N3] Careless mistake:** a mistake in something you know how to do, from rushing or not checking.

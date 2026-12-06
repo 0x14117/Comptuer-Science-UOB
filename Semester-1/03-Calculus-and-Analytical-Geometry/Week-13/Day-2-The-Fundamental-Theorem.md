@@ -9,7 +9,7 @@
 ## Yesterday, today, tomorrow
 
 - **Yesterday:** areas by thin rectangles (Riemann sums), the definite integral ∫ₐᵇ f(x) dx as their limit, signed area, and the area under a velocity graph.
-- **Today:** the **Fundamental Theorem of Calculus**: to find an area, you don't need a thousand rectangles. Just find an antiderivative F, and work out **F(b) − F(a)**. Why it's true, how to use it, and substitution with limits.
+- **Today:** the **Fundamental Theorem of Calculus** **[N1]** **[N2]**: to find an area, you don't need a thousand rectangles. Just find an antiderivative F, and work out **F(b) − F(a)**. Why it's true, how to use it, and substitution with limits.
 - **Tomorrow:** the problem class: **Baba's field, exactly**. And more areas.
 
 ## Our story: The two halves (Calculus, Chapter 62)
@@ -38,7 +38,7 @@ Week 12 and Week 13. Going backwards from a rate, and adding up thin strips. The
 
 He looked up at Madam Shazia. She was watching him, and she was smiling, the way she'd smiled at the very first lesson, when she'd drawn the steep path and the curved field side by side on the board.
 
-"Newton and Leibniz both found this," she said, "about 350 years ago, and it changed the world. The two big questions of calculus, the slope and the area, are the same question, turned round. That's why it's called the **fundamental** theorem."
+"Newton and Leibniz **[N3]** both found this," she said, "about 350 years ago, and it changed the world. The two big questions of calculus, the slope and the area, are the same question, turned round. That's why it's called the **fundamental** theorem."
 
 Nobody in the class said anything for a moment. Even Imran was quiet.
 
@@ -48,9 +48,9 @@ Nobody in the class said anything for a moment. Even Imran was quiet.
 
 ## Today's goals
 
-1. Understand the **area function** A(x), and why A'(x) = f(x).
+1. Understand the **area function** **[N4]** A(x), and why A'(x) = f(x).
 2. Use the **Fundamental Theorem**: ∫ₐᵇ f(x) dx = F(b) − F(a).
-3. Write it with square brackets: [F(x)]ₐᵇ.
+3. Write it with square brackets: [F(x)]ₐᵇ **[N5]**.
 4. Use the **properties** of definite integrals.
 5. Use **substitution** in a definite integral, by **changing the limits**.
 6. Check the theorem against Riemann sums in Python, and **save the results to a file**.
@@ -423,8 +423,8 @@ Today you learned the most important theorem in this course, and one of the most
 
 ## Notes (hard words explained)
 
-- **Fundamental:** the most basic and important; the foundation everything else stands on.
-- **Theorem:** a statement that has been proved to be true.
-- **Area function:** A(x), the area under a curve from a fixed start a up to x.
-- **[F(x)]ₐᵇ:** F(b) − F(a).
-- **Gottfried Leibniz (1646–1716):** a German mathematician and philosopher who, at the same time as Newton, invented calculus; he gave us the symbols ∫ and dx.
+- **[N1] Fundamental:** the most basic and important; the foundation everything else stands on.
+- **[N2] Theorem:** a statement that has been proved to be true.
+- **[N3] Gottfried Leibniz (1646–1716):** a German mathematician and philosopher who, at the same time as Newton, invented calculus; he gave us the symbols ∫ and dx.
+- **[N4] Area function:** A(x), the area under a curve from a fixed start a up to x.
+- **[N5] [F(x)]ₐᵇ:** F(b) − F(a).

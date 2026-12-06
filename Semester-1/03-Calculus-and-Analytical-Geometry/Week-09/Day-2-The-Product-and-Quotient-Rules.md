@@ -9,7 +9,7 @@
 ## Yesterday, today, tomorrow
 
 - **Yesterday:** the power rule (proved with Khayyam's triangle), the constant multiple and sum rules, tangents, normals and the second derivative.
-- **Today:** the **product rule** for f(x)·g(x), and the **quotient rule** for f(x)/g(x). Why they're true, how to use them, and how to choose the right rule.
+- **Today:** the **product rule** **[N2]** for f(x)·g(x), and the **quotient rule** for f(x)/g(x). Why they're true, how to use them, and how to choose the right rule.
 - **Tomorrow:** the problem class: Uncle's prices, Ustad Gul's cost per cup, a new pen for the lambs, and the bus.
 
 ## Our story: Uncle's question (Calculus, Chapter 42)
@@ -254,7 +254,7 @@ But notice: as the price keeps rising, sales may fall faster. The day that p'n +
 
 ### Ustad Gul's cost per cup (quotient rule)
 
-From Week 2: each cup of tea costs Ustad Gul Rs 25 to make, plus Rs 300 a day for gas. For x cups a day, the total cost is C = 300 + 25x, and the **average cost per cup** is
+From Week 2: each cup of tea costs Ustad Gul Rs 25 to make, plus Rs 300 a day for gas. For x cups a day, the total cost is C = 300 + 25x, and the **average cost per cup** **[N3]** is
 
 ```
 A(x) = (300 + 25x)/x
@@ -367,7 +367,7 @@ x = 5: product 208 vs 208.000   quotient -1.7500 vs -1.7500
 - **Yesterday:** the power rule, used inside every product and quotient.
 - **Programming Week 9:** lists of test values (`xs`).
 - **Week 10:** the **chain rule**: functions inside functions, like (3x + 1)⁵.
-- **Week 11:** the best price for Uncle (maximum revenue).
+- **Week 11:** the best price for Uncle (maximum revenue **[N4]**).
 
 ## End of Calculus, Chapter 42
 
@@ -396,6 +396,6 @@ Today you learned the two rules for functions multiplied and divided, and you sa
 ## Notes (hard words explained)
 
 - **[N1] Δ (delta), Δu:** "a small change in u". (Capital delta, Δ, is the Greek letter D, for difference.)
-- **Product:** the result of multiplying. **Quotient:** the result of dividing.
-- **Revenue:** the money a shop takes in from selling, before costs are taken away.
-- **Average cost:** the total cost divided by the number of things made.
+- **[N2] Product:** the result of multiplying. **Quotient:** the result of dividing.
+- **[N3] Average cost:** the total cost divided by the number of things made.
+- **[N4] Revenue:** the money a shop takes in from selling, before costs are taken away.

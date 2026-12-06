@@ -36,7 +36,7 @@ At the end of the lesson, Zarak took his diary to Madam Shazia. He showed her We
 
 "Good?"
 
-"You've found it. A mistake you make once is an accident. A mistake you make twice is a **pattern**. Patterns can be fixed, because you know exactly where to look." She took his pencil. "How many layers does sin²(2x) have?"
+"You've found it. A mistake you make once is an accident. A mistake you make twice is a **pattern** **[N1]**. Patterns can be fixed, because you know exactly where to look." She took his pencil. "How many layers does sin²(2x) have?"
 
 Zarak counted. "Three. The square. The sin. The 2x."
 
@@ -46,7 +46,7 @@ Zarak counted. "Three. The square. The sin. The 2x."
 
 "So, from now on, before you differentiate, count the layers. Write the number down, small, next to the question. Then count your 'times the insides'. They must match."
 
-He wrote, as his one thing for Week 10: *Count the layers. Every layer gets its own "times the inside".*
+He wrote, as his one thing for Week 10: *Count the layers. Every layer **[N2]** gets its own "times the inside".*
 
 > **Big question for you:** Madam Shazia says a mistake made once is an accident, but a mistake made twice is a pattern. Do you agree? Is it better to find out you have a pattern, even though it hurts? What patterns do you have, in your work or in your life, that you'd like to fix?
 
@@ -113,7 +113,7 @@ Close everything except your calculator. **Radian mode.** Timer: **30 minutes**.
 
 ### Part C: Bibi's tandoor (6 marks)
 
-After the morning bread, Bibi's tandoor cools. Its temperature t minutes later is
+After the morning bread, Bibi's tandoor **[N3]** cools. Its temperature t minutes later is
 
 T(t) = 20 + 180e^(−0.1t) °C.
 
@@ -210,6 +210,6 @@ Ten weeks. The rules of differentiation are finished. With the power, product, q
 
 ## Notes (hard words explained)
 
-- **Pattern:** something that happens again and again in the same way.
-- **Tandoor:** a clay oven, very hot inside, used for baking bread.
-- **Layer:** one level of something with many levels, like the layers of an onion, or the functions inside functions.
+- **[N1] Pattern:** something that happens again and again in the same way.
+- **[N2] Layer:** one level of something with many levels, like the layers of an onion, or the functions inside functions.
+- **[N3] Tandoor:** a clay oven, very hot inside, used for baking bread.

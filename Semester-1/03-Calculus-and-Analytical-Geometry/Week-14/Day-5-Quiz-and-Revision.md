@@ -34,7 +34,7 @@ He didn't laugh this time, or put his head on the desk. He just looked at it for
 
 Madam Shazia turned the card over in her fingers. Thirteen lines, in letters so small you could barely read them.
 
-"Every engineer at Tarbela had one of these," she said. "Not on a card. In their heads. A list of every way things had gone wrong before. We called it 'experience'." She gave it back. "You've just made yours visible."
+"Every engineer at Tarbela had one of these," she said. "Not on a card. In their heads. A list of every way things had gone wrong before. We called it 'experience **[N1]**'." She gave it back. "You've just made yours visible."
 
 Sana got 23. Imran got 21, and asked Zarak if he could copy the card. Zarak said no, he should make his own, from his own diary. Imran thought about it, and agreed that was fair.
 
@@ -176,7 +176,7 @@ Two weeks left. Two stones. They wouldn't fit.
 
 Shahzeb, who was watching, as always, went and fetched one of his three jam jars from the shelf and put it next to the Calculus jar.
 
-"For the overflow," he said.
+"For the overflow **[N2]**," he said.
 
 Zarak looked at the two jars side by side. The full one, and the empty one waiting. He thought about Semester 2: more Calculus, Programming with objects, and things he didn't even know the names of yet.
 
@@ -196,5 +196,5 @@ Fourteen weeks. You can measure the area of any field, the volume of any pot, th
 
 ## Notes (hard words explained)
 
-- **Experience:** knowledge you gain by doing things, especially by making and remembering mistakes.
-- **Overflow:** what spills over when a container is too full.
+- **[N1] Experience:** knowledge you gain by doing things, especially by making and remembering mistakes.
+- **[N2] Overflow:** what spills over when a container is too full.

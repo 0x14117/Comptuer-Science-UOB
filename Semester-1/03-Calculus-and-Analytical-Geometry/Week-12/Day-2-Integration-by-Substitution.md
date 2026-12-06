@@ -9,7 +9,7 @@
 ## Yesterday, today, tomorrow
 
 - **Yesterday:** antiderivatives: going backwards, the + C, the power rule backwards, the table backwards, and finding C.
-- **Today:** **integration by substitution**: the chain rule, backwards. How to integrate a function inside a function, by giving the inside a new name, u.
+- **Today:** **integration by substitution** **[N1]**: the chain rule, backwards. How to integrate a function inside a function, by giving the inside a new name, u.
 - **Tomorrow:** the problem class: rates into amounts. The tank, the bus, the sick lamb, Bibi's dahi, and more.
 
 ## Our story: Every screw on the paper (Calculus, Chapter 57)
@@ -43,8 +43,8 @@ Zarak wrote in the margin: *every screw on the paper.*
 ## Today's goals
 
 1. Recognise when an integral is a **chain rule backwards**: a function of an inside, times the derivative of the inside.
-2. Use **substitution** in five steps: choose u, find du, swap everything, integrate, swap back.
-3. Use the **linear inside** shortcut: ∫ f(ax + b) dx = F(ax + b)/a + C.
+2. Use **substitution** in five steps: choose u, find du **[N2]**, swap everything, integrate, swap back.
+3. Use the **linear inside** **[N3]** shortcut: ∫ f(ax + b) dx = F(ax + b)/a + C.
 4. Use the **f'/f** pattern: ∫ f'(x)/f(x) dx = ln|f(x)| + C.
 5. Know that some integrals **can't** be done with a formula.
 6. Check antiderivatives in Python, with functions stored in a **dictionary**.
@@ -278,7 +278,7 @@ sin³x cos x : correct
 x e^(x²) : WRONG (out by up to 14.232 )
 ```
 
-Notice: `f, F = pair` unpacks the tuple, just as in Programming. And `f` and `F` are now **names for functions**, so `f(x)` and `F(x)` call them.
+Notice: `f, F = pair` unpacks **[N4]** the tuple, just as in Programming. And `f` and `F` are now **names for functions**, so `f(x)` and `F(x)` call them.
 
 **Your turn:**
 
@@ -380,8 +380,8 @@ Today you learned to undo the chain rule. It's the most useful method of integra
 
 ## Notes (hard words explained)
 
-- **Substitution:** putting one thing in the place of another; here, a new letter u in place of an expression in x.
-- **du:** a tiny change in u. We write du = u'(x) dx, which links a tiny change in u to a tiny change in x.
-- **Linear:** shaped like a straight line: ax + b.
+- **[N1] Substitution:** putting one thing in the place of another; here, a new letter u in place of an expression in x.
+- **[N2] du:** a tiny change in u. We write du = u'(x) dx, which links a tiny change in u to a tiny change in x.
+- **[N3] Linear:** shaped like a straight line: ax + b.
+- **[N4] Unpack (in Python):** take the parts of a tuple and give each one its own name: `f, F = pair`.
 - **Elementary function:** a function made from powers, roots, eˣ, ln, sin, cos, and their combinations.
-- **Unpack (in Python):** take the parts of a tuple and give each one its own name: `f, F = pair`.

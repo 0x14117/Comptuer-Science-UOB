@@ -9,7 +9,7 @@
 ## Yesterday, today, tomorrow
 
 - **Yesterday:** the chain rule: differentiate the outside, times the derivative of the inside.
-- **Today:** the derivatives of the **wave** (sin x, cos x, tan x) and of **growth** (eˣ, aˣ, ln x). Why e is special. And **implicit differentiation**: slopes of curves like circles, where y isn't on its own.
+- **Today:** the derivatives of the **wave** (sin x, cos x, tan x) and of **growth** (eˣ, aˣ, ln x). Why e is special. And **implicit differentiation** **[N3]**: slopes of curves like circles, where y isn't on its own.
 - **Tomorrow:** the problem class: the tea, the daylight, the shadow and the medicine, all **exactly** at last.
 
 ## Our story: Laila's swing (Calculus, Chapter 47)
@@ -158,7 +158,7 @@ For that base, (eʰ − 1)/h → 1, so:
 >
 > eˣ is its own derivative. Its slope at every point equals its height.
 
-That's what makes e the most important base in mathematics. "Natural growth": the more there is, the faster it grows, **exactly** in proportion.
+That's what makes e the most important base in mathematics. "Natural growth **[N4]**": the more there is, the faster it grows, **exactly** in proportion.
 
 ### Worked example 3: eˣ with the chain rule
 
@@ -222,7 +222,7 @@ In Week 7, with a tiny h, you **estimated** −7.375. Now it's **exact**. And no
 dT/dt = ln 0.9 × (T − 20) ≈ −0.105 (T − 20)
 ```
 
-**The tea cools at a rate proportional to how much hotter it is than the room.** That's **Newton's law of cooling**, which we promised in Week 7.
+**The tea cools at a rate proportional to how much hotter it is than the room.** That's **Newton's law of cooling** **[N5]**, which we promised in Week 7.
 
 > 💭 **Pause and think:** eˣ is the only function (apart from 0) that is exactly its own rate of change: the more there is, the faster it grows, in perfect proportion. Bacteria, money in a bank, rumours, and a cooling cup of tea all follow it. Why do you think so many different things in the world follow the same rule?
 
@@ -417,6 +417,6 @@ Today you learned the derivatives of the two most important families of function
 
 - **[N1] Addition formula:** a rule for the sine of a sum of two angles: sin(A + B) = sin A cos B + cos A sin B. Proved in a later course.
 - **[N2] sec x (secant):** 1/cos x. So sec²x = 1/cos²x.
-- **Implicit:** "not written out". An implicit equation, like x² + y² = 25, doesn't give y on its own.
-- **Natural growth:** growth where the rate is proportional to the amount, like eˣ.
-- **Newton's law of cooling:** a hot object cools at a rate proportional to the difference between its temperature and the room's.
+- **[N3] Implicit:** "not written out". An implicit equation, like x² + y² = 25, doesn't give y on its own.
+- **[N4] Natural growth:** growth where the rate is proportional to the amount, like eˣ.
+- **[N5] Newton's law of cooling:** a hot object cools at a rate proportional to the difference between its temperature and the room's.

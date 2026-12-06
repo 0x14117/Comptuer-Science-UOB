@@ -93,13 +93,13 @@ Bibi, at the stove, saw her do it, and caught Zarak's eye, and smiled.
 
 **D16 🟢** A stone is dropped from rest from Barandu bridge, 80 m above the water. Its acceleration is −10 m/s². (a) Find v(t) and its height h(t). (b) When does it hit the water, and how fast is it going?
 
-**D17 🟡** Faheem freewheels down the hill from the shop. His speed is v(t) = 2 + 0.5t m/s. How far does he go in the first 8 seconds?
+**D17 🟡** Faheem freewheels **[N1]** down the hill from the shop. His speed is v(t) = 2 + 0.5t m/s. How far does he go in the first 8 seconds?
 
 **D18 🟡** Mamu fills a drum from a pipe. The water flows in at 30e^(−0.1t) litres per minute, and the drum starts empty. (a) Find V(t). (b) How much is in the drum after 10 minutes? (c) Can the drum ever hold more than 300 litres from this pipe? Why?
 
-**D19 🟠** A car is going at 30 m/s (108 km/h). The driver sees a goat on the road, and after a **1-second** reaction time, brakes with acceleration −6 m/s². (a) How far does the car go in the reaction time? (b) How far while braking? (c) What is the total stopping distance?
+**D19 🟠** A car is going at 30 m/s (108 km/h). The driver sees a goat on the road, and after a **1-second** reaction time **[N2]**, brakes with acceleration −6 m/s². (a) How far does the car go in the reaction time? (b) How far while braking? (c) What is the total stopping distance?
 
-**D20 🔴** The vet gives a sick lamb medicine through a drip. It enters the blood at r(t) = 12/(t + 1) mg per hour, starting with none. (a) Find the amount A(t) after t hours. (b) How much after 3 hours? (c) When has 24 mg gone in?
+**D20 🔴** The vet gives a sick lamb medicine through a drip **[N3]**. It enters the blood at r(t) = 12/(t + 1) mg per hour, starting with none. (a) Find the amount A(t) after t hours. (b) How much after 3 hours? (c) When has 24 mg gone in?
 
 ---
 
@@ -171,6 +171,6 @@ Twenty integrals: powers, the table, substitution, and rates turned into amounts
 
 ## Notes (hard words explained)
 
-- **Freewheel:** to ride a bicycle without pedalling, letting it roll.
-- **Drip:** a bag of medicine that runs slowly into the body through a thin tube.
-- **Reaction time:** the time between seeing something and doing something about it.
+- **[N1] Freewheel:** to ride a bicycle without pedalling, letting it roll.
+- **[N2] Reaction time:** the time between seeing something and doing something about it.
+- **[N3] Drip:** a bag of medicine that runs slowly into the body through a thin tube.

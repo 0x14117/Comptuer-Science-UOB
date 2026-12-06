@@ -44,7 +44,7 @@ He wrote his own fifteenth line that evening, small, at the bottom of the card, 
 
 *15. The easy step is where the mistake hides.*
 
-> **Big question for you:** Sana says nobody checks the easy steps, so that's where mistakes hide. Is that true outside maths? Where in life do people make mistakes on things they've done a thousand times? (Think of driving, cooking, typing, locking the door.) How do experts protect themselves from their own experience?
+> **Big question for you:** Sana says nobody checks the easy steps, so that's where mistakes hide. Is that true outside maths? Where in life do people make mistakes on things they've done a thousand times? (Think of driving, cooking, typing, locking the door.) How do experts **[N1]** protect themselves from their own experience?
 
 ---
 
@@ -201,4 +201,4 @@ Fifteen weeks. The last new week is done: series, vectors and functions of two v
 
 ## Notes (hard words explained)
 
-- **Expert:** someone with a lot of skill and experience in something.
+- **[N1] Expert:** someone with a lot of skill and experience in something.

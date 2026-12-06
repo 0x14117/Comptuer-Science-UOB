@@ -190,9 +190,9 @@ Hardest: r'(t) = 6 − 2t = 0 at t = 3 hours (r'' = −2, a maximum), when r = 1
 [1.2 sin(2πt/3)]₀³ = (1.2 sin 2π) − (1.2 sin 0) = 0 − 0 = 0
 ```
 
-**(b)** Zero?! But the seat obviously moved. The integral of velocity gives the **change in position** (the displacement): after a full swing, the seat is back where it started. The forward movement (+ area) and the backward movement (− area) cancel.
+**(b)** Zero?! But the seat obviously moved. The integral of velocity gives the **change in position** (the displacement **[N1]**): after a full swing, the seat is back where it started. The forward movement (+ area) and the backward movement (− area) cancel.
 
-To find the **distance travelled**, add the sizes of the pieces. From t = 0 to t = 0.75, the seat goes from the middle to the far end:
+To find the **distance travelled** **[N2]**, add the sizes of the pieces. From t = 0 to t = 0.75, the seat goes from the middle to the far end:
 
 ```
  0.75
@@ -329,13 +329,13 @@ Notes:
 
 ## Connections: how today links to everything else
 
-- **Week 1:** the two big questions, answered. **Week 4:** parabolas with a given top (vertex form).
+- **Week 1:** the two big questions, answered. **Week 4:** parabolas with a given top (vertex form **[N3]**).
 - **Week 7:** the path's height and slope. **Week 11:** the rain's maximum.
 - **Week 12:** Uncle's tank and Bibi's dahi; the swing's antiderivative.
 - **Days 1 and 2:** Riemann sums; the Fundamental Theorem.
-- **Programming Week 13:** reading a CSV file line by line.
+- **Programming Week 13:** reading a CSV **[N4]** file line by line.
 - **Week 14:** the trapezium rule; areas between curves; volumes; the average value.
-- **Surveying:** land is still measured this way: offsets from a straight line, then a formula.
+- **Surveying:** **[N5]** land is still measured this way: offsets **[N6]** from a straight line, then a formula.
 
 ## End of Calculus, Chapter 63
 
@@ -371,9 +371,9 @@ Today you answered the question that this course started with, and you answered 
 
 ## Notes (hard words explained)
 
-- **Displacement:** the change in position: where you end up compared with where you started (it can be zero).
-- **Distance travelled:** how far you actually moved, counting every step, forwards and backwards.
-- **Offset:** in surveying, a measurement at right angles from a straight line to a boundary.
-- **Surveying:** the job of measuring land.
-- **CSV:** "comma-separated values": a text file where each line holds values separated by commas.
-- **Vertex form:** a parabola written as y = a(x − h)² + k, with its top or bottom at (h, k).
+- **[N1] Displacement:** the change in position: where you end up compared with where you started (it can be zero).
+- **[N2] Distance travelled:** how far you actually moved, counting every step, forwards and backwards.
+- **[N3] Vertex form:** a parabola written as y = a(x − h)² + k, with its top or bottom at (h, k).
+- **[N4] CSV:** "comma-separated values": a text file where each line holds values separated by commas.
+- **[N5] Surveying:** the job of measuring land.
+- **[N6] Offset:** in surveying, a measurement at right angles from a straight line to a boundary.

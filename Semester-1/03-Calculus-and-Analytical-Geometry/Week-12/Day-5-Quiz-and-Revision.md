@@ -32,7 +32,7 @@ Sana thought about it, and started laughing too.
 
 At the end of the lesson, he took his diary to Madam Shazia and explained.
 
-"That's a very good thing to have found," she said. "Every check has a blind spot. At Tarbela, we tested every gate with water pressure. But water pressure can't find rust on the **outside** of a gate. So someone also had to walk along and look. Two checks, which can see different things."
+"That's a very good thing to have found," she said. "Every check has a blind spot **[N1]**. At Tarbela, we tested every gate with water pressure. But water pressure can't find rust on the **outside** of a gate. So someone also had to walk along and look. Two checks, which can see different things."
 
 "So I need a second check. For the C."
 
@@ -111,7 +111,7 @@ Close everything except your calculator. **Radian mode.** Timer: **30 minutes**.
 
 ### Part C: Uncle's motorbike (6 marks)
 
-Uncle has bought a second-hand motorbike for deliveries. Starting from rest outside the shop, its acceleration is
+Uncle has bought a second-hand **[N2]** motorbike for deliveries. Starting from rest outside the shop, its acceleration is
 
 a(t) = 3 − 0.3t m/s², for 0 ≤ t ≤ 10 seconds.
 
@@ -179,7 +179,7 @@ a(t) = 3 − 0.3t m/s², for 0 ≤ t ≤ 10 seconds.
 
 On Saturday, Baba walked the curved field with Zarak.
 
-Along the straight edge, by the path, Baba paced it out: a hundred and twenty steps, more or less. "Eighty metres," he said. "My grandfather measured it with a chain."
+Along the straight edge, by the path, Baba paced **[N3]** it out: a hundred and twenty steps, more or less. "Eighty metres," he said. "My grandfather measured it with a chain."
 
 Then along the river side, which bent outwards in a long, lazy curve, like the back of a sleeping dog.
 
@@ -211,6 +211,6 @@ Twelve weeks. You can go forwards (differentiate) and backwards (integrate). You
 
 ## Notes (hard words explained)
 
-- **Blind spot:** something a person, or a check, cannot see.
-- **Second-hand:** owned by someone else before; not new.
-- **Pace out:** measure a distance by counting your steps.
+- **[N1] Blind spot:** something a person, or a check, cannot see.
+- **[N2] Second-hand:** owned by someone else before; not new.
+- **[N3] Pace out:** measure a distance by counting your steps.

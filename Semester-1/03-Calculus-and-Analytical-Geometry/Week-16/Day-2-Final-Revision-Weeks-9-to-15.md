@@ -18,15 +18,15 @@ On Monday, the last class of the semester, Madam Shazia didn't teach anything ne
 
 She sat on the edge of her desk, which she had never done before, and told them a story.
 
-"My second year at Tarbela," she said, "I was given a calculation. How much water would come over one of the spillways in a big flood. An integral, of the flow, across the width, like Zarak's stream. I worked on it for a week. Forty pages. I was very proud of it."
+"My second year at Tarbela," she said, "I was given a calculation. How much water would come over one of the spillways **[N1]** in a big flood. An integral, of the flow, across the width, like Zarak's stream. I worked on it for a week. Forty pages. I was very proud of it."
 
 She paused.
 
-"I gave it to the senior engineer, an old man called Mr Qureshi, who had been there since the dam was built. He read the first page and the last page. Then he turned to page seventeen, and put his finger on one line, and said, 'Minus.'"
+"I gave it to the senior engineer **[N2]**, an old man called Mr Qureshi, who had been there since the dam was built. He read the first page and the last page. Then he turned to page seventeen, and put his finger on one line, and said, 'Minus.'"
 
 The class was very quiet.
 
-"One minus sign. Lost in a bracket, on page seventeen. The answer was wrong by a factor of three. If we'd built to my number..." She didn't finish the sentence.
+"One minus sign. Lost in a bracket, on page seventeen. The answer was wrong by a factor of three **[N3]**. If we'd built to my number..." She didn't finish the sentence.
 
 "How did he know where to look?" asked Sana.
 
@@ -222,7 +222,7 @@ Weeks 9 to 15, in one evening: the derivative and everything it does, the integr
 
 ## Notes (hard words explained)
 
-- **Spillway:** a channel that lets extra water flow safely over or around a dam when the reservoir is full.
-- **Senior engineer:** an engineer with many years of experience, who checks the work of younger engineers.
-- **Factor of three:** three times too big (or too small).
+- **[N1] Spillway:** a channel that lets extra water flow safely over or around a dam when the reservoir is full.
+- **[N2] Senior engineer:** an engineer with many years of experience, who checks the work of younger engineers.
+- **[N3] Factor of three:** three times too big (or too small).
 - **Reservoir:** the large lake of water held back by a dam.

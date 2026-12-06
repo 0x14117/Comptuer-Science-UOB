@@ -24,7 +24,7 @@ Then he took Zarak down to where the stream came in, fast and cold from the moun
 
 Zarak looked at the stream. It was about six metres wide. He couldn't spin it, or fit a parabola to it. But he could **measure** it.
 
-He waded in, with Faheem holding Baba's tape across the stream from bank to bank, and a stick marked in centimetres. Every metre, he measured the depth. The water was so cold that by the middle his legs had stopped complaining and just gone quiet.
+He waded **[N1]** in, with Faheem holding Baba's tape across the stream from bank to bank, and a stick marked in centimetres. Every metre, he measured the depth. The water was so cold that by the middle his legs had stopped complaining and just gone quiet.
 
 Seven numbers. Then he dropped a leaf in the water and timed it over ten metres: twenty seconds.
 
@@ -99,7 +99,7 @@ It's problem D20 in today's practice.
 
 **D19 🟠** Use Simpson's rule with 4 strips to estimate ∫₀^π sin x dx. Compare with the exact value.
 
-**D20 🔴** Chacha Rehmat's stream is 6 m wide. Zarak's depths, every metre across, are: 0, 0.4, 0.7, 0.8, 0.6, 0.3, 0 m. (a) Use Simpson's rule to find the area of the stream's cross-section. (b) The water flows at 0.5 m/s. How many cubic metres of water flow past each second? (c) How many litres per minute?
+**D20 🔴** Chacha Rehmat's stream is 6 m wide. Zarak's depths, every metre across, are: 0, 0.4, 0.7, 0.8, 0.6, 0.3, 0 m. (a) Use Simpson's rule to find the area of the stream's cross-section **[N2]**. (b) The water flows at 0.5 m/s. How many cubic metres of water flow past each second? (c) How many litres per minute?
 
 ---
 
@@ -147,7 +147,7 @@ Add each mistake to your **mistake diary**.
 - **Week 2:** solving quadratics (where curves meet). **Week 5:** e and sin. **Week 10:** the tea.
 - **Week 13:** definite integrals. **Days 1–3:** everything here.
 - **Programming Week 14:** your tested `trapezium` and `simpson` functions can check D16 to D20.
-- **Hydrology:** engineers measure rivers exactly like D20, to plan dams, mills and irrigation. **Tarbela** was planned with measurements like these.
+- **Hydrology:** **[N3]** engineers measure rivers exactly like D20, to plan dams, mills and irrigation. **Tarbela** was planned with measurements like these.
 
 ## End of Calculus, Chapter 69
 
@@ -173,6 +173,6 @@ Twenty problems on what the integral can measure: areas between curves, averages
 
 ## Notes (hard words explained)
 
-- **Cross-section:** the shape you see when you cut straight across something, like the stream from bank to bank.
-- **Hydrology:** the science of water: rivers, rain, and how water moves.
-- **Wade:** to walk through water.
+- **[N1] Wade:** to walk through water.
+- **[N2] Cross-section:** the shape you see when you cut straight across something, like the stream from bank to bank.
+- **[N3] Hydrology:** the science of water: rivers, rain, and how water moves.

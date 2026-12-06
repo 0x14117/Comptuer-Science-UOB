@@ -9,8 +9,8 @@
 ## Yesterday, today, tomorrow
 
 - **Yesterday:** revised Weeks 1–4, and made a weak spots list.
-- **Today:** revise Weeks 5–7: trigonometry, exponentials and logs, limits, continuity and the derivative. Then make your **method card**: one page that says which method to use for which kind of question.
-- **Tomorrow:** a full practice midterm, under exam conditions.
+- **Today:** revise Weeks 5–7: trigonometry, exponentials and logs, limits, continuity and the derivative. Then make your **method card** **[N1]**: one page that says which method to use for which kind of question.
+- **Tomorrow:** a full practice midterm, under exam conditions **[N2]**.
 
 ## Our story: Three rules from S. Bibi (Calculus, Chapter 37)
 
@@ -189,7 +189,7 @@ You **can't** take the card into the exam. Making it is the revision. Read it ev
 
 ## End of Calculus, Chapter 37
 
-That evening, Zarak finished his method card at the kitchen table, while Bibi made rotis on the tawa.
+That evening, Zarak finished his method card at the kitchen table, while Bibi made rotis on the tawa **[N3]**.
 
 It was full. Every line, both sides, small writing. At the top, S. Bibi's three rules. At the bottom, his seven one things: signs, finishing, circle signs are opposite, look for the other answer, check it's allowed, check both sides, minus before a bracket.
 
@@ -213,6 +213,6 @@ Seven weeks are now revised. You've got a weak spots list, a method card, and th
 
 ## Notes (hard words explained)
 
-- **Method card:** a one-page summary of which method to use for each kind of question. Making it is a way of revising.
-- **Exam conditions:** working alone, with a timer, without notes or help, exactly like a real exam.
-- **Tawa:** a flat, round iron pan for cooking rotis.
+- **[N1] Method card:** a one-page summary of which method to use for each kind of question. Making it is a way of revising.
+- **[N2] Exam conditions:** working alone, with a timer, without notes or help, exactly like a real exam.
+- **[N3] Tawa:** a flat, round iron pan for cooking rotis.

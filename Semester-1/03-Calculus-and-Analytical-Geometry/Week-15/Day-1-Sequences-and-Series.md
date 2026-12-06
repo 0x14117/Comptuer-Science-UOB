@@ -9,7 +9,7 @@
 ## Yesterday, today, tomorrow
 
 - **Last week:** the integral at work: areas between curves, average values, volumes, and the trapezium and Simpson's rules.
-- **Today:** the last new week begins, with a look ahead. **Sequences** (lists of numbers that follow a rule) and **series** (adding them up). **Arithmetic** and **geometric** series, and the big surprise: some series go on **for ever** and still add up to a **finite** number.
+- **Today:** the last new week begins, with a look ahead. **Sequences** (lists of numbers that follow a rule) and **series** **[N1]** (adding them up). **Arithmetic** and **geometric** series, and the big surprise: some series go on **for ever** and still add up to a **finite** number.
 - **Tomorrow:** **vectors**: arrows with a size and a direction.
 
 ## Our story: Will it ever stop? (Calculus, Chapter 71)
@@ -30,7 +30,7 @@ Zarak was surprised he remembered. "Yes. From 2 metres, then 1, then half a metr
 
 Zarak opened his mouth, and then closed it. In Week 6, they'd found the total **distance**: 6 metres. A finite number, even with infinitely many bounces. But Shahzeb was asking about **time**. Infinitely many bounces, each one taking some time. Shouldn't that take for ever?
 
-He thought about Sana, in Week 6, who couldn't sleep because of Zeno: the runner who must cross half the track, then half of what's left, then half of that, for ever, and so can never finish.
+He thought about Sana, in Week 6, who couldn't sleep because of Zeno **[N2]**: the runner who must cross half the track, then half of what's left, then half of that, for ever, and so can never finish.
 
 On Monday he asked her. "Do you still think about Zeno?"
 
@@ -50,18 +50,18 @@ Sana sat down, rather quickly, and got out her notebook.
 
 ## Today's goals
 
-1. Understand a **sequence**, and write one with a **formula** or a **recursive** rule.
+1. Understand a **sequence** **[N3]**, and write one with a **formula** or a **recursive** rule.
 2. Recognise **arithmetic** sequences (add the same each time) and **geometric** sequences (multiply by the same each time).
 3. Add up an **arithmetic series** and a **geometric series**, with their formulas.
 4. Find the sum of an **infinite geometric series** (when −1 < r < 1): a/(1 − r).
-5. Understand **convergence** and **divergence**, and why the **harmonic series** diverges.
+5. Understand **convergence** and **divergence**, and why the **harmonic series** diverges **[N4]**.
 6. See e as an infinite series, and add up series with **recursion** in Python.
 
 ---
 
 ## Part 1: Sequences
 
-A **sequence** is a list of numbers in order, following a rule: a₁, a₂, a₃, ... (say "a one, a two, a three"). Each number is a **term**.
+A **sequence** is a list of numbers in order, following a rule: a₁, a₂, a₃, ... (say "a one, a two, a three"). Each number is a **term** **[N5]**.
 
 There are two ways to give the rule.
 
@@ -112,7 +112,7 @@ aₙ = 2n + 1:     3, 5, 7, ...                 → ∞ (no limit)
 aₙ = (−1)ⁿ:      −1, 1, −1, 1, ...            no limit (it never settles)
 ```
 
-A geometric sequence rⁿ goes to **0** if r is between −1 and 1, and doesn't if r is bigger than 1 (or ≤ −1).
+A geometric sequence **[N6]** rⁿ goes to **0** if r is between −1 and 1, and doesn't if r is bigger than 1 (or ≤ −1).
 
 ---
 
@@ -122,7 +122,7 @@ A **series** is what you get when you **add up** the terms of a sequence. Sₙ m
 
 ### Arithmetic series
 
-**The story of Gauss.** About 240 years ago, a German teacher, wanting some peace, told his class to add up all the numbers from 1 to 100. A boy called Carl Friedrich Gauss had the answer in a minute. He'd noticed:
+**The story of Gauss.** About 240 years ago, a German teacher, wanting some peace, told his class to add up all the numbers from 1 to 100. A boy called Carl Friedrich Gauss **[N7]** had the answer in a minute. He'd noticed:
 
 ```
   1 +  2 +  3 + ... +  99 + 100
@@ -190,7 +190,7 @@ S∞ =  ─────────  =  ─────          (only when −1
         1 − r        1 − r
 ```
 
-**An infinite geometric series with −1 < r < 1 adds up to a/(1 − r).** It **converges**.
+**An infinite geometric series with −1 < r < 1 adds up to a/(1 − r).** It **converges** **[N8]**.
 
 ### Worked example 3: Zeno's runner
 
@@ -247,7 +247,7 @@ Just after dose 3:  100 + 50 + 25
 In the long run:    100 + 50 + 25 + ... = 100/(1 − ½) = 200 mg
 ```
 
-The amount climbs towards **200 mg**, and never goes above it: the **steady state**. Doctors and vets use exactly this sum to choose doses.
+The amount climbs towards **200 mg**, and never goes above it: the **steady state** **[N9]**. Doctors and vets use exactly this sum to choose doses.
 
 > 💭 **Pause and think:** If r = 1 (nothing lost between doses), the amount would grow by 100 mg every 8 hours, for ever: a disaster. The body getting rid of half each time is what keeps the sum finite. Sometimes losing a fraction is what makes things safe.
 
@@ -266,7 +266,7 @@ If a series doesn't add up to a finite number, it **diverges**.
 1 + ½ + ⅓ + ¼ + ⅕ + ...
 ```
 
-The terms go to 0. But the sum grows **for ever**. Here's a proof, about 650 years old, by Nicole Oresme. Group the terms:
+The terms go to 0. But the sum grows **for ever**. Here's a proof, about 650 years old, by Nicole Oresme **[N10]**. Group the terms:
 
 ```
 1 + ½ + (⅓ + ¼) + (⅕ + ⅙ + ⅐ + ⅛) + (1/9 + ... + 1/16) + ...
@@ -290,7 +290,7 @@ e = 1 + 1/1! + 1/2! + 1/3! + 1/4! + ...
   = 1 + 1 + 0.5 + 0.1667 + 0.0417 + 0.0083 + ...
 ```
 
-(n! means "n factorial": 1 × 2 × 3 × ... × n. You wrote a recursive `factorial` in Programming this week.)
+(n! means "n factorial **[N11]**": 1 × 2 × 3 × ... × n. You wrote a recursive `factorial` in Programming this week.)
 
 The terms get small **very** fast, so a few terms give e very accurately. And in fact, for any x:
 
@@ -429,7 +429,7 @@ Look at the three: the ball **converges** to 6 (after 30 bounces, it's within a 
 ## Connections: how today links to everything else
 
 - **Week 5:** half-life and exponentials (the medicine). **Week 6:** Zeno, Shahzeb's ball, limits at infinity.
-- **Week 9:** Uncle's price, an arithmetic sequence. **Week 10:** e, now as a series.
+- **Week 9:** Uncle's price, an arithmetic sequence **[N12]**. **Week 10:** e, now as a series.
 - **Week 13:** Riemann sums, which were sums of more and more pieces.
 - **Programming Week 15:** recursion: base case and recursive case, like a₁ and aₙ = aₙ₋₁ + d. **Programming Week 11:** binary search and doubling.
 - **Calculus II (Semester 2):** series properly, tests for convergence, and **Taylor series**: every nice function as an infinite sum.
@@ -467,15 +467,15 @@ Today you added up infinitely many numbers and got a finite answer, which mathem
 
 ## Notes (hard words explained)
 
-- **Sequence:** a list of numbers in order, following a rule.
-- **Term:** one number in a sequence.
-- **Series:** the sum of the terms of a sequence.
-- **Arithmetic sequence:** each term is the one before plus a fixed number d (the common difference).
-- **Geometric sequence:** each term is the one before times a fixed number r (the common ratio).
-- **Converge:** to get closer and closer to a fixed number.
-- **Diverge:** not to converge; to grow without limit, or never settle.
-- **Steady state:** the level something settles at in the long run.
-- **Factorial (n!):** 1 × 2 × 3 × ... × n. Also, 0! = 1.
-- **Carl Friedrich Gauss (1777–1855):** a German mathematician, one of the greatest of all time.
-- **Nicole Oresme (about 1320–1382):** a French thinker who proved the harmonic series diverges.
-- **Zeno of Elea (about 490–430 BC):** a Greek philosopher famous for puzzles about motion and infinity.
+- **[N1] Series:** the sum of the terms of a sequence.
+- **[N2] Zeno of Elea (about 490–430 BC):** a Greek philosopher famous for puzzles about motion and infinity.
+- **[N3] Sequence:** a list of numbers in order, following a rule.
+- **[N4] Diverge:** not to converge; to grow without limit, or never settle.
+- **[N5] Term:** one number in a sequence.
+- **[N6] Geometric sequence:** each term is the one before times a fixed number r (the common ratio).
+- **[N7] Carl Friedrich Gauss (1777–1855):** a German mathematician, one of the greatest of all time.
+- **[N8] Converge:** to get closer and closer to a fixed number.
+- **[N9] Steady state:** the level something settles at in the long run.
+- **[N10] Nicole Oresme (about 1320–1382):** a French thinker who proved the harmonic series diverges.
+- **[N11] Factorial (n!):** 1 × 2 × 3 × ... × n. Also, 0! = 1.
+- **[N12] Arithmetic sequence:** each term is the one before plus a fixed number d (the common difference).

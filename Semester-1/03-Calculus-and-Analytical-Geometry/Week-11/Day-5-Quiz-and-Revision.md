@@ -99,7 +99,7 @@ Close everything except your calculator. **Radian mode.** Timer: **30 minutes**.
 
 ### Part C: Baba's sheep pens (6 marks)
 
-Baba has **120 m** of fence. He wants to make a rectangle against the long stone wall of the yard (so the wall is one long side, with no fence), and divide it into **two** pens with one more fence across the middle, parallel to the short sides.
+Baba has **120 m** of fence. He wants to make a rectangle against the long stone wall of the yard (so the wall is one long side, with no fence), and divide it into **two** pens with one more fence across the middle, parallel **[N1]** to the short sides.
 
 ```
    wall ═══════════════════════════════
@@ -197,12 +197,12 @@ Baba looked at the field for a long time. "Then you're on your way home," he sai
 
 ## A word for you
 
-Eleven weeks. You've finished **differential calculus**: the rules, the table, and now what they're for. You can find the best, the biggest and the cheapest. You can sketch a curve from its derivatives. You can hunt the root of any equation, and link the speeds of things that change together. Next week, the second half of calculus begins: **integral calculus**, which goes from the rate back to the amount, and will finally measure Baba's field.
+Eleven weeks. You've finished **differential calculus** **[N2]**: the rules, the table, and now what they're for. You can find the best, the biggest and the cheapest. You can sketch a curve from its derivatives. You can hunt the root of any equation, and link the speeds of things that change together. Next week, the second half of calculus begins: **integral calculus** **[N3]**, which goes from the rate back to the amount, and will finally measure Baba's field.
 
 ---
 
 ## Notes (hard words explained)
 
-- **Differential calculus:** the part of calculus about rates of change and derivatives.
-- **Integral calculus:** the part of calculus about adding up tiny pieces to find amounts, areas and totals.
-- **Parallel:** going in the same direction, never meeting, like the two rails of a train track.
+- **[N1] Parallel:** going in the same direction, never meeting, like the two rails of a train track.
+- **[N2] Differential calculus:** the part of calculus about rates of change and derivatives.
+- **[N3] Integral calculus:** the part of calculus about adding up tiny pieces to find amounts, areas and totals.

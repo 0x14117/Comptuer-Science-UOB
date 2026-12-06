@@ -8,13 +8,13 @@
 
 ## Hello, friend
 
-The final is over. Today you'll mark it, work out your course mark, read the note you wrote to yourself eight weeks ago, and close the first semester of Calculus. Take your time. This is the last page of a long book.
+The final is over. Today you'll mark it, work out your course mark **[N1]**, read the note you wrote to yourself eight weeks ago, and close the first semester of Calculus. Take your time. This is the last page of a long book.
 
 ## Yesterday, today, tomorrow
 
 - **Yesterday:** the final exam.
 - **Today:** mark it, find your course mark out of 100, read your note from Week 8, and look back at the whole semester.
-- **Next:** the semester break, and then **Semester 2**: Calculus II, and new subjects.
+- **Next:** the semester break **[N2]**, and then **Semester 2**: Calculus II, and new subjects.
 
 ## Our story: Ninety-three (Calculus, Chapter 80)
 
@@ -167,7 +167,7 @@ Answer these in your notebook, in full sentences. There are no marks. Be honest.
 
 - **Weeks 1 to 15:** all of them, tested together, and now finished.
 - **Programming Week 16:** the final project and test, closed the same week. **ICT Week 16:** the same.
-- **Semester 2, Calculus II:** more integration (by parts, partial fractions), differential equations (how the world changes), series properly (Taylor series), and more.
+- **Semester 2, Calculus II:** more integration (by parts, partial fractions), differential equations (how the world changes), series properly (Taylor series **[N3]**), and more.
 - **Later:** Linear Algebra (vectors and matrices), Probability and Statistics, Discrete Mathematics. And in computer science: graphics, machine learning, algorithms, simulation. Everywhere something changes, or adds up, or points in a direction, calculus is underneath.
 
 ## End of Calculus, Chapter 80: The sixteenth stone
@@ -196,7 +196,7 @@ Baba nodded slowly. He looked down the path, at the village, at the terraces cur
 
 Then he bent down, picked up a second stone from beside the path, and put it on top of Zarak's.
 
-"Now it's a marker," he said. "In the mountains, when a man finds the right way, he leaves two stones, one on the other. So the next person knows: someone came this way, and it was the right way."
+"Now it's a marker **[N4]**," he said. "In the mountains, when a man finds the right way, he leaves two stones, one on the other. So the next person knows: someone came this way, and it was the right way."
 
 They stood there for a while, in the cold, clear morning, with the spring running just ahead.
 
@@ -220,7 +220,7 @@ Rest well, my friend. You've earned it. And when you come back, bring your card.
 
 ## Notes (hard words explained)
 
-- **Course mark:** your total mark for the whole course, out of 100, made from all its parts.
-- **Marker (cairn):** a small pile of stones left by travellers to show the way.
-- **Semester break:** the holiday between two semesters.
-- **Taylor series:** a way of writing a function as an infinite sum of powers of x. You saw the first one in Week 15: eˣ.
+- **[N1] Course mark:** your total mark for the whole course, out of 100, made from all its parts.
+- **[N2] Semester break:** the holiday between two semesters.
+- **[N3] Taylor series:** a way of writing a function as an infinite sum of powers of x. You saw the first one in Week 15: eˣ.
+- **[N4] Marker (cairn):** a small pile of stones left by travellers to show the way.

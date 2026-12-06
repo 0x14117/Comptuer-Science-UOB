@@ -14,7 +14,7 @@
 
 ## Our story: Imran's sign tables (Calculus, Chapter 54)
 
-On Wednesday afternoon, Imran came to the house to do the practice problems with Zarak, on the charpai under the walnut tree.
+On Wednesday afternoon, Imran came to the house to do the practice problems with Zarak, on the charpai **[N1]** under the walnut tree.
 
 Zarak worked fast, as usual. Derivative, factorise, set it to zero, done. Imran worked slowly. For every question, he drew a sign table with a ruler: neat columns, a + or a − in every box, and little arrows underneath, ↗ and ↘, like a path over hills.
 
@@ -36,7 +36,7 @@ Imran turned the table round so Zarak could see it. The arrows didn't lie: ↗ �
 
 Zarak drew it. It was right.
 
-> **Big question for you:** Zarak is fast; Imran is slow and careful. Today, slow and careful found something that fast missed. When is it better to be fast, and when is it better to be careful? Which are you, usually? What could you learn from someone who works the other way?
+> **Big question for you:** Zarak is fast; Imran is slow and careful **[N2]**. Today, slow and careful found something that fast missed. When is it better to be fast, and when is it better to be careful? Which are you, usually? What could you learn from someone who works the other way?
 
 ---
 
@@ -184,5 +184,5 @@ Twenty problems on what the derivative can **do**: find hills and valleys, the b
 
 ## Notes (hard words explained)
 
-- **Charpai:** a bed made of a wooden frame and woven rope, often used outside for sitting.
-- **Careful:** taking time to get things right, checking each step.
+- **[N1] Charpai:** a bed made of a wooden frame and woven rope, often used outside for sitting.
+- **[N2] Careful:** taking time to get things right, checking each step.

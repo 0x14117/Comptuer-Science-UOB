@@ -81,7 +81,7 @@ It's problem A5 in today's practice. Try Laila's way first, then try starting at
 
 **B8 🟡** A ball is dropped from 5 m. Each bounce is 3/5 as high as the one before. Find the total distance it travels.
 
-**B9 🟠** A patient takes 150 mg of a medicine every 8 hours. In 8 hours, 60% of the medicine in the body leaves it. Find the steady-state amount (a) just after a dose (b) just before a dose.
+**B9 🟠** A patient takes 150 mg of a medicine every 8 hours. In 8 hours, 60% of the medicine in the body leaves it. Find the steady-state **[N1]** amount (a) just after a dose (b) just before a dose.
 
 **B10 🔴** (a) For which values of x does 1 + x + x² + x³ + ... add up to a finite number? Find x if the sum is 4.
 (b) Does ½ + ¼ + ⅙ + ⅛ + 1/10 + ... (one over each even number) add up to a finite number? Explain.
@@ -178,7 +178,7 @@ He wrote in his diary: *Draw it first. The calculator doesn't know which quarter
 
 Laila, in the meantime, had decided to start at Rs 20. She had worked it out herself, with Zarak's formula and a lot of rubbing out: thirty-two weeks. Two weeks sooner. But when she worked out the last week, it was Rs 175 again, exactly the same as before, and she had to check it three times before she believed it.
 
-She'd written it on a paper and stuck it on the wall above her bed, next to her bicycle drawing. Under it, in small letters: *Week 32: Rs 175. Don't panic.*
+She'd written it on a paper and stuck it on the wall above her bed, next to her bicycle drawing. Under it, in small letters: *Week 32: Rs 175. Don't panic **[N2]**.*
 
 ---
 
@@ -190,5 +190,5 @@ Twenty problems on four new ideas: series, infinite series, vectors, and functio
 
 ## Notes (hard words explained)
 
-- **Steady state:** the level something settles at after a long time, when what comes in each time balances what goes out.
-- **Panic:** sudden, strong fear that stops you thinking clearly.
+- **[N1] Steady state:** the level something settles at after a long time, when what comes in each time balances what goes out.
+- **[N2] Panic:** sudden, strong fear that stops you thinking clearly.

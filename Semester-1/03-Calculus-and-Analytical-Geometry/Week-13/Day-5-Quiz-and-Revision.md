@@ -42,7 +42,7 @@ Imran got 22, his best mark ever, and his line on the little graph in the back o
 
 Zarak wrote his one thing for Week 13: *Draw the strips before you add them. Especially when you can see them in your head.*
 
-> **Big question for you:** Zarak thought he could "see" the strips in his head, so he didn't draw them, and made a mistake. When are we most likely to make careless mistakes: when something is hard, or when it feels easy? Why?
+> **Big question for you:** Zarak thought he could "see" the strips in his head, so he didn't draw them, and made a mistake. When are we most likely to make careless mistakes **[N1]**: when something is hard, or when it feels easy? Why?
 
 ---
 
@@ -107,7 +107,7 @@ Close everything except your calculator. **Radian mode.** Timer: **30 minutes**.
 
 ### Part C: Bibi's flower bed (6 marks)
 
-Bibi wants a flower bed against the courtyard wall. The wall is 6 m long. The bed's width, at a distance x m along the wall, is
+Bibi wants a flower bed **[N2]** against the courtyard wall. The wall is 6 m long. The bed's width, at a distance x m along the wall, is
 
 w(x) = 3 + x − x²/6 metres, for 0 ≤ x ≤ 6.
 
@@ -201,5 +201,5 @@ Thirteen weeks. You've climbed both of the course's mountains: the slope of the 
 
 ## Notes (hard words explained)
 
-- **Careless mistake:** a mistake made not because you didn't know, but because you were going too fast or not paying attention.
-- **Flower bed:** a piece of ground where flowers are planted.
+- **[N1] Careless mistake:** a mistake made not because you didn't know, but because you were going too fast or not paying attention.
+- **[N2] Flower bed:** a piece of ground where flowers are planted.

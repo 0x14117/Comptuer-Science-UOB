@@ -9,7 +9,7 @@
 ## Yesterday, today, tomorrow
 
 - **Last week:** the midterm, and a plan for the second half.
-- **Today:** the first **rules of differentiation**: the **power rule** (proved with Khayyam's triangle), the **constant multiple** and **sum** rules. Derivatives of any polynomial in one line. Tangents and **normals**. The **second derivative**.
+- **Today:** the first **rules of differentiation**: the **power rule** (proved with Khayyam's triangle **[N3]**), the **constant multiple** and **sum** rules. Derivatives of any polynomial in one line. Tangents and **normals**. The **second derivative** **[N4]**.
 - **Tomorrow:** the **product** and **quotient** rules.
 
 ## Our story: Khayyam's triangle (Calculus, Chapter 41)
@@ -30,7 +30,7 @@ On Monday morning, the question was still on the board from Friday: d/dx (x⁷) 
 
 Nobody did.
 
-"In Europe, they call it Pascal's triangle, after a Frenchman in the 1600s. But it was known in Baghdad and in Persia six hundred years earlier. The mathematician and poet **Omar Khayyam** wrote about it nearly a thousand years ago. In Iran, it's still called **Khayyam's triangle**." She tapped the bottom row. "These are the numbers in front of every term when you multiply out (x + h)⁴. And this triangle will prove the power rule for us, for every whole number at once, without multiplying anything."
+"In Europe, they call it Pascal's triangle, after a Frenchman in the 1600s. But it was known in Baghdad and in Persia six hundred years earlier. The mathematician and poet **Omar Khayyam** **[N5]** wrote about it nearly a thousand years ago. In Iran, it's still called **Khayyam's triangle**." She tapped the bottom row. "These are the numbers in front of every term when you multiply out (x + h)⁴. And this triangle will prove the power rule for us, for every whole number at once, without multiplying anything."
 
 Sana's hand was already up. "Omar Khayyam, the poet? From the Rubaiyat?"
 
@@ -268,7 +268,7 @@ s'(t) = 10t               velocity (m/s): how fast the distance changes
 s''(t) = 10               acceleration (m/s²): how fast the velocity changes
 ```
 
-The acceleration is **10 m/s²**, the same at every moment: every second, the stone falls 10 m/s faster. This is **gravity** (more exactly, 9.8 m/s²).
+The acceleration **[N6]** is **10 m/s²**, the same at every moment: every second, the stone falls 10 m/s faster. This is **gravity** (more exactly, 9.8 m/s²).
 
 ### Worked example 8
 
@@ -445,7 +445,7 @@ Today, differentiation became fast. Any polynomial, any power, in one line: powe
 
 - **[N1] Normal (line):** the line through a point on a curve that is **perpendicular** (at right angles) to the tangent there. Its gradient is −1 ÷ (the tangent's gradient).
 - **[N2] Stationary point:** a point where the curve is flat: the derivative is 0.
-- **Khayyam's triangle (Pascal's triangle):** a triangle of numbers where each is the sum of the two above it. Row n gives the numbers in front of the terms of (x + h)ⁿ.
-- **Omar Khayyam (1048–1131):** a Persian mathematician, astronomer and poet, famous for the Rubaiyat (four-line poems).
-- **Acceleration:** how fast velocity changes. Units: m/s², metres per second, per second.
-- **Second derivative:** the derivative of the derivative, f''(x) or d²y/dx².
+- **[N3] Khayyam's triangle (Pascal's triangle):** a triangle of numbers where each is the sum of the two above it. Row n gives the numbers in front of the terms of (x + h)ⁿ.
+- **[N4] Second derivative:** the derivative of the derivative, f''(x) or d²y/dx².
+- **[N5] Omar Khayyam (1048–1131):** a Persian mathematician, astronomer and poet, famous for the Rubaiyat (four-line poems).
+- **[N6] Acceleration:** how fast velocity changes. Units: m/s², metres per second, per second.

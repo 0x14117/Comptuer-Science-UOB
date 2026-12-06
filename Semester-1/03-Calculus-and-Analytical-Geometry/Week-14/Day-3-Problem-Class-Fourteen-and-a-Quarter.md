@@ -89,7 +89,7 @@ V = 4536π ≈ 14 250 cm³ = 14.25 litres
 
 ## Worked problem 2: The dahi bowl, half full
 
-**Problem:** Bibi makes dahi in a bowl shaped like a **hemisphere** (half a ball), with radius 12 cm. (a) How much does it hold when full? (b) She fills it to a depth of 6 cm: half the depth. What fraction of the bowl is that?
+**Problem:** Bibi makes dahi in a bowl shaped like a **hemisphere** **[N1]** (half a ball), with radius 12 cm. (a) How much does it hold when full? (b) She fills it to a depth of 6 cm: half the depth. What fraction of the bowl is that?
 
 **Set-up:** put the bowl upside down in your mind, with the x-axis going **down** through the middle from the rim (x = 0) to the bottom (x = 12). At depth x below the rim, the bowl's radius is √(144 − x²) (the circle of radius 12).
 
@@ -115,7 +115,7 @@ Fraction: 360π ÷ 1152π = **0.3125**: less than a third!
 
 ## Worked problem 3: The average daylight of summer
 
-**Problem:** From Week 5: the day length in Buner is D(d) = 12.15 + 2.25 sin(2π(d − 80)/365) hours, on day d. What is the **average** day length over the summer half of the year, from the spring equinox (d = 80) to the autumn equinox (d = 262.5)?
+**Problem:** From Week 5: the day length in Buner is D(d) = 12.15 + 2.25 sin(2π(d − 80)/365) hours, on day d. What is the **average** day length over the summer half of the year, from the spring equinox **[N2]** (d = 80) to the autumn equinox (d = 262.5)?
 
 The width is 262.5 − 80 = 182.5 days (half a year).
 
@@ -139,7 +139,7 @@ Average = (1/182.5) × [ 12.15 × 182.5  +  2.25 × 365/(2π) × 2 ]
 
 ## Worked problem 4: The ewe's average medicine
 
-**Problem:** From Week 9: the medicine in the ewe's blood is C(t) = 20t/(t² + 4) mg/L. What is the average concentration over the first 6 hours?
+**Problem:** From Week 9: the medicine in the ewe's blood is C(t) = 20t/(t² + 4) mg/L. What is the average concentration **[N3]** over the first 6 hours?
 
 **Substitution** (f'/f): u = t² + 4, du = 2t dt. Limits: t = 0 → u = 4; t = 6 → u = 40.
 
@@ -308,13 +308,13 @@ That evening, Zarak copied the matka's working onto a clean sheet, and gave it t
 
 Bibi couldn't read the symbols, and didn't pretend to. She looked at the last line, where he'd written in big numbers: **14.25 litres**, and under it, in brackets: *(Bibi's jug: 14¼)*.
 
-She folded it and put it in the tin where she kept important papers: her identity card, the deeds to the house, a photograph of Zarak's father in Saudi Arabia, and Laila's first school report.
+She folded it and put it in the tin where she kept important papers: her identity card, the deeds **[N4]** to the house, a photograph of Zarak's father in Saudi Arabia, and Laila's first school report.
 
 "When I go to Daggar next month," she said, "I'll show the potter."
 
 "He said fifteen."
 
-"He did." Bibi smiled, a small, satisfied smile. "And next time, I'll ask him for a discount. One litre's worth."
+"He did." Bibi smiled, a small, satisfied smile. "And next time, I'll ask him for a discount **[N5]**. One litre's worth."
 
 ---
 
@@ -326,8 +326,8 @@ Today, a formula and a brass jug agreed to the last decimal. That's what calculu
 
 ## Notes (hard words explained)
 
-- **Hemisphere:** half of a sphere (ball), like a round bowl.
-- **Equinox:** the two days a year (in March and September) when day and night are equal.
-- **Concentration:** how much of something is in a liquid, like mg of medicine in each litre of blood.
-- **Deeds:** papers that show who owns a house or land.
-- **Discount:** money taken off a price.
+- **[N1] Hemisphere:** half of a sphere (ball), like a round bowl.
+- **[N2] Equinox:** the two days a year (in March and September) when day and night are equal.
+- **[N3] Concentration:** how much of something is in a liquid, like mg of medicine in each litre of blood.
+- **[N4] Deeds:** papers that show who owns a house or land.
+- **[N5] Discount:** money taken off a price.

@@ -9,7 +9,7 @@
 ## Yesterday, today, tomorrow
 
 - **Yesterday:** sequences and series: adding up for ever, and getting a finite answer.
-- **Today:** **vectors**: quantities with a **size** and a **direction**. Arrows, **components**, **length**, adding and scaling, the river crossing, and the **dot product**, which finds angles and work.
+- **Today:** **vectors**: quantities with a **size** and a **direction**. Arrows, **components** **[N1]**, **length**, adding and scaling, the river crossing, and the **dot product**, which finds angles and work **[N2]**.
 - **Tomorrow:** problem class: a **map of the hill**, where height depends on **two** numbers, not one.
 
 ## Our story: Which way, and how far? (Calculus, Chapter 72)
@@ -48,7 +48,7 @@ Baba didn't ask any more. He'd learned, this year, that the answers took a long 
 2. Write a vector in **components**, ⟨a, b⟩, and find its **length** and **direction**.
 3. **Add**, **subtract** and **scale** vectors, by drawing and by components.
 4. Solve the **river crossing**: where does the ferry land, and which way should it point?
-5. Use the **dot product** to find the **angle** between two vectors, test for **perpendicular**, and find **work** done.
+5. Use the **dot product** to find the **angle** between two vectors, test for **perpendicular** **[N3]**, and find **work** done.
 6. Take vectors into **3D**, and write a vector toolkit in Python, one small function at a time.
 
 ---
@@ -59,9 +59,9 @@ Some quantities are just a number with a unit. Others need a direction too.
 
 | Scalar (size only) | Vector (size and direction) |
 |---|---|
-| distance: 400 m | **displacement**: 400 m **east** |
+| distance: 400 m | **displacement** **[N4]**: 400 m **east** |
 | speed: 2 m/s | **velocity**: 2 m/s **across the river** |
-| mass: 50 kg | **force**: 200 N, **30° above the road** |
+| mass: 50 kg | **force**: 200 N **[N5]**, **30° above the road** |
 | temperature, time, area, volume | wind, current, a push, a pull |
 
 We draw a vector as an **arrow**: its **length** shows the size, and it **points** in the direction. Where you draw it doesn't matter: two arrows with the same length and direction are the **same vector**.
@@ -145,7 +145,7 @@ Add them:
 - Distance: √(150² + 150²) = √45 000 = **212.13 m**.
 - Direction: tan θ = 150/150 = 1, so θ = **45°**: exactly north-east.
 
-Zarak walked 212 m instead of 400. The **order** doesn't matter either: east, then north, then south gives the same ⟨150, 150⟩. Vector addition is **commutative**, like ordinary addition.
+Zarak walked 212 m instead of 400. The **order** doesn't matter either: east, then north, then south gives the same ⟨150, 150⟩. Vector addition is **commutative** **[N6]**, like ordinary addition.
 
 ### Scaling: multiplying by a number
 
@@ -167,9 +167,9 @@ That's the distance formula from Week 3, in a new coat.
 
 ### Unit vectors
 
-A **unit vector** has length 1. It's a pure direction.
+A **unit vector** **[N7]** has length 1. It's a pure direction.
 
-- **i** = ⟨1, 0⟩ points east, **j** = ⟨0, 1⟩ points north. So ⟨150, 150⟩ = 150**i** + 150**j**.
+- **i** = ⟨1, 0⟩ points east, **j** **[N8]** = ⟨0, 1⟩ points north. So ⟨150, 150⟩ = 150**i** + 150**j**.
 - To make a unit vector pointing the same way as **v**, divide by its length: **v**/|**v**|.
 
 For Laila: ⟨400, 300⟩/500 = ⟨0.8, 0.6⟩. Check: √(0.64 + 0.36) = 1. ✓
@@ -180,7 +180,7 @@ For Laila: ⟨400, 300⟩/500 = ⟨0.8, 0.6⟩. Check: √(0.64 + 0.36) = 1. ✓
 
 ## Part 4: The river crossing
 
-Before the bridge was built, Baba crossed the Barandu on a wooden ferry. The ferryman rowed at 2 m/s, the river was 60 m wide, and the current flowed downstream at 1 m/s.
+Before the bridge was built, Baba crossed the Barandu **[N9]** on a wooden ferry. The ferryman rowed at 2 m/s, the river was 60 m wide, and the current flowed downstream at 1 m/s.
 
 Take x **downstream** and y **across**.
 
@@ -511,12 +511,12 @@ Today you learned to add arrows. It sounds small, but it's how pilots fly throug
 
 ## Notes (hard words explained)
 
-- **Displacement:** how far, and in which direction, you are from where you started. Not the same as the distance you walked.
-- **Components:** the parts of a vector along each axis: how far across, and how far up.
-- **Commutative:** the order doesn't matter: **a** + **b** = **b** + **a**.
-- **Unit vector:** a vector of length 1, used to show a direction only.
-- **Barandu:** the river that flows through Buner, from the mountains down to the Indus.
-- **Perpendicular:** at a right angle (90°).
-- **Newton (N):** the unit of force. About the weight of a small apple. 200 N is about the weight of a 20 kg sack.
-- **Work (in physics):** the energy used when a force moves something. Force along the motion × distance.
-- **Joule (J):** the unit of work and energy. 1 J = 1 N pushing for 1 m.
+- **[N1] Components:** the parts of a vector along each axis: how far across, and how far up.
+- **[N2] Work (in physics):** the energy used when a force moves something. Force along the motion × distance.
+- **[N3] Perpendicular:** at a right angle (90°).
+- **[N4] Displacement:** how far, and in which direction, you are from where you started. Not the same as the distance you walked.
+- **[N5] Newton (N):** the unit of force. About the weight of a small apple. 200 N is about the weight of a 20 kg sack.
+- **[N6] Commutative:** the order doesn't matter: **a** + **b** = **b** + **a**.
+- **[N7] Unit vector:** a vector of length 1, used to show a direction only.
+- **[N8] Joule (J):** the unit of work and energy. 1 J = 1 N pushing for 1 m.
+- **[N9] Barandu:** the river that flows through Buner, from the mountains down to the Indus.

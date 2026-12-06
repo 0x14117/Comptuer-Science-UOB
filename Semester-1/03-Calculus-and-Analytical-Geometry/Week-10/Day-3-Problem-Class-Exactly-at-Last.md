@@ -77,7 +77,7 @@ After about **19 minutes**, the tea is cooling at 1 °C a minute. (Check: T(19) 
 ## Worked problem 2: The daylight, exactly
 
 **Problem:** D(d) = 12.15 + 2.25 sin(2π(d − 80)/365) hours, on day d.
-(a) Find D'(d). (b) How fast is the day length changing on day 80 (the equinox), in minutes per day? (c) On day 120 (the end of April)?
+(a) Find D'(d). (b) How fast is the day length changing on day 80 (the equinox **[N2]**), in minutes per day? (c) On day 120 (the end of April)?
 
 **(a)** Chain rule. Inside: u = 2π(d − 80)/365, du/dd = 2π/365.
 
@@ -102,7 +102,7 @@ D'(120) = 0.03873 × 0.7722 = 0.02991 hours per day ≈ 1.79 minutes per day
 
 At the end of April, the days are still getting longer, by about **1.8 minutes a day**, but more slowly than in March.
 
-**What it means:** the biggest rate is just the **amplitude × 2π/period**: 2.25 × 2π/365. A taller wave, or a shorter one, changes faster.
+**What it means:** the biggest rate is just the **amplitude × 2π/period** **[N3]**: 2.25 × 2π/365. A taller wave, or a shorter one, changes faster.
 
 ---
 
@@ -311,5 +311,5 @@ Today, four questions from weeks ago got exact answers: how fast the tea cools, 
 ## Notes (hard words explained)
 
 - **[N1] Simple harmonic motion:** back-and-forth motion where the pull back to the middle is proportional to the distance from the middle. It always makes a sine wave.
-- **Amplitude:** the greatest distance a wave goes from its middle.
-- **Equinox:** a day (around 21 March or 23 September) when day and night are nearly equal.
+- **[N2] Equinox:** a day (around 21 March or 23 September) when day and night are nearly equal.
+- **[N3] Amplitude:** the greatest distance a wave goes from its middle.

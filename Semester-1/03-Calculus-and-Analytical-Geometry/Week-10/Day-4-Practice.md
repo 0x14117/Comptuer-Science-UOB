@@ -34,7 +34,7 @@ Laila stopped walking. "That's not a table."
 
 She listened to it again, critically, with her head on one side. Then she joined in, because it had a good rhythm. By the time Bibi called them for dinner, they were both marching round the courtyard chanting "**cos** goes to **mi**-nus **sine**!", and Shahzeb had joined in too, without having the faintest idea what it meant.
 
-> **Big question for you:** Laila says you say things "till they say themselves". Some things we understand, and some we just know by heart. Is it bad to learn something by heart before you understand it? Or can knowing it by heart help you understand it later?
+> **Big question for you:** Laila says you say things "till they say themselves". Some things we understand, and some we just know by heart **[N1]**. Is it bad to learn something by heart before you understand it? Or can knowing it by heart help you understand it later?
 
 ---
 
@@ -144,7 +144,7 @@ Add each mistake to your **mistake diary**.
 
 ## Study tip
 
-**Chant your table.** Like Laila: say the derivative table out loud, walking, ten times a day for three days. It feels silly. But in an exam, the table will "say itself", and all your thinking will be free for the hard part of the question.
+**Chant your table.** **[N2]** Like Laila: say the derivative table out loud, walking, ten times a day for three days. It feels silly. But in an exam, the table will "say itself", and all your thinking will be free for the hard part of the question.
 
 ---
 
@@ -173,5 +173,5 @@ Twenty problems on the chain rule and the functions of the wave and of growth. I
 
 ## Notes (hard words explained)
 
-- **By heart:** from memory, without looking.
-- **Chant:** to say something over and over in a rhythm.
+- **[N1] By heart:** from memory, without looking.
+- **[N2] Chant:** to say something over and over in a rhythm.

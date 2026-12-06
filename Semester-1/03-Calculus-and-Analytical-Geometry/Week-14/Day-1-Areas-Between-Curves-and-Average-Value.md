@@ -9,14 +9,14 @@
 ## Yesterday, today, tomorrow
 
 - **Last week:** Riemann sums, the definite integral, and the Fundamental Theorem: ∫ₐᵇ f(x) dx = F(b) − F(a). Baba's field, exactly.
-- **Today:** two more uses of the integral. The **area between two curves** (with Chacha Rehmat's mill pond), the **total area** when a curve crosses the axis, and the **average value** of a function (the average height of a curve, the average speed, the average temperature).
+- **Today:** two more uses of the integral. The **area between two curves** (with Chacha Rehmat's mill pond **[N1]**), the **total area** when a curve crosses the axis, and the **average value** **[N2]** of a function (the average height of a curve, the average speed, the average temperature).
 - **Tomorrow:** **volumes** (by spinning a curve), and the **trapezium rule**, for integrals with no formula.
 
 ## Our story: The mill pond (Calculus, Chapter 66)
 
 On Saturday, Zarak took Baba's wheat to the gharat again, and Chacha Rehmat was standing by his mill pond, looking worried.
 
-The pond was long and narrow, between two curved banks, with the stream coming in at one end and the mill race going out at the other. Every spring, the floods brought down silt, and the pond got shallower.
+The pond was long and narrow, between two curved banks, with the stream coming in at one end and the mill race **[N3]** going out at the other. Every spring, the floods brought down silt **[N4]**, and the pond got shallower.
 
 "This year I must dig it out," said Chacha Rehmat. "The men from the village will help. But they want to know how much work it is. How much mud." He looked at Zarak, white with flour from his eyebrows to his sandals. "Your Kaka Ghani says you measure fields now."
 
@@ -40,7 +40,7 @@ Chacha Rehmat laughed. "Top minus bottom. That's how I've measured flour for for
 2. Find where two curves **cross**, to get the limits.
 3. Find the **total area** between a curve and the axis when it crosses the axis.
 4. Find the **average value** of a function: (1/(b − a)) ∫ₐᵇ f(x) dx.
-5. Test an area program with **assert**, and catch a bad input with **try/except**.
+5. Test an area program with **assert** **[N5]**, and catch a bad input with **try/except**.
 
 ---
 
@@ -397,7 +397,7 @@ On Sunday, Zarak went back to the gharat with his answer.
 
 Chacha Rehmat thought about it. "How many baskets is that?"
 
-Zarak hadn't thought about baskets. He measured one of the mill's baskets with his hands: about 30 litres. A cubic metre was 1000 litres. "About... thirty-three baskets for every cubic metre. Four thousand four hundred baskets."
+Zarak hadn't thought about baskets. He measured one of the mill's baskets with his hands: about 30 litres. A cubic metre **[N6]** was 1000 litres. "About... thirty-three baskets for every cubic metre. Four thousand four hundred baskets."
 
 Chacha Rehmat whistled. Then he called out to the men who'd come to help, who were sitting on the wall drinking tea, and told them. There was a lot of discussion in Pashto, and some laughing, and one man pretended to faint.
 
@@ -413,9 +413,9 @@ Today the integral learned to measure between two curves, to count both humps of
 
 ## Notes (hard words explained)
 
-- **Mill pond:** a pond that stores water to turn a water mill's wheel.
-- **Mill race:** the channel that carries water from the pond to the mill wheel.
-- **Silt:** fine mud and sand carried by water and left at the bottom.
-- **Average value:** the height of the flat line with the same area under it as the curve; area ÷ width.
-- **Cubic metre (m³):** the volume of a box 1 m by 1 m by 1 m; 1000 litres.
-- **Assert (in Python):** a line that checks something is true, and stops the program with an error if it isn't.
+- **[N1] Mill pond:** a pond that stores water to turn a water mill's wheel.
+- **[N2] Average value:** the height of the flat line with the same area under it as the curve; area ÷ width.
+- **[N3] Mill race:** the channel that carries water from the pond to the mill wheel.
+- **[N4] Silt:** fine mud and sand carried by water and left at the bottom.
+- **[N5] Assert (in Python):** a line that checks something is true, and stops the program with an error if it isn't.
+- **[N6] Cubic metre (m³):** the volume of a box 1 m by 1 m by 1 m; 1000 litres.

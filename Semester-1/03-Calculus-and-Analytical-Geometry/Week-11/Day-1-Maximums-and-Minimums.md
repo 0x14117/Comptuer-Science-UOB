@@ -9,7 +9,7 @@
 ## Yesterday, today, tomorrow
 
 - **Last week:** the chain rule, the derivative table (sin, cos, eˣ, ln x), and implicit differentiation. The rules are finished.
-- **Today:** the derivative goes to work. Where a function goes **up** and **down**, how to find its **highest** and **lowest** points, how to tell which is which, and how to find the **best** answer to a real problem (**optimisation**).
+- **Today:** the derivative goes to work. Where a function goes **up** and **down**, how to find its **highest** and **lowest** points, how to tell which is which, and how to find the **best** answer to a real problem (**optimisation** **[N1]**).
 - **Tomorrow:** **curve sketching** (the shape of a graph from its derivatives) and **Newton's method** (solving equations that algebra can't).
 
 ## Our story: Kaka Ghani's fence (Calculus, Chapter 51)
@@ -40,7 +40,7 @@ Zarak looked at the three shapes. The thin one was too thin. The narrow one was 
 
 ## Today's goals
 
-1. Use the sign of f'(x) to say where a function is **increasing** and **decreasing**.
+1. Use the sign of f'(x) to say where a function is **increasing** **[N2]** and **decreasing**.
 2. Find **stationary points** (where f'(x) = 0) and say whether each is a **maximum**, a **minimum**, or neither.
 3. Use the **first derivative test** (a sign table) and the **second derivative test**.
 4. Find the **biggest and smallest** values on a closed interval: check the stationary points **and the ends**.
@@ -91,7 +91,7 @@ f(1)  = 1 − 3 = −2                      a minimum: (1, −2)
 
 ## Part 2: Stationary points, and which kind
 
-A **stationary point** is where f'(x) = 0: the graph is flat for an instant. There are three kinds:
+A **stationary point** **[N3]** is where f'(x) = 0: the graph is flat for an instant. There are three kinds:
 
 ```
    maximum             minimum           point of inflection
@@ -102,7 +102,7 @@ A **stationary point** is where f'(x) = 0: the graph is flat for an instant. The
   ↗  →  ↘             ↘  →  ↗            ↗  →  ↗
 ```
 
-A maximum or minimum is also called a **turning point**, because the graph turns round.
+A maximum or minimum is also called a **turning point** **[N4]**, because the graph turns round.
 
 ### Test 1: the first derivative test (the sign table)
 
@@ -112,7 +112,7 @@ Look at the sign of f'(x) just **before** and just **after** the point:
 |---|---|---|
 | + | − | **maximum** (up, then down) |
 | − | + | **minimum** (down, then up) |
-| + | + | neither: a **point of inflection** (up, flat, up) |
+| + | + | neither: a **point of inflection** **[N5]** (up, flat, up) |
 | − | − | neither: a **point of inflection** (down, flat, down) |
 
 This test **always works**.
@@ -176,7 +176,7 @@ To find the biggest and smallest values of f(x) for a ≤ x ≤ b:
 
 1. Find the stationary points **inside** the interval.
 2. Work out f at each stationary point **and at both ends**, x = a and x = b.
-3. The biggest of these is the global maximum. The smallest is the global minimum.
+3. The biggest of these is the global maximum **[N6]**. The smallest is the global minimum.
 
 ### Worked example 4: f(x) = x³ − 3x, for −2 ≤ x ≤ 3
 
@@ -191,7 +191,7 @@ f(3)  = 27 − 9 = 18       (end)
 
 **Answer:** the biggest value is **18**, at x = 3, the **end**. The smallest is **−2**, at both x = −2 and x = 1.
 
-The local maximum (2) is nowhere near the biggest value. Without checking the ends, you'd have got it wrong.
+The local maximum **[N7]** (2) is nowhere near the biggest value. Without checking the ends, you'd have got it wrong.
 
 > 💭 **Pause and think:** On the path to the spring, the steepest step was the **last** one, at the top (Week 7). That was an end point too. Do you remember? The steepness kept growing, and never had a flat moment. The best was at the edge.
 
@@ -204,8 +204,8 @@ The local maximum (2) is nowhere near the biggest value. Without checking the en
 ### The five steps
 
 1. **Draw** a picture. Name the things that can change with letters.
-2. **Write** the thing you want to make best (area, cost...) as a formula. If it has **two** letters, use the other information (the **constraint**) to get rid of one. Now it's a function of **one** letter.
-3. **Domain:** which values are allowed? (Lengths can't be negative.)
+2. **Write** the thing you want to make best (area, cost...) as a formula. If it has **two** letters, use the other information (the **constraint** **[N8]**) to get rid of one. Now it's a function of **one** letter.
+3. **Domain:** **[N9]** which values are allowed? (Lengths can't be negative.)
 4. **Differentiate**, set it to **0**, solve.
 5. **Check** it's a max (or min): second derivative, or the ends. Then **answer the question**, in words, with units.
 
@@ -250,7 +250,7 @@ Notice: the side along the river is **twice** the depth. That's the best shape f
 
 Ustad Gul wants a round tin, with a lid, to hold exactly **1000 cm³** of tea leaves. Tin costs money. What radius r and height h use the **least metal**?
 
-**Step 1.** A cylinder: radius r, height h.
+**Step 1.** A cylinder **[N10]**: radius r, height h.
 
 **Step 2.** The metal is the surface area: two circles (top and bottom) and the side, which unrolls into a rectangle (2πr long, h high):
 
@@ -482,13 +482,13 @@ Today the derivative stopped being a rule and became a tool. Where the gradient 
 
 ## Notes (hard words explained)
 
-- **Increasing / decreasing:** going up / going down, as you read the graph from left to right.
-- **Stationary point:** a point where the gradient is zero; the graph is flat for an instant.
-- **Turning point:** a maximum or a minimum, where the graph turns round.
-- **Local maximum:** the top of a hill; higher than everything **near** it.
-- **Global maximum:** the highest point on the **whole** interval.
-- **Point of inflection:** a point where the curve changes from bending one way (∪) to the other (∩). If it's also flat, it's a stationary point of inflection, like y = x³ at 0.
-- **Optimisation:** finding the best (biggest or smallest) value.
-- **Constraint:** a rule that limits your choices, like "only 60 m of wire".
-- **Domain:** the values of x that are allowed.
-- **Cylinder:** a tin shape: two equal circles joined by a curved side.
+- **[N1] Optimisation:** finding the best (biggest or smallest) value.
+- **[N2] Increasing / decreasing:** going up / going down, as you read the graph from left to right.
+- **[N3] Stationary point:** a point where the gradient is zero; the graph is flat for an instant.
+- **[N4] Turning point:** a maximum or a minimum, where the graph turns round.
+- **[N5] Point of inflection:** a point where the curve changes from bending one way (∪) to the other (∩). If it's also flat, it's a stationary point of inflection, like y = x³ at 0.
+- **[N6] Global maximum:** the highest point on the **whole** interval.
+- **[N7] Local maximum:** the top of a hill; higher than everything **near** it.
+- **[N8] Constraint:** a rule that limits your choices, like "only 60 m of wire".
+- **[N9] Domain:** the values of x that are allowed.
+- **[N10] Cylinder:** a tin shape: two equal circles joined by a curved side.

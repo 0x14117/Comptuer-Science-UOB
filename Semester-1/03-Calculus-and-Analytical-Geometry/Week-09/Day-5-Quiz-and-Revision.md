@@ -38,7 +38,7 @@ Madam Shazia thought about it. "What did you do differently?"
 
 He wrote: *Week 9. Nothing new. Keep the old eight.*
 
-> **Big question for you:** Madam Shazia says keeping what you've already fixed is "the hardest one of all". Why might that be harder than learning something new? Think of a good habit you once had and lost. What made it slip?
+> **Big question for you:** Madam Shazia says keeping what you've already fixed is "the hardest one of all". Why might that be harder than learning something new? Think of a good habit **[N1]** you once had and lost. What made it slip?
 
 ---
 
@@ -193,5 +193,5 @@ Nine weeks. You can now differentiate any combination of powers, sums, products 
 
 ## Notes (hard words explained)
 
+- **[N1] Habit:** something you do so often that you do it without thinking.
 - **Perfect score:** full marks: every mark.
-- **Habit:** something you do so often that you do it without thinking.

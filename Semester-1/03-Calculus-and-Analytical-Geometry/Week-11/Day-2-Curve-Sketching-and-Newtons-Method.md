@@ -22,7 +22,7 @@ Madam Shazia smiled, as if she'd been waiting for someone to ask. She wrote on t
 
 x³ − 2x − 5 = 0
 
-"In 1669, Isaac Newton wrote this equation in his notebook," she said. "There **is** a formula for x³ equations, but it's so long and ugly that almost nobody uses it. For x⁵ equations, there is **no** formula at all. A young Norwegian called Niels Abel proved it, about two hundred years ago, when he was twenty-one. Nobody will ever find one."
+"In 1669, Isaac Newton **[N1]** wrote this equation in his notebook," she said. "There **is** a formula for x³ equations, but it's so long and ugly that almost nobody uses it. For x⁵ equations, there is **no** formula at all. A young Norwegian called Niels Abel **[N2]** proved it, about two hundred years ago, when he was twenty-one. Nobody will ever find one."
 
 The class was quiet.
 
@@ -42,11 +42,11 @@ Zarak copied it down, and thought: it's like Programming. Binary search halves t
 
 ## Today's goals
 
-1. Use f''(x) to say where a curve is **concave up** (∪) or **concave down** (∩), and find **points of inflection**.
-2. Sketch a curve in five steps: intercepts, stationary points, inflection, ends, sketch.
+1. Use f''(x) to say where a curve is **concave up** **[N3]** (∪) or **concave down** **[N4]** (∩), and find **points of inflection**.
+2. Sketch a curve in five steps: intercepts **[N5]**, stationary points, inflection, ends, sketch.
 3. Understand **Newton's method**: x_new = x − f(x)/f'(x), and why it works (the tangent line).
 4. Use Newton's method by hand and in Python.
-5. Compare Newton's method with **bisection** (binary search for a root).
+5. Compare Newton's method with **bisection** **[N6]** (binary search for a root **[N7]**).
 
 ---
 
@@ -59,7 +59,7 @@ f'(x) tells you whether the curve goes up or down. **f''(x)** tells you how it *
 | **positive** | increasing | a cup, ∪ (holds water) | **concave up** |
 | **negative** | decreasing | a cap, ∩ (spills water) | **concave down** |
 
-A **point of inflection** is where the bending **changes**: from ∪ to ∩, or from ∩ to ∪. There, f''(x) = 0 **and changes sign**.
+A **point of inflection** **[N8]** is where the bending **changes**: from ∪ to ∩, or from ∩ to ∪. There, f''(x) = 0 **and changes sign**.
 
 > 💭 **Pause and think:** Imagine driving along the curve on a motorbike, left to right. Concave up (∪): you're turning left. Concave down (∩): you're turning right. The point of inflection is the exact moment you straighten the handlebars, before turning the other way. Can you think of a road near you with a point of inflection?
 
@@ -240,7 +240,7 @@ x₄ = 1.414214 (to 6 d.p.)
 
 The calculator says √2 = 1.41421356... Correct digits: 1, then 1, then 3, then 6, then 12. They **double** each step.
 
-(The Babylonians, nearly 4000 years ago, found √2 like this on clay tablets: "average your guess and 2 ÷ your guess". Check: x − (x² − 2)/(2x) = (x + 2/x)/2. The same thing!)
+(The Babylonians **[N9]**, nearly 4000 years ago, found √2 like this on clay tablets: "average your guess and 2 ÷ your guess". Check: x − (x² − 2)/(2x) = (x + 2/x)/2. The same thing!)
 
 ### Worked example 4: Newton's own equation
 
@@ -447,13 +447,13 @@ Today you learned to see a whole curve from a few numbers, and to solve equation
 
 ## Notes (hard words explained)
 
-- **Concave up:** bending like a cup (∪); the gradient is increasing.
-- **Concave down:** bending like a cap (∩); the gradient is decreasing.
-- **Point of inflection:** where the curve changes from ∪ to ∩, or ∩ to ∪.
-- **Intercept:** where a graph crosses an axis.
-- **Root:** a solution of f(x) = 0; where the graph crosses the x-axis.
+- **[N1] Isaac Newton (1643–1727):** English scientist, one of the inventors of calculus.
+- **[N2] Niels Abel (1802–1829):** Norwegian mathematician who proved that there is no formula for equations with x⁵.
+- **[N3] Concave up:** bending like a cup (∪); the gradient is increasing.
+- **[N4] Concave down:** bending like a cap (∩); the gradient is decreasing.
+- **[N5] Intercept:** where a graph crosses an axis.
+- **[N6] Bisection:** cutting in two. Here, halving the gap where the root is.
+- **[N7] Root:** a solution of f(x) = 0; where the graph crosses the x-axis.
+- **[N8] Point of inflection:** where the curve changes from ∪ to ∩, or ∩ to ∪.
+- **[N9] Babylonians:** people who lived in Mesopotamia (now Iraq) about 4000 years ago, and wrote mathematics on clay tablets.
 - **Iteration:** doing the same step again and again, each time using the last answer. Newton's method is an **iterative** method.
-- **Bisection:** cutting in two. Here, halving the gap where the root is.
-- **Isaac Newton (1643–1727):** English scientist, one of the inventors of calculus.
-- **Niels Abel (1802–1829):** Norwegian mathematician who proved that there is no formula for equations with x⁵.
-- **Babylonians:** people who lived in Mesopotamia (now Iraq) about 4000 years ago, and wrote mathematics on clay tablets.

@@ -24,7 +24,7 @@ Zarak read the whole paper first. Then Section C, as always, because that was wh
 
 C2, the curve sketch, went well, until the end. He found the intercepts, the stationary points, and the shape. He drew a careful sketch. He moved on.
 
-When they marked it, he got **63/70**. He'd lost two marks in C2: he'd found the inflection point at x = 1, and then never put it on his sketch, or written it in the answer. He'd done the work, and left it in the margin. One more mark in B6: a slip in the chain rule (he wrote e^(3x) for the derivative of e^(3x), and forgot the 3). And four more, one at a time, spread round the paper: a missing + C, a missing unit, a rounding, and a sign.
+When they marked it, he got **63/70**. He'd lost two marks in C2: he'd found the inflection **[N1]** point at x = 1, and then never put it on his sketch, or written it in the answer. He'd done the work, and left it in the margin. One more mark in B6: a slip in the chain rule (he wrote e^(3x) for the derivative of e^(3x), and forgot the 3). And four more, one at a time, spread round the paper: a missing + C, a missing unit, a rounding, and a sign.
 
 "The easy steps," he said. "And the last line. Number fifteen and number eight."
 
@@ -179,7 +179,7 @@ Show all your working.
 
 ## End of Calculus, Chapter 78
 
-When Sana and Imran had gone, and the pakora plate was empty, and Shahzeb had handed back the phone with a look of great responsibility fulfilled, Zarak redid C2 from a blank page.
+When Sana and Imran had gone, and the pakora **[N2]** plate was empty, and Shahzeb had handed back the phone with a look of great responsibility fulfilled, Zarak redid C2 from a blank page.
 
 Intercepts. Stationary points. Inflection. Sketch. He wrote the four words in a column first, and ticked each one as it reached the answer. All four. Six marks.
 
@@ -199,6 +199,6 @@ A full two-and-a-half-hour paper, on fifteen weeks of mathematics. That's the ha
 
 ## Notes (hard words explained)
 
+- **[N1] Inflection (point of inflection):** a point where a curve changes from bending one way (a frown) to the other (a smile).
+- **[N2] Pakora:** a fried snack of vegetables in a spicy gram-flour batter.
 - **Rehearsal:** a practice of something before the real thing.
-- **Pakora:** a fried snack of vegetables in a spicy gram-flour batter.
-- **Inflection (point of inflection):** a point where a curve changes from bending one way (a frown) to the other (a smile).

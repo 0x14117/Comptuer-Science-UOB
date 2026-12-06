@@ -9,12 +9,12 @@
 ## Yesterday, today, tomorrow
 
 - **Yesterday:** the area between two curves (top minus bottom), total area, and the average value of a function.
-- **Today:** **volumes**: spin a curve round an axis, like a potter's wheel, and slice the solid into thin **discs**. Then the **trapezium rule**: a better way to add up strips, for measurements and for integrals with no formula.
-- **Tomorrow:** the problem class: Bibi's matka exactly, Ustad Gul's kettle, the bell curve, and more.
+- **Today:** **volumes**: spin a curve round an axis, like a potter's wheel, and slice the solid into thin **discs**. Then the **trapezium rule** **[N1]**: a better way to add up strips, for measurements and for integrals with no formula.
+- **Tomorrow:** the problem class: Bibi's matka **[N2]** exactly, Ustad Gul's kettle, the bell curve, and more.
 
 ## Our story: The potter's wheel (Calculus, Chapter 67)
 
-On Tuesday, Bibi came back from the market in Daggar with a new matka, a big clay water pot, round and red, still smelling of the kiln.
+On Tuesday, Bibi came back from the market in Daggar with a new matka, a big clay water pot, round and red, still smelling of the kiln **[N3]**.
 
 "The potter says it holds more than the old one," she said, putting it down carefully in the corner where the old one, which had a crack, used to stand. "He says fifteen litres. I think he says that to everybody."
 
@@ -24,7 +24,7 @@ Zarak looked at the pot. Its sides curved out from a small flat bottom, swelled 
 
 Zarak looked at her. *His hands make the edge. The wheel does the round.*
 
-The edge was a curve, like the river bank. Spin it round, and you get the pot. And if you sliced the pot across, like a cucumber, every slice would be a thin round disc. A circle, with a radius that came from the curve.
+The edge was a curve, like the river bank. Spin it round, and you get the pot. And if you sliced the pot across, like a cucumber, every slice would be a thin round disc **[N4]**. A circle, with a radius that came from the curve.
 
 He fetched the tape measure.
 
@@ -34,11 +34,11 @@ He fetched the tape measure.
 
 ## Today's goals
 
-1. Understand a **solid of revolution**: a curve spun round the x-axis.
+1. Understand a **solid of revolution** **[N5]**: a curve spun round the x-axis.
 2. Find its volume with **discs**: V = ∫ₐᵇ π [f(x)]² dx.
 3. Prove the volume formulas for a **cone** and a **sphere**.
 4. Use the **trapezium rule** to estimate an integral from measurements, or when there's no formula.
-5. Know that **Simpson's rule** is even better.
+5. Know that **Simpson's rule** **[N6]** is even better.
 6. Write and test a trapezium-rule program, with `assert` and `try/except`.
 
 ---
@@ -79,7 +79,7 @@ It's exactly like an area, except each strip is now a **disc**, with area πr² 
 V = ∫₀⁴ π(√x)² dx = π ∫₀⁴ x dx = π [x²/2]₀⁴ = π × 8 = 8π ≈ 25.1
 ```
 
-(This shape is called a **paraboloid**, like a satellite dish or the inside of a torch.)
+(This shape is called a **paraboloid** **[N7]**, like a satellite dish or the inside of a torch.)
 
 ### Worked example 2: the cone, proved
 
@@ -173,7 +173,7 @@ Zarak laid the matka on its side and measured its **radius** every 5 cm, from th
 | r (cm) | 6 | 11 | 14 | 15 | 14 | 11 | 6 |
 | πr² (cm²) | 113.1 | 380.1 | 615.8 | 706.9 | 615.8 | 380.1 | 113.1 |
 
-(He measured round the pot with the tape, and divided by 2π, to get each radius. The circumference is 2πr: Week 5.)
+(He measured round the pot with the tape, and divided by 2π, to get each radius. The circumference **[N8]** is 2πr: Week 5.)
 
 The volume is ∫₀³⁰ πr² dx. Use the trapezium rule on the πr² row, with h = 5:
 
@@ -382,11 +382,11 @@ Today the integral built solids: cones, balls, pots. And it learned to work from
 
 ## Notes (hard words explained)
 
-- **Matka:** a large clay pot for keeping drinking water cool.
-- **Kiln:** a very hot oven for baking clay pots and bricks.
-- **Solid of revolution:** a 3D shape made by spinning a curve round a line.
-- **Disc:** a thin, flat circle, like a coin.
-- **Paraboloid:** the 3D shape made by spinning a parabola.
-- **Trapezium:** a four-sided shape with one pair of parallel sides.
-- **Simpson's rule:** a way to estimate an integral using parabolas through the points; named after Thomas Simpson (1710–1761).
-- **Circumference:** the distance all the way round a circle: 2πr.
+- **[N1] Trapezium:** a four-sided shape with one pair of parallel sides.
+- **[N2] Matka:** a large clay pot for keeping drinking water cool.
+- **[N3] Kiln:** a very hot oven for baking clay pots and bricks.
+- **[N4] Disc:** a thin, flat circle, like a coin.
+- **[N5] Solid of revolution:** a 3D shape made by spinning a curve round a line.
+- **[N6] Simpson's rule:** a way to estimate an integral using parabolas through the points; named after Thomas Simpson (1710–1761).
+- **[N7] Paraboloid:** the 3D shape made by spinning a parabola.
+- **[N8] Circumference:** the distance all the way round a circle: 2πr.

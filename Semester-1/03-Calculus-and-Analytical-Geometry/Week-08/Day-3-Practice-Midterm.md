@@ -16,7 +16,7 @@
 
 On Wednesday, Madam Shazia gave out the practice paper face down.
 
-"This is a rehearsal," she said. "It doesn't count. That means you're **allowed** to make mistakes today. In fact, I want you to. Every mistake you make today is one you won't make tomorrow." She looked at the clock. "Two hours. Begin."
+"This is a rehearsal **[N1]**," she said. "It doesn't count. That means you're **allowed** to make mistakes today. In fact, I want you to. Every mistake you make today is one you won't make tomorrow." She looked at the clock. "Two hours. Begin."
 
 Zarak read the whole paper first, the way Sana's mother said. Section A was quick. Section B went well, until B9, the square root limit. He multiplied by the conjugate, and the algebra got tangled, and he did it again, and it got tangled again. He looked at the clock. Twelve minutes on a 2-mark question.
 
@@ -131,7 +131,7 @@ Show all your working.
 3. Total: ___ / 50.
 4. For every lost mark, write one line: the question, and what went wrong.
 5. Add anything new to your weak spots list, and do those problems again **tonight**.
-6. Write your target for tomorrow on a piece of paper (or the back of your hand, like Imran).
+6. Write your target **[N2]** for tomorrow on a piece of paper (or the back of your hand, like Imran).
 
 | Practice score | What it means |
 |---|---|
@@ -179,5 +179,5 @@ You've just sat a full two-hour mathematics paper, on seven weeks of work, under
 
 ## Notes (hard words explained)
 
-- **Rehearsal:** a practice of something (a play, a speech, an exam) before the real thing.
-- **Target:** the score or result you are aiming for.
+- **[N1] Rehearsal:** a practice of something (a play, a speech, an exam) before the real thing.
+- **[N2] Target:** the score or result you are aiming for.

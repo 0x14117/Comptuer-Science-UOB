@@ -73,7 +73,7 @@ At t = 0: 3.8 ✓       At t = 10: 3.8 + 3 = 6.8 ✓
 ## Worked problem 2: The bus pulls away (velocity and acceleration)
 
 **Problem:** The bus pulls away from Daggar bus stand. In the first 10 seconds, it travels s(t) = 0.3t² + 0.02t³ metres.
-(a) Find v(t) and a(t). (b) How fast is the bus going at t = 10 s, in m/s and km/h? (c) What is its acceleration then?
+(a) Find v(t) and a(t). (b) How fast is the bus going at t = 10 s, in m/s and km/h **[N3]**? (c) What is its acceleration then?
 
 **(a)** Power rule, term by term:
 
@@ -100,7 +100,7 @@ a(10) = 0.6 + 1.2 = 1.8 m/s²
 ## Worked problem 3: How high should Uncle's price go? (a first optimisation)
 
 **Problem:** From Uncle's notebook: at Rs 120 a kilo he sells 300 kg a month, and every Rs 1 more on the price loses about 2 kg of sales. So at price p, he sells n = 540 − 2p kilos a month.
-(a) Write the revenue R(p) and find dR/dp. (b) Find dR/dp at p = 120. Should Uncle raise the price? (c) At what price is dR/dp = 0? Compare the revenue at that price with the revenue at Rs 120.
+(a) Write the revenue **[N4]** R(p) and find dR/dp. (b) Find dR/dp at p = 120. Should Uncle raise the price? (c) At what price is dR/dp = 0? Compare the revenue at that price with the revenue at Rs 120.
 
 **(a)**
 ```
@@ -169,7 +169,7 @@ C(2) = 40/8 = 5 mg/L
 
 **Answer:** the medicine **rises** for 2 hours, reaches its **highest level, 5 mg/L, after 2 hours**, then slowly **falls**. Vets use exactly this kind of curve to decide when to give the next dose.
 
-> 💭 **Pause and think:** The medicine rises, reaches a peak, and falls. So does a stone thrown up, a day's temperature, a cricket ball, a career, an argument. Why do so many things rise, peak and fall? Is there anything in your life that only rises, and never falls?
+> 💭 **Pause and think:** The medicine rises, reaches a peak **[N5]**, and falls. So does a stone thrown up, a day's temperature, a cricket ball, a career, an argument. Why do so many things rise, peak and fall? Is there anything in your life that only rises, and never falls?
 
 ---
 
@@ -328,6 +328,6 @@ Today, all of this week's rules went to work at once: a pen that grows faster ev
 
 - **[N1] Optimisation:** finding the best possible value: the biggest, smallest, cheapest or fastest. In calculus, usually by setting a derivative to zero.
 - **[N2] Rule of thumb:** a simple, practical rule learned from experience, not from a proof.
-- **Revenue:** money coming in from sales.
-- **Peak:** the highest point.
-- **km/h:** kilometres per hour. To change m/s to km/h, multiply by 3.6.
+- **[N3] km/h:** kilometres per hour. To change m/s to km/h, multiply by 3.6.
+- **[N4] Revenue:** money coming in from sales.
+- **[N5] Peak:** the highest point.

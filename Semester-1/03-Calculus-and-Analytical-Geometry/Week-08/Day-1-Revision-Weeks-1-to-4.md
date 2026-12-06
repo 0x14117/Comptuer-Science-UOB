@@ -1,6 +1,6 @@
 # Calculus Week 8, Day 1: Midterm Revision, Part 1 (Weeks 1 to 4)
 
-**Type:** Revision
+**Type:** Revision **[N1]**
 **Time:** about 1 hour 30 minutes
 **You need:** your Calculus notebook (all of it), your mistake diary, the Day 5 page of each week, a calculator, squared paper
 
@@ -30,7 +30,7 @@ He turned the pages slowly. The kinds of numbers, drawn as boxes inside boxes. B
 
 At the back of the notebook was the mistake diary. Seven lines now.
 
-Laila came in with two cups of tea and sat down on the end of his charpoy.
+Laila came in with two cups of tea and sat down on the end of his charpoy **[N2]**.
 
 "Are you scared of the exam?"
 
@@ -40,7 +40,7 @@ Laila came in with two cups of tea and sat down on the end of his charpoy.
 
 "I knew it **then**. Each week, I knew that week. But the exam asks all seven weeks at once. Things I learned in Week 1 might have fallen out of my head."
 
-Laila thought about this, blowing on her tea. "Like when Bibi makes bread," she said. "She makes it every day, so she never forgets. But she made halwa at Eid, and she had to ask Auntie how much sugar." She looked at him. "So make your Week 1 every day this week. Like bread."
+Laila thought about this, blowing on her tea. "Like when Bibi makes bread," she said. "She makes it every day, so she never forgets. But she made halwa **[N3]** at Eid, and she had to ask Auntie how much sugar." She looked at him. "So make your Week 1 every day this week. Like bread."
 
 Zarak laughed. But the next morning, before college, he did three problems from Week 1. Like bread.
 
@@ -55,7 +55,7 @@ For each week below:
 1. **Read the summary** aloud.
 2. **Cover it**, and answer the quick-fire questions **from memory**, on paper.
 3. **Check** with [Answers.md](Answers.md), section **Day 1**.
-4. Any question you got wrong, or weren't sure about → write it in your **weak spots** list (at the end of this page).
+4. Any question you got wrong, or weren't sure about → write it in your **weak spots** **[N4]** list (at the end of this page).
 5. Then do the **two warm-up problems** for that week, with full working, and check them.
 
 Don't skip the weeks you feel good about. The weak spots you don't know about are the dangerous ones.
@@ -229,7 +229,7 @@ Four weeks of tools, revised in one evening. You may have found that some of it 
 
 ## Notes (hard words explained)
 
-- **Revision:** studying again something you learned before, so you remember it better.
-- **Weak spot:** a topic or kind of question that you often get wrong.
-- **Charpoy:** a traditional bed made of a wooden frame with woven rope.
-- **Halwa:** a sweet dish, often made for special days like Eid.
+- **[N1] Revision:** studying again something you learned before, so you remember it better.
+- **[N2] Charpoy:** a traditional bed made of a wooden frame with woven rope.
+- **[N3] Halwa:** a sweet dish, often made for special days like Eid.
+- **[N4] Weak spot:** a topic or kind of question that you often get wrong.

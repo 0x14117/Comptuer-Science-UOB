@@ -103,11 +103,11 @@ dy/dx = u'vw + uv'w + uvw'.
 **D17 🟡** Imran throws a stone straight up: y(t) = 25t − 5t² metres.
 (a) Find v(t) and a(t). (b) When is it at the top? How high? (c) What does a(t) tell you?
 
-**D18 🟡** Bibi sells eggs at the Saturday bazaar. After t months, the price is p = 50 + 2t rupees a dozen, and she sells n = 400 − 8t dozen eggs a month (fewer, as the price rises).
+**D18 🟡** Bibi sells eggs at the Saturday bazaar **[N1]**. After t months, the price is p = 50 + 2t rupees a dozen **[N2]**, and she sells n = 400 − 8t dozen eggs a month (fewer, as the price rises).
 (a) Write R = p × n and find dR/dt with the product rule.
 (b) Find dR/dt at t = 0 and t = 10. (c) When does dR/dt become 0? What happens after that?
 
-**D19 🟠** Mamu makes bricks. Each brick costs Rs 40 to make, and the kiln costs Rs 2000 to fire, however many bricks are inside. For x bricks, the average cost per brick is A(x) = (2000 + 40x)/x.
+**D19 🟠** Mamu makes bricks. Each brick costs Rs 40 to make, and the kiln **[N3]** costs Rs 2000 to fire, however many bricks are inside. For x bricks, the average cost per brick is A(x) = (2000 + 40x)/x.
 (a) Find A'(x) (in two ways: divide first, and the quotient rule). (b) Find A'(100), and explain what it means. (c) What does A(x) get close to as x → ∞? Why?
 
 **D20 🔴** A square sheet of tin is 30 cm by 30 cm. Squares of side x are cut from each corner, and the sides folded up to make an open box.
@@ -187,6 +187,6 @@ Twenty problems on the rules that make calculus fast. A month ago, x³ took a pa
 
 ## Notes (hard words explained)
 
-- **Kiln:** a very hot oven for baking bricks or pots.
-- **Dozen:** twelve.
-- **Bazaar:** a market, with many small shops or stalls.
+- **[N1] Bazaar:** a market, with many small shops or stalls.
+- **[N2] Dozen:** twelve.
+- **[N3] Kiln:** a very hot oven for baking bricks or pots.

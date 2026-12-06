@@ -28,7 +28,7 @@ So on Thursday morning, before college, he measured it with Baba's tape and Shah
 
 It's problem D18 in today's practice. You can find out who was right.
 
-> **Big question for you:** Kaka Ghani and his brother argued for thirty years about something that could be measured in one morning. Why do people sometimes prefer to argue than to find out? Is there an argument in your family or village that a measurement could settle? Would it be a good idea to settle it?
+> **Big question for you:** Kaka Ghani and his brother argued for thirty years about something that could be measured in one morning. Why do people sometimes prefer to argue than to find out? Is there an argument in your family or village that a measurement could settle **[N1]**? Would it be a good idea to settle it?
 
 ---
 
@@ -159,7 +159,7 @@ Kaka Ghani read the last line, and his face went through several expressions, on
 
 "Smaller. Eighteen hundred square metres. About half of Baba's."
 
-Kaka Ghani was quiet for a moment. Then he folded the page into a small square and put it in his waistcoat pocket, and patted the pocket.
+Kaka Ghani was quiet for a moment. Then he folded the page into a small square and put it in his waistcoat **[N2]** pocket, and patted the pocket.
 
 "I'll show my brother tonight," he said. "And then we'll have to find something else to argue about." He sighed, but he didn't look sad. "Thirty years. It was a good argument."
 
@@ -173,5 +173,5 @@ Twenty problems on the definite integral: sums, areas, the Fundamental Theorem, 
 
 ## Notes (hard words explained)
 
-- **Settle (an argument):** end it, by finding out who is right.
-- **Waistcoat:** a sleeveless jacket, worn over a shirt.
+- **[N1] Settle (an argument):** end it, by finding out who is right.
+- **[N2] Waistcoat:** a sleeveless jacket, worn over a shirt.

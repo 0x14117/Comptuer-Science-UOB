@@ -1,6 +1,6 @@
 # Calculus Week 8, Day 4: THE MIDTERM EXAM
 
-**Type:** Midterm examination
+**Type:** Midterm examination **[N1]**
 **Time:** **2 hours**
 **You need:** pens, a pencil, a ruler, a scientific calculator, a timer. **Everything else closed**: notebook, method card, mistake diary, phone, internet.
 
@@ -117,7 +117,7 @@ f(2) = 3
 
 ## End of Calculus, Chapter 39 (Exam day)
 
-The exam was in the big hall, with the windows open and the sound of the river coming in. Madam Shazia gave out the papers face down, and said, "Begin," and sixty papers turned over together.
+The exam was in the big hall **[N2]**, with the windows open and the sound of the river coming in. Madam Shazia gave out the papers face down, and said, "Begin," and sixty papers turned over together.
 
 Zarak read the whole paper first. Five minutes. Then he started with Section C, because that was where the marks were, and because C1 was the path to the spring, and he could have drawn P2 and P3 with his eyes shut.
 
@@ -141,5 +141,5 @@ Whatever happened in there, you sat a full two-hour mathematics exam: numbers, a
 
 ## Notes (hard words explained)
 
-- **Examination (exam):** a formal test, done alone, with a time limit.
-- **Exam hall:** a large room where many students sit an exam at the same time, at separate desks.
+- **[N1] Examination (exam):** a formal test, done alone, with a time limit.
+- **[N2] Exam hall:** a large room where many students sit an exam at the same time, at separate desks.

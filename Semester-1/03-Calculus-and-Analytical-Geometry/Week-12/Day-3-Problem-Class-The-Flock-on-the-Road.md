@@ -18,7 +18,7 @@ On Tuesday morning, Baba was taking the flock across the main road to the river 
 
 The bus from Daggar came round the bend.
 
-It was going fast, the way it always did on that stretch. Zarak saw the driver see the sheep. He heard the brakes: a long, rising squeal. The bus shook. The passengers' heads all went forward at once. And it stopped, with its front bumper about ten metres from Old Grey, who looked at it with mild interest and went on crossing.
+It was going fast, the way it always did on that stretch. Zarak saw the driver see the sheep. He heard the brakes: a long, rising squeal. The bus shook. The passengers' heads all went forward at once. And it stopped, with its front bumper **[N1]** about ten metres from Old Grey, who looked at it with mild interest and went on crossing.
 
 The driver leaned out of his window. He was a big man with a grey beard, and he didn't look angry. He looked like a man whose heart was going very fast.
 
@@ -32,13 +32,13 @@ You'd need to know how fast the bus was going, and how hard the brakes slowed it
 
 A rate, and you want an amount. Going backwards.
 
-> **Big question for you:** The driver knows his stopping distance from experience. Zarak wants to know it from calculation. Which would you trust more? What can experience know that a calculation can't, and what can a calculation know that experience can't?
+> **Big question for you:** The driver knows his stopping distance **[N2]** from experience. Zarak wants to know it from calculation. Which would you trust more? What can experience know that a calculation can't, and what can a calculation know that experience can't?
 
 ---
 
 ## How to work today
 
-1. Write down **what you're given** (a rate, and a starting value) and **what you want** (an amount).
+1. Write down **what you're given** (a rate, and a starting value **[N3]**) and **what you want** (an amount).
 2. **Integrate** the rate. Don't forget **+ C**.
 3. Use the **starting value** to find C.
 4. Then answer the question, with **units**, and say what it **means**.
@@ -322,14 +322,14 @@ He felt proud, and a little bit afraid, both at once.
 
 ## A word for you before you sleep
 
-Today, every rate became an amount: speeds became distances, flows became litres, cooling became temperatures. And one of those amounts changed a real decision: where Baba crosses the road. That's the responsibility that comes with mathematics. Your numbers can keep people, and sheep, safe. So check them, every time.
+Today, every rate became an amount: speeds became distances, flows became litres, cooling became temperatures. And one of those amounts changed a real decision: where Baba crosses the road. That's the responsibility **[N4]** that comes with mathematics. Your numbers can keep people, and sheep, safe. So check them, every time.
 
 ---
 
 ## Notes (hard words explained)
 
-- **Stopping distance:** how far a vehicle goes from when the brakes are pressed until it stops.
+- **[N1] Bumper:** the bar across the front and back of a vehicle.
+- **[N2] Stopping distance:** how far a vehicle goes from when the brakes are pressed until it stops.
+- **[N3] Initial value:** the value at the start (t = 0), used to find C.
+- **[N4] Responsibility:** a duty to do something well, because it matters to other people.
 - **Reaction time:** the time between seeing danger and pressing the brake (about 1 second).
-- **Initial value:** the value at the start (t = 0), used to find C.
-- **Bumper:** the bar across the front and back of a vehicle.
-- **Responsibility:** a duty to do something well, because it matters to other people.

@@ -1,6 +1,6 @@
 # Calculus Week 16, Day 4: THE FINAL EXAM
 
-**Type:** Final examination
+**Type:** Final examination **[N1]**
 **Time:** **2½ hours**
 **You need:** pens, a pencil, a ruler, a scientific calculator, a timer. **Everything else closed**: notebook, method card, mistake diary, one-things card, phone, internet.
 
@@ -122,7 +122,7 @@ Show all your working.
 
 ## End of Calculus, Chapter 79 (Exam day)
 
-The final was in the big hall, like the midterm, with the windows open and the river outside. But it was colder now. The leaves on the walnut tree by the gate had turned yellow, and half of them were on the ground.
+The final was in the big hall **[N2]**, like the midterm, with the windows open and the river outside. But it was colder now. The leaves on the walnut tree by the gate had turned yellow, and half of them were on the ground.
 
 Madam Shazia gave out the papers face down, and said, "Begin," and a hundred and twenty papers turned over together: Calculus and Programming students, side by side, in two long blocks.
 
@@ -152,5 +152,5 @@ Whatever happened in there, you sat a two-and-a-half-hour final in university ma
 
 ## Notes (hard words explained)
 
-- **Final examination (final):** the last and biggest exam of a course, covering everything in it.
-- **Exam hall:** a large room where many students sit an exam at the same time, at separate desks.
+- **[N1] Final examination (final):** the last and biggest exam of a course, covering everything in it.
+- **[N2] Exam hall:** a large room where many students sit an exam at the same time, at separate desks.

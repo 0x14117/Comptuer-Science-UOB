@@ -1,6 +1,6 @@
 # Calculus Week 16, Day 1: Final Revision, Part 1 (Weeks 1 to 7)
 
-**Type:** Revision
+**Type:** Revision **[N1]**
 **Time:** about 1 hour 30 minutes
 **You need:** your Calculus notebook (all of it), your mistake diary and one-things card, your method card from Week 8, your midterm paper, a calculator, squared paper
 
@@ -59,7 +59,7 @@ The same method as Week 8, because it worked.
 1. **Read the summary** aloud.
 2. **Cover it**, and answer the quick-fire questions **from memory**, on paper.
 3. **Check** with [Answers.md](Answers.md), section **Day 1**.
-4. Any question you got wrong, or weren't sure about → your **weak spots list** (at the end of this page).
+4. Any question you got wrong, or weren't sure about → your **weak spots list** **[N2]** (at the end of this page).
 5. Then do the **warm-up problems**, with full working, and check them.
 
 Also look at your **midterm paper**. Every mark you lost there: can you do that question now, without looking?
@@ -208,12 +208,12 @@ He put the notebook under his pillow (he didn't know why: Shahzeb said it helped
 
 ## A word for you
 
-Seven weeks of tools, revised in one evening, for the second time. Notice how much faster it was than in Week 8: things that took a week to learn take minutes to remember. That's what learning feels like from the inside: slow the first time, quick the second, automatic by the third. Tomorrow, the second half of the semester, where the calculus really lives.
+Seven weeks of tools, revised in one evening, for the second time. Notice how much faster it was than in Week 8: things that took a week to learn take minutes to remember. That's what learning feels like from the inside: slow the first time, quick the second, automatic **[N3]** by the third. Tomorrow, the second half of the semester, where the calculus really lives.
 
 ---
 
 ## Notes (hard words explained)
 
-- **Revision:** studying again something you learned before, so you remember it better.
-- **Weak spot:** a topic or kind of question that you often get wrong.
-- **Automatic:** done without having to think about it.
+- **[N1] Revision:** studying again something you learned before, so you remember it better.
+- **[N2] Weak spot:** a topic or kind of question that you often get wrong.
+- **[N3] Automatic:** done without having to think about it.

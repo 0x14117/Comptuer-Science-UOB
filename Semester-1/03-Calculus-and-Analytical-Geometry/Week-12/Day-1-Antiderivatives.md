@@ -9,7 +9,7 @@
 ## Yesterday, today, tomorrow
 
 - **Last week:** what the derivative can do: maximums and minimums, the best fence and tin, curve sketching, Newton's method, related rates.
-- **Today:** calculus goes **backwards**. If you know the derivative, can you find the function? This is called an **antiderivative**, or an **integral**. The rules, the mysterious **+ C**, and how to find C.
+- **Today:** calculus goes **backwards**. If you know the derivative, can you find the function? This is called an **antiderivative** **[N1]**, or an **integral** **[N2]**. The rules, the mysterious **+ C**, and how to find C.
 - **Tomorrow:** **integration by substitution**: the chain rule, backwards.
 
 ## Our story: Think of a number (Calculus, Chapter 56)
@@ -57,10 +57,10 @@ Zarak opened his mouth, and closed it again. Shahzeb was right. The 7 disappears
 ## Today's goals
 
 1. Understand an **antiderivative**: a function F whose derivative is f.
-2. Understand why every antiderivative has a **+ C**, and what the family of curves looks like.
+2. Understand why every antiderivative has a **+ C**, and what the family of curves **[N3]** looks like.
 3. Use the notation **∫ f(x) dx**.
 4. Integrate powers, sums, roots and fractions, and the table functions (eˣ, 1/x, sin, cos).
-5. Find **C** from a starting value, and go from acceleration to velocity to position.
+5. Find **C** from a starting value **[N4]**, and go from acceleration to velocity to position.
 6. Store a polynomial in a **dictionary**, and differentiate and integrate it in Python.
 
 ---
@@ -104,7 +104,7 @@ So the antiderivative of 2x is not one function. It's a **family**:
 F(x) = x² + C,   where C is any constant
 ```
 
-C is called the **constant of integration**. Every member of the family is the same curve, moved **up or down**:
+C is called the **constant of integration** **[N5]**. Every member of the family is the same curve, moved **up or down**:
 
 ```
    y          x² + 4
@@ -130,7 +130,7 @@ We write the family of antiderivatives like this:
 Read it as "**the integral of 2x, d-x, is x squared plus C**".
 
 - **∫** is a long S, for **sum**. (Next week, you'll see why: an integral adds up tiny pieces.)
-- **2x** is the function you're integrating (the **integrand**).
+- **2x** is the function you're integrating (the **integrand** **[N6]**).
 - **dx** says x is the variable. Think of ∫ and dx as the two slices of bread in a sandwich, with the function in the middle.
 
 **Never forget the + C.** Without it, the answer is incomplete. In a quiz, it costs a mark.
@@ -463,9 +463,9 @@ Today you started the second half of calculus. Differentiation took a function a
 
 ## Notes (hard words explained)
 
-- **Antiderivative:** a function whose derivative is the one you were given; going backwards.
-- **Integral / integration:** another name for the antiderivative and for finding it. Next week, it will also mean "adding up tiny pieces".
-- **Constant of integration:** the + C; the starting value that is lost when you differentiate.
-- **Integrand:** the function inside the integral sign, the one you are integrating.
-- **Family of curves:** many curves with the same shape, each moved up or down.
-- **Initial condition:** a fact about the start (like v(0) = 20), used to find C.
+- **[N1] Antiderivative:** a function whose derivative is the one you were given; going backwards.
+- **[N2] Integral / integration:** another name for the antiderivative and for finding it. Next week, it will also mean "adding up tiny pieces".
+- **[N3] Family of curves:** many curves with the same shape, each moved up or down.
+- **[N4] Initial condition:** a fact about the start (like v(0) = 20), used to find C.
+- **[N5] Constant of integration:** the + C; the starting value that is lost when you differentiate.
+- **[N6] Integrand:** the function inside the integral sign, the one you are integrating.
