@@ -1,0 +1,126 @@
+1
+00:00:00,410 --> 00:00:02,400
+Shahzeb came running in with a riddle.
+
+2
+00:00:02,615 --> 00:00:05,745
+A shepherd has a wolf,
+a goat, and a bundle of grass.
+
+3
+00:00:06,145 --> 00:00:09,375
+He must take them across a river,
+but his boat is tiny.
+
+4
+00:00:09,755 --> 00:00:11,805
+It carries him and only one thing.
+
+5
+00:00:12,817 --> 00:00:16,407
+If the wolf is left alone with the goat,
+the wolf eats the goat.
+
+6
+00:00:16,737 --> 00:00:20,487
+If the goat is left alone with the grass,
+the goat eats the grass.
+
+7
+00:00:20,877 --> 00:00:23,527
+When the shepherd is there,
+nobody eats anything.
+
+8
+00:00:23,807 --> 00:00:26,617
+Before you start,
+which one appears in both rules?
+
+9
+00:00:27,750 --> 00:00:29,020
+Stop the video now.
+
+10
+00:00:29,310 --> 00:00:32,420
+Draw the river as two lines,
+and try it with your pencil.
+
+11
+00:00:32,805 --> 00:00:34,395
+Being stuck is not failing.
+
+12
+00:00:34,710 --> 00:00:36,400
+It is where the thinking happens.
+
+13
+00:00:36,730 --> 00:00:37,720
+Here is a hint.
+
+14
+00:00:38,030 --> 00:00:41,060
+Who says the shepherd can
+only carry things one way?
+
+15
+00:00:42,083 --> 00:00:43,753
+First, take the goat across.
+
+16
+00:00:44,138 --> 00:00:45,148
+Go back alone.
+
+17
+00:00:45,518 --> 00:00:46,788
+Take the wolf across.
+
+18
+00:00:47,173 --> 00:00:48,383
+Now the clever step.
+
+19
+00:00:48,728 --> 00:00:49,918
+Bring the goat back.
+
+20
+00:00:50,248 --> 00:00:54,478
+Take the grass across, go back alone,
+and take the goat across again.
+
+21
+00:00:54,738 --> 00:00:55,728
+Seven crossings.
+
+22
+00:00:56,218 --> 00:00:57,828
+That is the smallest number.
+
+23
+00:00:58,850 --> 00:01:01,900
+The goat is the problem,
+because it is in both rules.
+
+24
+00:01:02,270 --> 00:01:05,760
+So it can never be left with anyone,
+and it travels three times.
+
+25
+00:01:06,135 --> 00:01:09,525
+A list of steps that solves a
+problem is called an algorithm.
+
+26
+00:01:09,965 --> 00:01:12,875
+A program is just an
+algorithm for a computer.
+
+27
+00:01:13,883 --> 00:01:17,273
+Sometimes you go one step
+back to go two steps forward.
+
+28
+00:01:17,573 --> 00:01:19,383
+Where in your life could that help you?
+

@@ -1,0 +1,18 @@
+{
+  "title": "The Wolf, the Goat and the Grass",
+  "theme": "chalk",
+  "size": "16:9",
+  "voice": "af_heart",
+  "music": {
+    "volume": 0.35
+  },
+  "captions": true,
+  "defaults": "0.6",
+  "watermark": false,
+  "heard": {
+    "Shahzeb": [
+      "Shazeb",
+      "Shahzab"
+    ]
+  }
+}
