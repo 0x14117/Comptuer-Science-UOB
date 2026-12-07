@@ -9,6 +9,11 @@ Codes and credit hours are official, from the University of Buner scheme of stud
 | 3 | MTH1212 | Calculus and Analytical Geometry | 3 (3+0) | [03-Calculus-and-Analytical-Geometry](03-Calculus-and-Analytical-Geometry/) |
 | 4 | ST1213 | Probability and Statistics | 3 (3+0) | [04-Probability-and-Statistics](04-Probability-and-Statistics/) |
 | 5 | EN1317 | Functional English | 3 (3+0) | [05-Functional-English](05-Functional-English/) |
+| + | (extra) | The Thinking Room: philosophy, logic, puzzles, clear thinking, tech and ethics (10 minutes a day) | none (our own) | [06-Thinking-Room](06-Thinking-Room/) |
+
+## The Thinking Room (extra, 10 minutes a day)
+
+Not on the university timetable, and no exam. Ten minutes every day of big questions, logic, puzzles and clear thinking, written for you, Sheryaz. Do it at the end of your study day, like a cup of tea for your mind. See [06-Thinking-Room](06-Thinking-Room/).
 
 ## Why we start with ICT
 
