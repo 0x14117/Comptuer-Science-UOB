@@ -1,0 +1,20 @@
+{
+  "title": "Are You Dreaming Right Now?",
+  "theme": "chalk",
+  "size": "16:9",
+  "voice": "af_heart",
+  "music": {
+    "volume": 0.35
+  },
+  "captions": true,
+  "defaults": "0.6",
+  "watermark": false,
+  "heard": {
+    "Zarak": [
+      "Zarek"
+    ],
+    "Ren\u00e9 Descartes": [
+      "Run A Day cart"
+    ]
+  }
+}
