@@ -10,6 +10,7 @@ Read this once before Day 1. It takes 10 minutes.
 | Today's lecture or lab | 1 to 2 hours |
 | Tick the checklist at the end | 2 minutes |
 | Write new words in your word book | 5 minutes |
+| [The Thinking Room](Semester-1/06-Thinking-Room/): one big question, one puzzle or one thinking trick | 10 minutes, **every day** (evening is best) |
 
 Each week has **5 days**:
 
