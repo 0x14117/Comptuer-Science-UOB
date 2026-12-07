@@ -5,3 +5,4 @@ Narrated explainer videos and slides, made with free tools. See [Experimental-Vi
 | Lecture | Video | Slides | Subtitles | Length |
 |---|---|---|---|---|
 | Week 01 Day 1 What Is Programming | [video.mp4](Week-01-Day-1-What-Is-Programming/video.mp4) | [PDF](Week-01-Day-1-What-Is-Programming/slides.pdf) · [PPTX](Week-01-Day-1-What-Is-Programming/slides.pptx) | [SRT](Week-01-Day-1-What-Is-Programming/captions.srt) | 1:53 |
+| Week 01 Day 2 Print Text Comments and Errors | [video.mp4](Week-01-Day-2-Print-Text-Comments-and-Errors/video.mp4) | [PDF](Week-01-Day-2-Print-Text-Comments-and-Errors/slides.pdf) · [PPTX](Week-01-Day-2-Print-Text-Comments-and-Errors/slides.pptx) | [SRT](Week-01-Day-2-Print-Text-Comments-and-Errors/captions.srt) | 1:45 |
