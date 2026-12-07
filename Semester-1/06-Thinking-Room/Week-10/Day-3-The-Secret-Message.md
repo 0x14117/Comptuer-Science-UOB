@@ -32,7 +32,7 @@ Shahzeb looked very important. "It's a **secret code**. Our teacher told us abou
 
 Sheryaz, Julius Caesar used a simple code: he **shifted** every letter forward in the alphabet by the same number. With a shift of 1: A → B, B → C, ... Z → A. This is now called the **Caesar cipher**[N1].
 
-> 💭 **Pause and think:** Shahzeb's first message has a three-letter word... no wait, a four-letter word with a pattern: **EDED**. The first and third letters are the same, and the second and fourth are the same. What short family word looks like that?
+> 💭 **Pause and think:** Shahzeb's first message starts with a four-letter word with a pattern: **EDED**. The first and third letters are the same, and the second and fourth are the same. What short family word looks like that?
 
 ## Try it (5 minutes)
 
