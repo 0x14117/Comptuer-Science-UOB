@@ -1,0 +1,7 @@
+# Videos: 03-Calculus-and-Analytical-Geometry
+
+Narrated explainer videos and slides, made with free tools. See [Experimental-Videos](../../../Experimental-Videos/).
+
+| Lecture | Video | Slides | Subtitles | Length |
+|---|---|---|---|---|
+| Week 01 Day 1 Numbers and the Number Line | [video.mp4](Week-01-Day-1-Numbers-and-the-Number-Line/video.mp4) | [PDF](Week-01-Day-1-Numbers-and-the-Number-Line/slides.pdf) · [PPTX](Week-01-Day-1-Numbers-and-the-Number-Line/slides.pptx) | [SRT](Week-01-Day-1-Numbers-and-the-Number-Line/captions.srt) | 1:46 |

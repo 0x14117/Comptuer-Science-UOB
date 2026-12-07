@@ -1,0 +1,160 @@
+1
+00:00:00,350 --> 00:00:04,395
+Zarak's grandfather, Baba,
+was a shepherd in the hills of Buner.
+
+2
+00:00:04,445 --> 00:00:05,855
+He could not read numbers.
+
+3
+00:00:06,275 --> 00:00:10,245
+So every morning, when a sheep walked out,
+he put one stone in a bag.
+
+4
+00:00:10,555 --> 00:00:14,005
+Every evening, when a sheep came back,
+he took one stone out.
+
+5
+00:00:14,270 --> 00:00:17,400
+If a stone was left,
+one sheep was lost in the hills.
+
+6
+00:00:18,483 --> 00:00:20,653
+That bag was doing a computer's job.
+
+7
+00:00:20,918 --> 00:00:25,388
+A computer is a machine that takes in
+data, works on it using instructions,
+
+8
+00:00:25,858 --> 00:00:27,028
+and gives a result.
+
+9
+00:00:27,313 --> 00:00:29,283
+It can also save the data for later.
+
+10
+00:00:30,383 --> 00:00:31,373
+Think of a cook.
+
+11
+00:00:31,708 --> 00:00:33,978
+The cook gets rice, meat and salt.
+
+12
+00:00:34,273 --> 00:00:38,283
+The cook follows a recipe,
+cooks the food, and gives you biryani.
+
+13
+00:00:38,588 --> 00:00:43,838
+A computer gets data, follows a program,
+processes the data, and gives a result.
+
+14
+00:00:44,883 --> 00:00:47,693
+Every computer job has
+the same three steps.
+
+15
+00:00:48,048 --> 00:00:49,738
+Input, data goes in.
+
+16
+00:00:49,968 --> 00:00:52,218
+Process, the computer works on it.
+
+17
+00:00:52,403 --> 00:00:54,313
+Output, a result comes out.
+
+18
+00:00:54,613 --> 00:00:56,343
+And storage keeps it for later.
+
+19
+00:00:58,377 --> 00:00:58,677
+Take an ATM.
+
+20
+00:00:58,977 --> 00:01:01,687
+The input is your card,
+your PIN and the amount.
+
+21
+00:01:02,092 --> 00:01:04,842
+The bank's computer checks
+your PIN and your balance.
+
+22
+00:01:05,272 --> 00:01:07,622
+The output is cash and a printed slip.
+
+23
+00:01:08,683 --> 00:01:12,813
+A computer is fast and exact,
+but it is not clever by itself.
+
+24
+00:01:13,188 --> 00:01:17,118
+If Baba forgot one stone,
+the bag would say all sheep are home.
+
+25
+00:01:17,408 --> 00:01:19,258
+Wrong data gives a wrong answer.
+
+26
+00:01:19,518 --> 00:01:21,888
+We call this garbage in, garbage out.
+
+27
+00:01:22,917 --> 00:01:25,227
+Data is raw facts, like these marks.
+
+28
+00:01:25,607 --> 00:01:27,277
+Alone, they do not mean much.
+
+29
+00:01:27,657 --> 00:01:29,967
+Information is data
+that has been processed,
+
+30
+00:01:30,357 --> 00:01:31,327
+so it is useful.
+
+31
+00:01:31,742 --> 00:01:33,272
+The class average is sixty six,
+
+32
+00:01:33,742 --> 00:01:35,352
+and the top score is ninety.
+
+33
+00:01:36,450 --> 00:01:38,440
+Computers are everywhere in Pakistan.
+
+34
+00:01:38,990 --> 00:01:44,280
+In banks, hospitals, universities,
+shops, and government offices like NADRA.
+
+35
+00:01:45,217 --> 00:01:49,647
+A computer takes input, processes it,
+gives output, and stores data.
+
+36
+00:01:49,957 --> 00:01:53,927
+Data is raw facts,
+and information is the useful result.
+

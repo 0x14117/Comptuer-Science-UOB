@@ -1,0 +1,165 @@
+1
+00:00:00,350 --> 00:00:03,860
+Madam Shazia worked at Tarbela
+Dam for eighteen years.
+
+2
+00:00:04,200 --> 00:00:05,570
+She asked two questions.
+
+3
+00:00:05,945 --> 00:00:08,475
+How steep is this path,
+right at this point?
+
+4
+00:00:08,785 --> 00:00:11,615
+And how big is this field,
+with its curved side?
+
+5
+00:00:11,890 --> 00:00:14,540
+These two questions are what calculus is.
+
+6
+00:00:14,815 --> 00:00:17,165
+But first, we check our tools,
+the numbers.
+
+7
+00:00:18,283 --> 00:00:20,193
+Natural numbers are the counting numbers,
+
+8
+00:00:20,583 --> 00:00:21,713
+one, two, three.
+
+9
+00:00:21,933 --> 00:00:24,003
+Add zero, and you get whole numbers.
+
+10
+00:00:24,418 --> 00:00:26,728
+Add the negatives, and you get integers,
+
+11
+00:00:27,158 --> 00:00:29,908
+like minus four degrees
+on a Buner winter night.
+
+12
+00:00:30,173 --> 00:00:32,423
+Rational numbers can be
+written as a fraction,
+
+13
+00:00:32,853 --> 00:00:33,803
+like one half.
+
+14
+00:00:34,128 --> 00:00:37,818
+Irrational numbers cannot,
+like pi and the square root of two.
+
+15
+00:00:38,093 --> 00:00:40,263
+Together, they are all the real numbers.
+
+16
+00:00:41,417 --> 00:00:44,587
+Every real number has one
+place on the number line.
+
+17
+00:00:44,862 --> 00:00:46,592
+Bigger is always to the right.
+
+18
+00:00:46,912 --> 00:00:49,422
+So minus one is bigger than minus four.
+
+19
+00:00:49,682 --> 00:00:52,552
+Minus one degree is
+warmer than minus four.
+
+20
+00:00:53,583 --> 00:00:54,873
+To add, walk right.
+
+21
+00:00:55,183 --> 00:00:56,733
+To subtract, walk left.
+
+22
+00:00:57,093 --> 00:01:02,343
+Two minus five: start at two, walk five
+steps left, and you land on minus three.
+
+23
+00:01:02,598 --> 00:01:05,668
+Subtracting a negative is
+like crossing out a debt.
+
+24
+00:01:05,973 --> 00:01:07,963
+Five minus minus three is eight.
+
+25
+00:01:08,983 --> 00:01:12,093
+For multiplying and dividing,
+remember one rule.
+
+26
+00:01:12,368 --> 00:01:14,578
+Same signs give a positive answer.
+
+27
+00:01:14,883 --> 00:01:17,193
+Different signs give a negative answer.
+
+28
+00:01:17,523 --> 00:01:20,173
+So minus four times minus five is twenty.
+
+29
+00:01:21,317 --> 00:01:23,207
+What is three plus four times two?
+
+30
+00:01:23,502 --> 00:01:26,452
+Going left to right gives fourteen,
+but that is wrong.
+
+31
+00:01:26,812 --> 00:01:28,122
+We follow BODMAS.
+
+32
+00:01:28,462 --> 00:01:30,132
+Brackets first, then powers,
+
+33
+00:01:30,642 --> 00:01:33,632
+then divide and multiply,
+then add and subtract.
+
+34
+00:01:34,097 --> 00:01:36,967
+So four times two is eight,
+plus three is eleven.
+
+35
+00:01:38,083 --> 00:01:41,733
+Numbers come in kinds,
+and each kind sits inside the next.
+
+36
+00:01:42,093 --> 00:01:43,323
+Bigger is to the right,
+
+37
+00:01:43,813 --> 00:01:46,863
+same signs make a positive,
+and brackets come first.
+
