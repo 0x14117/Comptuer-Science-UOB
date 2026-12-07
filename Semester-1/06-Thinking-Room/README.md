@@ -55,7 +55,7 @@ If one day takes you 20 minutes because you got interested, that's wonderful. If
 
 | Week | Day 1 🌌 Big question | Day 2 🔗 Logic | Day 3 🧩 Puzzle | Day 4 🔍 Clear thinking | Day 5 🤖 Tech and us | Status |
 |---|---|---|---|---|---|---|
-| [1](Week-01/) | Are you dreaming right now? | What is an argument? | The wolf, the goat and the grass | How do you know anything? | Can a machine think? | Coming |
+| [1](Week-01/) | Are you dreaming right now? | What is an argument? | The wolf, the goat and the grass | How do you know anything? | Can a machine think? | Ready |
 | [2](Week-02/) | Baba's axe (are you still you?) | If ... then ... | The two water pots | Seeing what you want to see | Who owns your data? | Coming |
 | [3](Week-03/) | Is your red my red? | True or valid? | The truthful and the lying shepherd | The average that drowned | When software is wrong, who is to blame? | Coming |
 | [4](Week-04/) | Is the world made of numbers? | AND, OR, NOT | The heavy stone | One story is not data | The internet never forgets | Coming |
