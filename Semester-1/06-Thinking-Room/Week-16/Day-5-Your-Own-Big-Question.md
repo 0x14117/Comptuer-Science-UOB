@@ -58,7 +58,7 @@ But the Thinking Room was never about the answers. It was about **becoming someo
 - **Khan Academy** (khanacademy.org): logic, probability, computer science, in very clear steps.
 - **Wi-Phi** (wi-phi.com): short, free animated videos about philosophy.
 - **Crash Course Philosophy** on YouTube: 46 short episodes.
-- **Brilliant puzzles** and **Project Euler** (projecteuler.net): maths and programming puzzles that get harder and harder.
+- **Project Euler** (projecteuler.net): maths and programming puzzles that get harder and harder.
 - **The library**: ask for books by Bertrand Russell, Daniel Kahneman, or *Sophie's World* by Jostein Gaarder (a novel about the history of philosophy, written for young people).
 
 ## Take this question with you
