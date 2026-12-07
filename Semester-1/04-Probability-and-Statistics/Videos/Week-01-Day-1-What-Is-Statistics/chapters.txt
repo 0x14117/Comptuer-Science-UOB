@@ -1,0 +1,4 @@
+0:00 Learning from data
+0:33 Four steps
+0:42 Cases and variables
+0:52 Kinds of data
