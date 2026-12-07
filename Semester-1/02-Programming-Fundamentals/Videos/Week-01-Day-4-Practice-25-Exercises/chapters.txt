@@ -1,0 +1,5 @@
+0:00 The empty lab
+0:20 The bug
+0:39 How to work
+0:54 Predict the output
+1:08 Find and fix
