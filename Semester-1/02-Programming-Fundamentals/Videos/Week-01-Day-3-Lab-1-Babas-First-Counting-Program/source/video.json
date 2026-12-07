@@ -1,0 +1,24 @@
+{
+  "title": "Baba's First Counting Program",
+  "theme": "chalk",
+  "size": "16:9",
+  "voice": "af_heart",
+  "music": {
+    "volume": 0.35
+  },
+  "captions": true,
+  "defaults": "0.6",
+  "watermark": false,
+  "heard": {
+    "Zarak": [
+      "Zarek"
+    ],
+    "flock-report.py": [
+      "flocreport.py"
+    ],
+    "ASCII": [
+      "Ask-Key",
+      "ask key"
+    ]
+  }
+}

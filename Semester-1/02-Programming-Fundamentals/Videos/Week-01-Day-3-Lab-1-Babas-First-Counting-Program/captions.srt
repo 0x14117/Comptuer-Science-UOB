@@ -1,0 +1,176 @@
+1
+00:00:00,410 --> 00:00:03,200
+Zarak tried to explain
+programming to Baba.
+
+2
+00:00:03,430 --> 00:00:04,880
+Baba said, show me.
+
+3
+00:00:05,085 --> 00:00:06,055
+Not tell me.
+
+4
+00:00:06,320 --> 00:00:07,050
+Show me.
+
+5
+00:00:07,320 --> 00:00:09,910
+So today, Zarak builds a real program:
+
+6
+00:00:10,320 --> 00:00:12,150
+a flock report for Baba.
+
+7
+00:00:12,425 --> 00:00:14,155
+The machine will not learn anything.
+
+8
+00:00:14,580 --> 00:00:16,730
+Zarak must tell it everything, exactly.
+
+9
+00:00:17,883 --> 00:00:19,773
+Programmers plan before they type.
+
+10
+00:00:20,128 --> 00:00:24,098
+The report needs a title, the animals,
+the morning and evening count,
+
+11
+00:00:24,268 --> 00:00:25,798
+the goat milk, and a picture.
+
+12
+00:00:26,148 --> 00:00:28,318
+Work out every answer by hand first.
+
+13
+00:00:28,693 --> 00:00:31,623
+At the end, you check that
+the program agrees with you.
+
+14
+00:00:31,858 --> 00:00:33,808
+Only you can catch a logic error.
+
+15
+00:00:34,883 --> 00:00:38,933
+Save the file as flock-report.py,
+in your week one folder.
+
+16
+00:00:39,293 --> 00:00:43,503
+Start with comments, then the title,
+between two lines of equals signs.
+
+17
+00:00:43,883 --> 00:00:46,073
+Press Ctrl+S, then F5.
+
+18
+00:00:46,353 --> 00:00:47,283
+Test passed?
+
+19
+00:00:47,628 --> 00:00:48,818
+Only then move on.
+
+20
+00:00:49,133 --> 00:00:51,223
+Build one row of the wall at a time.
+
+21
+00:00:52,183 --> 00:00:55,233
+Twenty eight sheep,
+twelve goats and five lambs.
+
+22
+00:00:55,353 --> 00:00:57,423
+Python adds them for you: forty five.
+
+23
+00:00:58,103 --> 00:01:00,893
+Forty five went out,
+and forty four came home.
+
+24
+00:01:01,158 --> 00:01:02,908
+Out minus home equals missing.
+
+25
+00:01:03,358 --> 00:01:06,088
+That is Baba's whole
+algorithm in one line.
+
+26
+00:01:07,117 --> 00:01:09,687
+Each goat gives one and
+a half litres a day.
+
+27
+00:01:09,962 --> 00:01:12,732
+Twelve goats give 18.0 litres.
+
+28
+00:01:12,912 --> 00:01:14,082
+See the point zero?
+
+29
+00:01:14,417 --> 00:01:18,787
+When a sum uses a decimal number,
+the answer has a decimal point too.
+
+30
+00:01:19,042 --> 00:01:21,932
+And dividing with a slash
+always gives a decimal.
+
+31
+00:01:22,217 --> 00:01:25,807
+Forty five divided by three is 15.0.
+
+32
+00:01:26,817 --> 00:01:29,767
+Last, a picture made only
+of letters and symbols.
+
+33
+00:01:30,122 --> 00:01:31,832
+This is called ASCII art.
+
+34
+00:01:32,112 --> 00:01:34,642
+To print a single backslash,
+you type it twice.
+
+35
+00:01:35,057 --> 00:01:39,007
+A single backslash starts an escape,
+and the text would never end.
+
+36
+00:01:40,017 --> 00:01:44,007
+Run the whole program and compare
+every answer with your hand answers.
+
+37
+00:01:44,372 --> 00:01:46,782
+Then copy the file to a USB stick.
+
+38
+00:01:47,052 --> 00:01:48,782
+Never keep only one copy.
+
+39
+00:01:49,850 --> 00:01:53,580
+Plan on paper, build in parts,
+and test after every part.
+
+40
+00:01:53,875 --> 00:01:55,825
+And always check the answers yourself.
+
