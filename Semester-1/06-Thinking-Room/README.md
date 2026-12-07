@@ -61,7 +61,7 @@ If one day takes you 20 minutes because you got interested, that's wonderful. If
 | [4](Week-04/) | Is the world made of numbers? | AND, OR, NOT | The heavy stone | One story is not data | The internet never forgets | Ready |
 | [5](Week-05/) | The hotel with no end | The chicken's mistake | Rice on the chessboard | The planes that came back | Who chooses what you see? | Ready |
 | [6](Week-06/) | The race you can never win | Attack the idea, not the person | The handshake puzzle | The coin has no memory | Is copying stealing? | Ready |
-| [7](Week-07/) | Are you free, or is it written? | Only two choices? | The tower of stones | Most accidents happen near home | Will machines take our jobs? | Coming |
+| [7](Week-07/) | Are you free, or is it written? | Only two choices? | The tower of stones | Most accidents happen near home | Will machines take our jobs? | Ready |
 | [8](Week-08/) | Are you your marks? | Fallacy hunt | Think sideways | Why worry makes thinking worse | When nobody is watching | Coming |
 | [9](Week-09/) | The cave of shadows | Needed, or enough? | Three houses, three shepherds | The test that was wrong | Can a number be unfair? | Coming |
 | [10](Week-10/) | Do words shape thoughts? | What did you mean? | The secret message | Same fact, different feeling | Can you believe your eyes? | Coming |
