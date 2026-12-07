@@ -5,3 +5,4 @@ Narrated explainer videos and slides, made with free tools. See [Experimental-Vi
 | Lecture | Video | Slides | Subtitles | Length |
 |---|---|---|---|---|
 | Week 01 Day 1 What Is a Computer | [video.mp4](Week-01-Day-1-What-Is-a-Computer/video.mp4) | [PDF](Week-01-Day-1-What-Is-a-Computer/slides.pdf) · [PPTX](Week-01-Day-1-What-Is-a-Computer/slides.pptx) | [SRT](Week-01-Day-1-What-Is-a-Computer/captions.srt) | 1:53 |
+| Week 01 Day 2 Mouse Keyboard Screen | [video.mp4](Week-01-Day-2-Mouse-Keyboard-Screen/video.mp4) | [PDF](Week-01-Day-2-Mouse-Keyboard-Screen/slides.pdf) · [PPTX](Week-01-Day-2-Mouse-Keyboard-Screen/slides.pptx) | [SRT](Week-01-Day-2-Mouse-Keyboard-Screen/captions.srt) | 1:41 |

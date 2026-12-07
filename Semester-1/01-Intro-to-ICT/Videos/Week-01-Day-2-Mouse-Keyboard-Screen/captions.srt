@@ -1,0 +1,157 @@
+1
+00:00:00,350 --> 00:00:03,980
+At his uncle's shop,
+Zarak looked inside a broken computer.
+
+2
+00:00:04,240 --> 00:00:06,210
+Wires, chips, and a small fan.
+
+3
+00:00:06,550 --> 00:00:09,600
+His uncle said,
+all these parts are only a body.
+
+4
+00:00:09,885 --> 00:00:12,755
+Without the programs inside,
+it is a dead box.
+
+5
+00:00:13,950 --> 00:00:17,720
+Hardware is the parts of a computer
+you can touch, like the keyboard,
+
+6
+00:00:17,890 --> 00:00:19,200
+mouse and screen.
+
+7
+00:00:19,600 --> 00:00:21,490
+Software is the programs inside,
+
+8
+00:00:21,980 --> 00:00:24,110
+like Windows, Chrome and WhatsApp.
+
+9
+00:00:24,505 --> 00:00:25,815
+You cannot touch them.
+
+10
+00:00:26,060 --> 00:00:27,470
+Hardware is the body.
+
+11
+00:00:27,800 --> 00:00:29,130
+Software is the mind.
+
+12
+00:00:30,217 --> 00:00:31,767
+Each part does one job.
+
+13
+00:00:32,122 --> 00:00:35,672
+The keyboard, mouse,
+microphone and webcam are input.
+
+14
+00:00:36,097 --> 00:00:38,707
+The monitor,
+speakers and printer are output.
+
+15
+00:00:39,092 --> 00:00:39,442
+The
+
+16
+00:00:40,112 --> 00:00:41,962
+CPU is the brain of the computer.
+
+17
+00:00:42,282 --> 00:00:44,912
+It follows the program
+and does all the work.
+
+18
+00:00:45,950 --> 00:00:47,560
+RAM is short term memory.
+
+19
+00:00:47,815 --> 00:00:52,245
+It holds what you are working on now, but
+it forgets everything when the power goes.
+
+20
+00:00:52,630 --> 00:00:56,680
+The hard disk keeps your files for
+a long time, even with no power.
+
+21
+00:00:56,945 --> 00:00:59,855
+So save often,
+especially during load shedding.
+
+22
+00:01:00,950 --> 00:01:03,120
+With the mouse, a click selects something.
+
+23
+00:01:03,400 --> 00:01:05,030
+A double click opens it.
+
+24
+00:01:05,285 --> 00:01:07,335
+A right click opens a small menu.
+
+25
+00:01:07,700 --> 00:01:10,550
+Drag to move things,
+and scroll to move the page.
+
+26
+00:01:11,683 --> 00:01:13,933
+Backspace deletes the letter to the left.
+
+27
+00:01:14,213 --> 00:01:16,243
+Delete removes the letter to the right.
+
+28
+00:01:16,548 --> 00:01:18,518
+Hold shift for one capital letter.
+
+29
+00:01:18,808 --> 00:01:20,718
+Press enter to start a new line.
+
+30
+00:01:21,783 --> 00:01:23,613
+Learn five shortcuts this week.
+
+31
+00:01:23,898 --> 00:01:25,108
+Control S saves.
+
+32
+00:01:25,468 --> 00:01:28,498
+Control C copies, and control V pastes.
+
+33
+00:01:28,598 --> 00:01:30,888
+Control Z undoes your last step.
+
+34
+00:01:31,168 --> 00:01:33,318
+And alt tab switches between windows.
+
+35
+00:01:34,450 --> 00:01:37,160
+Hardware is the body and
+software is the mind.
+
+36
+00:01:37,455 --> 00:01:41,645
+Input goes in, output comes out,
+and you save with control S.
+
