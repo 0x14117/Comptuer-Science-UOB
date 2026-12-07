@@ -67,7 +67,7 @@ If one day takes you 20 minutes because you got interested, that's wonderful. If
 | [10](Week-10/) | Do words shape thoughts? | What did you mean? | The secret message | Same fact, different feeling | Can you believe your eyes? | Ready |
 | [11](Week-11/) | Who made the rules? | Is it really like that? | Guess my number | Because everyone says so | The car that must choose | Ready |
 | [12](Week-12/) | I am because we are | When is it a heap? | The bridges of the river | Is "normal" normal? | Is the internet for everyone? | Ready |
-| [13](Week-13/) | Is the world a computer program? | Too fast to the answer | The three caps | How sure are you? | Who owns knowledge? | Coming |
+| [13](Week-13/) | Is the world a computer program? | Too fast to the answer | The three caps | How sure are you? | Who owns knowledge? | Ready |
 | [14](Week-14/) | The copy machine (which one is you?) | Can it be proved wrong? | The bag of false coins | The tricks of a scammer | Privacy or safety? | Coming |
 | [15](Week-15/) | This sentence is false | Together, but not because | The growing pattern | And then what? | Could a machine feel? | Coming |
 | [16](Week-16/) | The life that asks questions | Build your own argument | The last puzzle trail | Changing your mind | Your own big question | Coming |
