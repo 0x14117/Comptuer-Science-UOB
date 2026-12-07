@@ -63,7 +63,7 @@ If one day takes you 20 minutes because you got interested, that's wonderful. If
 | [6](Week-06/) | The race you can never win | Attack the idea, not the person | The handshake puzzle | The coin has no memory | Is copying stealing? | Ready |
 | [7](Week-07/) | Are you free, or is it written? | Only two choices? | The tower of stones | Most accidents happen near home | Will machines take our jobs? | Ready |
 | [8](Week-08/) | Are you your marks? | Fallacy hunt | Think sideways | Why worry makes thinking worse | When nobody is watching | Ready |
-| [9](Week-09/) | The cave of shadows | Needed, or enough? | Three houses, three shepherds | The test that was wrong | Can a number be unfair? | Coming |
+| [9](Week-09/) | The cave of shadows | Needed, or enough? | Three houses, three shepherds | The test that was wrong | Can a number be unfair? | Ready |
 | [10](Week-10/) | Do words shape thoughts? | What did you mean? | The secret message | Same fact, different feeling | Can you believe your eyes? | Coming |
 | [11](Week-11/) | Who made the rules? | Is it really like that? | Guess my number | Because everyone says so | The car that must choose | Coming |
 | [12](Week-12/) | I am because we are | When is it a heap? | The bridges of the river | Is "normal" normal? | Is the internet for everyone? | Coming |
