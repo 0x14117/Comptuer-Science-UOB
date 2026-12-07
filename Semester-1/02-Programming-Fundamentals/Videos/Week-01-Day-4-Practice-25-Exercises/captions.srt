@@ -1,0 +1,141 @@
+1
+00:00:00,350 --> 00:00:02,040
+The lab was almost empty.
+
+2
+00:00:02,360 --> 00:00:05,850
+Sir Rahim left twenty five
+exercises on each computer.
+
+3
+00:00:06,105 --> 00:00:07,155
+Hints are allowed.
+
+4
+00:00:07,505 --> 00:00:09,775
+Answers are not, until you have tried.
+
+5
+00:00:10,080 --> 00:00:11,570
+On exercise fourteen,
+
+6
+00:00:12,060 --> 00:00:13,980
+Zarak worked out the
+average of three marks,
+
+7
+00:00:13,980 --> 00:00:15,550
+and got one hundred and ninety three.
+
+8
+00:00:16,865 --> 00:00:20,115
+Nobody gets one hundred and
+ninety three out of a hundred.
+
+9
+00:00:21,117 --> 00:00:22,807
+He stared at it for ten minutes.
+
+10
+00:00:23,177 --> 00:00:24,347
+Then he read the hint.
+
+11
+00:00:24,687 --> 00:00:28,237
+Python does times and divide
+before plus and minus.
+
+12
+00:00:28,572 --> 00:00:31,722
+So Python divided only
+the ninety two by three.
+
+13
+00:00:31,982 --> 00:00:32,972
+He needed brackets.
+
+14
+00:00:33,562 --> 00:00:35,297
+Eighty five point zero.
+
+15
+00:00:35,347 --> 00:00:38,557
+And he felt something new:
+the feeling of finding it himself.
+
+16
+00:00:39,817 --> 00:00:42,207
+Save each exercise as its own file.
+
+17
+00:00:42,502 --> 00:00:44,632
+Try first, for at least five minutes.
+
+18
+00:00:44,972 --> 00:00:45,602
+Stuck?
+
+19
+00:00:45,932 --> 00:00:47,862
+Read only the hint for that one.
+
+20
+00:00:48,067 --> 00:00:49,057
+Still stuck?
+
+21
+00:00:49,287 --> 00:00:50,997
+Skip it and come back later.
+
+22
+00:00:51,307 --> 00:00:53,497
+Open the answers only at the end.
+
+23
+00:00:54,483 --> 00:00:56,873
+First, predict the output, then run it.
+
+24
+00:00:57,093 --> 00:00:59,063
+Print seven plus eight gives fifteen.
+
+25
+00:00:59,433 --> 00:01:03,723
+But with quotes around it,
+Python prints the text, seven plus eight.
+
+26
+00:01:03,773 --> 00:01:07,543
+And the string seven, plus the string
+eight, joins them: seventy eight.
+
+27
+00:01:08,783 --> 00:01:10,153
+Next, find and fix.
+
+28
+00:01:10,553 --> 00:01:12,363
+Each program has one mistake.
+
+29
+00:01:12,713 --> 00:01:14,783
+A missing quote is a syntax error.
+
+30
+00:01:15,078 --> 00:01:17,408
+A capital P in print is a name error.
+
+31
+00:01:17,713 --> 00:01:20,783
+Write the error type,
+what is wrong, and the fixed line.
+
+32
+00:01:21,817 --> 00:01:23,967
+Struggling is not a waste of time.
+
+33
+00:01:24,192 --> 00:01:26,142
+The struggle is the learning itself.
+

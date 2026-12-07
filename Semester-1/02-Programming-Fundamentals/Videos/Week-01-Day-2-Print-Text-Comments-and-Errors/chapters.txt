@@ -1,0 +1,5 @@
+0:00 A letter from Python
+0:13 Print can do more
+0:41 Strings
+0:56 Comments
+1:06 Reading errors

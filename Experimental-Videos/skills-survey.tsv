@@ -1,0 +1,112 @@
+repo	stars?	voices	anims	needs_key
+0x68616F4C_auto-popsci		edge-tts	manim,ffmpeg	
+124zhe_xigua-msvideo-skill		edge-tts	ffmpeg	key
+Acorn2_frame-loom		elevenlabs,minimax,openai-tts,qwen-tts,volcengine/doubao	remotion,ffmpeg,ai-video-model	key
+Agentchengfeng_chengfeng-video-styles			gsap,three.js,canvas/puppeteer,ffmpeg	
+AlbertPine_vibe-knowledge-video-director			remotion,hyperframes	
+Ali-Aria_aria-animator		volcengine/doubao	remotion,gsap,three.js,canvas/puppeteer,ffmpeg,ai-video-model	key
+Alisa0808_vox-director		minimax	ffmpeg,ai-video-model	key
+AmadeusBio-ai_Molecular_Animation			p5,blender,ffmpeg	
+AmirMakir_papertalk		kokoro,elevenlabs	remotion,canvas/puppeteer,ffmpeg,ai-video-model	key
+AmitSubhash_3brown1blue		kokoro,elevenlabs,f5-tts,cosyvoice,chatterbox,vibevoice,qwen-tts,orpheus	remotion,manim,canvas/puppeteer,ffmpeg	key
+Anil-matcha_vox-ai-motion-graphics-generator		minimax	ffmpeg,ai-video-model	key
+Anil-matcha_zack-d-films-ai-video-generator		minimax	ffmpeg,ai-video-model	key
+Bajanpunkw_reverse-engineer-video		edge-tts	three.js,p5,blender,canvas/puppeteer,ffmpeg	
+Bruce-7_douyin-science-video		qwen-tts	remotion,three.js,p5,ffmpeg	
+BusyBee3333_animated-explainer-skills		elevenlabs	gsap	key
+GODGOD126_opus-5-5-86-styles-in-motion			remotion,hyperframes,manim,three.js,canvas/puppeteer,ffmpeg,ai-video-model	
+GTKottman_mortiflix-oss		elevenlabs,qwen-tts	remotion,three.js,lottie,blender,canvas/puppeteer,ffmpeg,ai-video-model	key
+HeyChengC_vibe-knowledge-film			remotion,canvas/puppeteer,ffmpeg	
+HeyChengC_wallstreet-explainer		edge-tts,volcengine/doubao	canvas/puppeteer,ffmpeg	
+Lunamos_paper2video		kokoro,edge-tts,elevenlabs,f5-tts,cosyvoice,fish-speech,index-tts,xtts/coqui,say(macOS)	remotion,canvas/puppeteer,ffmpeg	key
+Marwanenoudouar10_motion-explainer		elevenlabs,gemini-tts,say(macOS),volcengine/doubao	remotion,p5,canvas/puppeteer,ffmpeg,ai-video-model	key
+Matteoikarieth96_whiteboard-video-skill		elevenlabs,openai-tts,say(macOS)	canvas/puppeteer,ffmpeg	key
+Mng-dev-ai_explainer-video		edge-tts,piper,elevenlabs,xtts/coqui,openai-tts	gsap,canvas/puppeteer,ffmpeg	key
+Moh4696_cinematic-skill		piper,elevenlabs,say(macOS),espeak	three.js,ffmpeg	
+Mr-funny_hbg-douyin-code-explainer-video		edge-tts,qwen-tts	hyperframes,gsap,ffmpeg	key
+Nealsun1993_talk-workbench		elevenlabs	remotion,hyperframes,canvas/puppeteer,ffmpeg,ai-video-model	
+OnurGumus_codebase-video		kokoro,piper,elevenlabs,openai-tts,say(macOS),espeak,azure	canvas/puppeteer,ffmpeg,ai-video-model	key
+Phantomlau3674_voxstylehub-steven			remotion,ffmpeg	
+RohanRatwani_explainer-video-opus-5.5		kokoro	hyperframes,gsap,ffmpeg	
+SalimLouDev_whats-the-difference-shorts-skill		kokoro	remotion,ffmpeg,ai-video-model	
+Science-Prof-Robot_recursive-math-animator		elevenlabs,gemini-tts	remotion,manim,ffmpeg	key
+SpeedPainterOrg_explainer-video				key
+SunandBean_paper2video		kokoro,espeak	three.js,canvas/puppeteer,ffmpeg	key
+Tao-of-Sailing_rea-video-free			manim,canvas/puppeteer,ffmpeg	
+addsumtech_topic-to-video		edge-tts,elevenlabs,cartesia,minimax,openai-tts,say(macOS)	remotion,hyperframes,manim,gsap,three.js,p5,blender,canvas/puppeteer,ffmpeg,ai-video-model	key
+adithya-s-k_manim_skill			manim,ffmpeg	
+ahmdd4vd_MotionCraft			remotion,three.js,ffmpeg	key
+aijiduonadegou_Paper-Cut			hyperframes,gsap,ffmpeg	
+aliangSSS_aliang-knowledge-video			remotion,ffmpeg	
+alireza12t_foldline		kokoro,edge-tts,openai-tts,qwen-tts,say(macOS),volcengine/doubao	remotion,hyperframes,motion-canvas,gsap,three.js,p5,lottie,canvas/puppeteer,ffmpeg,ai-video-model	key
+arthurkatcher_explainer-video			remotion	
+bassimeledath_manimate			manim,ffmpeg	
+beriki770-ship-it_code-animations			remotion,hyperframes,canvas/puppeteer,ffmpeg	
+cclank_lanshu-html2video-skill			remotion	key
+centraltowerlabs_diagram-tour		piper	ffmpeg	
+chenjun198711_book-video-generator		edge-tts,gemini-tts,volcengine/doubao	ffmpeg	key
+chenyuxiaojin_cyxj-hyperframes		kokoro	remotion,hyperframes,motion-canvas,gsap,three.js,lottie,canvas/puppeteer,ffmpeg	
+chuspeeism_dashi-animationstyle			ffmpeg	
+coding-ax_docvideoer		edge-tts,say(macOS)	remotion,ffmpeg,ai-video-model	
+crawfordxx_paper-cut-video-skill		volcengine/doubao	remotion,ffmpeg	
+cymcymcymcym_notes-to-video		edge-tts,minimax,chatterbox,xtts/coqui,openai-tts	manim,ffmpeg	key
+davidalfasunarna_3d-engineering-video-claude-skills		elevenlabs	blender,ffmpeg,ai-video-model	key
+derek-zhuolin_motion-skill		elevenlabs	remotion,three.js,ffmpeg,ai-video-model	key
+dy-hashiqi_VibeDS-skill		volcengine/doubao	hyperframes,gsap,ffmpeg	
+ekomen77_erko-ai-video-engine		elevenlabs	canvas/puppeteer,ffmpeg	
+erimburak_claude-video-studio			three.js,blender,canvas/puppeteer,ffmpeg,ai-video-model	
+feicaiclub_knowledge-easy		openai-tts,qwen-tts	hyperframes,gsap,ffmpeg,ai-video-model	key
+fltman_infofilm		elevenlabs	remotion,ffmpeg	key
+generalizingai_claude-animated-documentary-skill		elevenlabs	remotion,ffmpeg,ai-video-model	key
+gnipbao_vibe-zhishi			hyperframes,gsap,canvas/puppeteer,ffmpeg,ai-video-model	
+gquthier_autonomous-sop-video		elevenlabs	hyperframes,gsap,ffmpeg	key
+haiderfarooq3_khan-explainer		kokoro,piper,elevenlabs,chatterbox,say(macOS),espeak	hyperframes,canvas/puppeteer,ffmpeg	key
+hdduytran_one-studio-skill		kokoro,chatterbox,xtts/coqui,openai-tts,say(macOS)	remotion,hyperframes,motion-canvas,gsap,three.js,p5,lottie,canvas/puppeteer,ffmpeg	key
+hi-nikola_hand-drawn-explainer-video-nikola		edge-tts,volcengine/doubao	hyperframes,gsap,p5,canvas/puppeteer,ffmpeg	key
+holy-templar_vox-animated-ad-mcp				
+howoneai_xiaolin-explainer-packaging		say(macOS)	remotion,blender,canvas/puppeteer,ffmpeg	
+iart-ai_explainer-video-skills			remotion,manim,gsap,three.js,canvas/puppeteer,ffmpeg	
+iart-ai_map-animation-skills			remotion,manim,canvas/puppeteer,ffmpeg	
+indieshade_video-director-workflow			remotion,hyperframes,gsap,three.js,lottie,canvas/puppeteer,ffmpeg	
+isabellagreco1997_script-to-video		kokoro	canvas/puppeteer,ffmpeg	key
+itwanger_chao-remotion		volcengine/doubao	remotion,ffmpeg,ai-video-model	key
+itwanger_one-minute-remotion		openai-tts,volcengine/doubao	remotion,manim,ffmpeg,ai-video-model	key
+itwanger_vibe-science		volcengine/doubao	remotion,manim,ffmpeg,ai-video-model	key
+jaredcassoutt_vox-editorial		kokoro,edge-tts,elevenlabs	remotion,ffmpeg	key
+jdrurka_explainer-skill		fish-speech	remotion,ffmpeg	key
+jinjin1_scenewright			remotion,ai-video-model	key
+jjietay_clayducation		kokoro,chatterbox,xtts/coqui	hyperframes,manim,three.js,p5,canvas/puppeteer,ffmpeg	
+kakaxi12_vox-director-codex		minimax	remotion,hyperframes,gsap,ffmpeg,ai-video-model	key
+kineticvideo_kinetic-skill		elevenlabs	canvas/puppeteer	key
+lewislf_claude-code-video-studio		edge-tts,piper,elevenlabs,index-tts	remotion,hyperframes,gsap,canvas/puppeteer,ffmpeg,ai-video-model	
+liuliu-66-create_ll-video-edit		volcengine/doubao	remotion,ffmpeg,ai-video-model	
+malachi-user_whiteboard-video		volcengine/doubao	p5,canvas/puppeteer,ffmpeg,ai-video-model	
+manoletre_explainer-video		kokoro,elevenlabs,say(macOS),espeak	remotion,manim,motion-canvas,three.js,blender,canvas/puppeteer,ffmpeg,ai-video-model	
+mathruffian-dot_claude-motion-explainer-images		kokoro,edge-tts	remotion,hyperframes,gsap,three.js,ffmpeg,ai-video-model	key
+mathruffian-dot_claude-motion-explainer-video		kokoro,edge-tts,minimax	remotion,hyperframes,gsap,three.js,ffmpeg,ai-video-model	key
+moguzbulbul_blueprint-animation				
+paullabs_espaco-em-codigo		elevenlabs,espeak	three.js,canvas/puppeteer,ffmpeg	key
+pjecuacion_script-to-video-skill			hyperframes,gsap,three.js,p5,ffmpeg	key
+prakhar2603_collage-skill		kokoro,elevenlabs	hyperframes,gsap,ffmpeg	key
+reedodev_explainer-studio		edge-tts,piper,xtts/coqui,say(macOS),azure	remotion,hyperframes,blender,ffmpeg	
+rocketmandrey_stickman-director			ffmpeg	
+runesleo_claude-video-kit		cosyvoice,fish-speech,index-tts,xtts/coqui,say(macOS),espeak	remotion,hyperframes,gsap,p5,canvas/puppeteer,ffmpeg,ai-video-model	key
+ryanmhildan_cartoon-3d-shorts		kokoro,piper,elevenlabs,espeak,volcengine/doubao	remotion,three.js,ffmpeg,ai-video-model	key
+sanskarprajapati_parallax-doc		kokoro,elevenlabs	hyperframes,gsap,ffmpeg	key
+santmun_video-vox		elevenlabs	remotion,ffmpeg,ai-video-model	
+sepi2p_research-explainer-skill		piper,openai-tts	hyperframes,manim,gsap,p5,canvas/puppeteer,ffmpeg	key
+shuyicc_MathLens		edge-tts	manim,ffmpeg	
+ssrajadh_paperview		kokoro	remotion,canvas/puppeteer,ffmpeg,ai-video-model	key
+sukai213_bilibili-ai-video		qwen-tts	ffmpeg	key
+sunxiayi_make-blender-education-video-skill		kokoro	blender,ffmpeg	
+syydaniel_juzu		openai-tts,qwen-tts,say(macOS)	three.js,canvas/puppeteer,ffmpeg	
+syydaniel_kazi		openai-tts,qwen-tts	remotion,three.js,ffmpeg	
+threerocks_sweety-statechart-video		minimax,cosyvoice,qwen-tts,say(macOS)	remotion,hyperframes,gsap,three.js,canvas/puppeteer,ffmpeg,ai-video-model	
+tmoody1973_pasteup			remotion,hyperframes,gsap,ffmpeg,ai-video-model	key
+undsky_doudou-remotion-whiteboard-skill			remotion,three.js	
+vakovalskii_nd-video-studio		kokoro,elevenlabs,qwen-tts	remotion,hyperframes,gsap,three.js,lottie,canvas/puppeteer,ffmpeg	key
+vibe-motion_remotion-code-motion-explainer			remotion,three.js,canvas/puppeteer,ai-video-model	
+vincentsch_explainroo		kokoro,elevenlabs,cartesia,minimax,espeak	blender,canvas/puppeteer,ffmpeg,ai-video-model	key
+wshuyi_remotion-video-skill		edge-tts,minimax	remotion,blender,ffmpeg	key
+z1fex_3D-Cartoon-Style-Animation-Claude-Skill		kokoro,elevenlabs	gsap,three.js,canvas/puppeteer,ffmpeg,ai-video-model	key
+znyupup_knowledge-explainer-skill			remotion,ffmpeg,ai-video-model	

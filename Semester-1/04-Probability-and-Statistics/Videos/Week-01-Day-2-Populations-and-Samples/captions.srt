@@ -1,0 +1,161 @@
+1
+00:00:00,350 --> 00:00:04,140
+Bibi does not drink the whole
+pot of lentils to check the salt.
+
+2
+00:00:04,400 --> 00:00:06,710
+She stirs it, and tastes one spoonful.
+
+3
+00:00:06,930 --> 00:00:10,340
+If she stirs well, one spoonful
+tells her about the whole pot.
+
+4
+00:00:10,650 --> 00:00:12,480
+That is the big idea of today.
+
+5
+00:00:13,583 --> 00:00:16,673
+The population is every
+case you want to know about.
+
+6
+00:00:16,933 --> 00:00:20,383
+The sample is the cases you
+actually collect data from.
+
+7
+00:00:20,578 --> 00:00:22,368
+A census asks every case.
+
+8
+00:00:22,683 --> 00:00:26,493
+A sample survey asks only some,
+which is cheaper and faster.
+
+9
+00:00:27,650 --> 00:00:30,240
+A number about the
+population is a parameter.
+
+10
+00:00:30,610 --> 00:00:32,900
+A number about the sample is a statistic.
+
+11
+00:00:33,320 --> 00:00:34,330
+Here is a trick.
+
+12
+00:00:34,695 --> 00:00:36,505
+Population goes with parameter.
+
+13
+00:00:37,060 --> 00:00:38,530
+Sample goes with statistic.
+
+14
+00:00:39,783 --> 00:00:40,473
+In statistics,
+
+15
+00:00:40,923 --> 00:00:42,993
+we stir the pot by choosing at random.
+
+16
+00:00:43,358 --> 00:00:45,948
+List every case,
+and give each one a number.
+
+17
+00:00:46,233 --> 00:00:48,923
+Then roll a die, or draw slips from a cup.
+
+18
+00:00:49,188 --> 00:00:52,618
+Nobody chooses,
+so nobody's opinion can creep in.
+
+19
+00:00:53,617 --> 00:00:55,127
+There are other ways to sample.
+
+20
+00:00:55,462 --> 00:00:57,492
+Systematic, every tenth customer.
+
+21
+00:00:57,977 --> 00:01:00,047
+Stratified, a few from each group.
+
+22
+00:01:00,322 --> 00:01:01,872
+Cluster, some whole villages.
+
+23
+00:01:02,362 --> 00:01:05,712
+And convenience, asking your friends,
+which is not fair.
+
+24
+00:01:06,750 --> 00:01:11,710
+Bias is a mistake in the method that
+pushes the answer the same wrong way every
+
+25
+00:01:11,710 --> 00:01:12,380
+time.
+
+26
+00:01:12,625 --> 00:01:14,235
+Nearly a hundred years ago,
+
+27
+00:01:14,525 --> 00:01:17,815
+an American magazine asked
+people from telephone books.
+
+28
+00:01:18,035 --> 00:01:20,065
+But only richer families had phones.
+
+29
+00:01:20,475 --> 00:01:22,545
+Two million answers, and still wrong.
+
+30
+00:01:22,855 --> 00:01:24,925
+A bigger sample does not fix bias.
+
+31
+00:01:26,083 --> 00:01:28,393
+The question itself can push the answer.
+
+32
+00:01:28,678 --> 00:01:31,228
+Should the beautiful old
+walnut tree be protected?
+
+33
+00:01:31,588 --> 00:01:33,898
+A fair question is short and neutral.
+
+34
+00:01:34,188 --> 00:01:36,438
+Should we save the tree, or cut it down?
+
+35
+00:01:37,483 --> 00:01:39,953
+A sample is a spoonful of the population.
+
+36
+00:01:40,388 --> 00:01:42,178
+Stir it by choosing at random.
+
+37
+00:01:42,543 --> 00:01:46,053
+And watch for bias,
+because a big sample can still be wrong.
+

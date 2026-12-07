@@ -1,0 +1,117 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.740
+Sir Rahim wrote one sentence on the board.
+
+00:00:03.020 --> 00:00:05.690
+A computer is very fast and very stupid.
+
+00:00:06.015 --> 00:00:08.365
+It can do a billion things in one second.
+
+00:00:08.640 --> 00:00:11.630
+But it does exactly what you say,
+not what you mean.
+
+00:00:12.683 --> 00:00:14.853
+A student said, put the tea in the cup.
+
+00:00:15.143 --> 00:00:18.173
+So Sir Rahim pushed the whole
+box of tea into the cup.
+
+00:00:18.438 --> 00:00:21.388
+Nobody said how much tea,
+or water, or boiling.
+
+00:00:21.813 --> 00:00:26.243
+A computer knows nothing, so you must
+give it every step, in the right order.
+
+00:00:27.217 --> 00:00:31.607
+A program is a list of instructions
+that tells a computer what to do.
+
+00:00:31.837 --> 00:00:35.907
+It says what input to take, what to
+do with it, and what output to give.
+
+00:00:36.983 --> 00:00:40.633
+An algorithm is a clear list
+of steps to solve a problem.
+
+00:00:40.923 --> 00:00:42.433
+It does not need a computer.
+
+00:00:42.843 --> 00:00:47.473
+Every morning, Baba puts one stone in
+his bag for each sheep that walks out.
+
+00:00:47.723 --> 00:00:51.593
+In the evening, he takes one stone
+out for each sheep that comes home.
+
+00:00:51.853 --> 00:00:54.423
+If the bag is empty,
+all the sheep are home.
+
+00:00:55.417 --> 00:00:57.507
+A good algorithm has four properties.
+
+00:00:57.887 --> 00:01:02.277
+It is clear, it is in order, it is
+complete, and it is finite, so it ends.
+
+00:01:03.350 --> 00:01:08.920
+Inside, a computer only understands
+machine code, long rows of ones and zeros.
+
+00:01:09.235 --> 00:01:11.825
+So we write in a high
+level language like Python,
+
+00:01:12.275 --> 00:01:13.785
+which looks a bit like English.
+
+00:01:14.160 --> 00:01:18.490
+Python is easy to read, it is free,
+and Google and NASA use it.
+
+00:01:19.450 --> 00:01:21.100
+Python uses an interpreter.
+
+00:01:21.555 --> 00:01:26.465
+It reads your code one line at a time,
+from top to bottom, and runs each line.
+
+00:01:26.725 --> 00:01:29.975
+If a line has a mistake,
+it stops and tells you where.
+
+00:01:31.017 --> 00:01:34.567
+In Thonny, you type print,
+then the text in brackets and quotes.
+
+00:01:34.967 --> 00:01:37.737
+Press F5, and the words
+appear in the Shell.
+
+00:01:38.032 --> 00:01:40.362
+The lines run in order, top to bottom.
+
+00:01:40.697 --> 00:01:41.927
+This is called sequence.
+
+00:01:43.150 --> 00:01:45.260
+A program is exact instructions,
+
+00:01:45.650 --> 00:01:48.240
+and an algorithm is the plan behind them.
+
+00:01:48.430 --> 00:01:51.280
+Plan the steps first,
+then write them in Python,
+
+00:01:51.670 --> 00:01:53.820
+and the computer will follow them exactly.
+

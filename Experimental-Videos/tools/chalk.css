@@ -1,0 +1,28 @@
+/* @theme chalk */
+@import 'default';
+section {
+  background: radial-gradient(ellipse at 30% 20%, #2f5a48 0%, #22443a 60%, #1b372f 100%);
+  color: #f2efe4;
+  font-family: 'Patrick Hand', 'Comic Neue', 'Segoe Print', 'Segoe UI', sans-serif;
+  font-size: 34px;
+  padding: 60px 80px;
+}
+h1, h2 { color: #f6d66b; font-weight: 700; }
+h1 { font-size: 64px; }
+h2 { font-size: 48px; border-bottom: 3px dashed rgba(246,214,107,.45); padding-bottom: 8px; }
+strong { color: #f6d66b; }
+em { color: #9fd3ff; font-style: normal; }
+code { background: #12261f; color: #b8f2c6; border-radius: 6px; padding: 2px 8px; }
+pre { background: #12261f; border-radius: 12px; border: 2px solid rgba(255,255,255,.25); }
+pre code { background: none; }
+table { border-collapse: collapse; font-size: 28px; }
+th { background: rgba(246,214,107,.18); color: #f6d66b; }
+th, td { border: 2px solid rgba(255,255,255,.3); padding: 8px 16px; }
+blockquote { border-left: 6px solid #f6d66b; color: #e6e1cf; padding-left: 20px; }
+section.lead { justify-content: center; text-align: center; }
+section.lead h1 { font-size: 80px; }
+footer { color: rgba(242,239,228,.55); font-size: 20px; }
+section::after { color: rgba(242,239,228,.55); font-size: 20px; }
+table tr, table td, table th { background: transparent !important; color: #f2efe4; }
+table th { background: rgba(246,214,107,.18) !important; color: #f6d66b; }
+table tr:nth-child(2n) td { background: rgba(255,255,255,.05) !important; }

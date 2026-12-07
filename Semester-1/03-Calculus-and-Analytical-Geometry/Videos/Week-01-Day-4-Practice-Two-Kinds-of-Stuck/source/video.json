@@ -1,0 +1,17 @@
+{
+  "title": "Calculus Practice: Two Kinds of Stuck",
+  "theme": "chalk",
+  "size": "16:9",
+  "voice": "af_heart",
+  "music": {
+    "volume": 0.35
+  },
+  "captions": true,
+  "defaults": "0.6",
+  "watermark": false,
+  "heard": {
+    "Zarak": [
+      "Zarek"
+    ]
+  }
+}

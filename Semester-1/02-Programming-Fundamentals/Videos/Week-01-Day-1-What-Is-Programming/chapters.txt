@@ -1,0 +1,4 @@
+0:00 Fast and stupid
+0:26 Program and algorithm
+1:03 Python
+1:30 Your first program

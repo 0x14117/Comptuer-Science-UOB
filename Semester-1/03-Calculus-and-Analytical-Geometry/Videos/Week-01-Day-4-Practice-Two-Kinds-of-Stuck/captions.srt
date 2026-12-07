@@ -1,0 +1,120 @@
+1
+00:00:00,350 --> 00:00:04,780
+On practice day, Zarak got stuck
+on problem eighteen, factorising.
+
+2
+00:00:05,080 --> 00:00:07,030
+Then Sana sat down next to him.
+
+3
+00:00:07,205 --> 00:00:08,795
+I am stuck too, she said.
+
+4
+00:00:09,025 --> 00:00:12,835
+She could do all the sums,
+but word problems made her head go white.
+
+5
+00:00:13,883 --> 00:00:14,873
+Problem ten.
+
+6
+00:00:15,238 --> 00:00:18,988
+Laila reads a third of her book on Monday,
+and a quarter on Tuesday.
+
+7
+00:00:19,448 --> 00:00:20,998
+Fifty pages are left.
+
+8
+00:00:21,343 --> 00:00:22,593
+How long is the book?
+
+9
+00:00:22,988 --> 00:00:25,298
+Zarak drew a long rectangle for the book.
+
+10
+00:00:25,553 --> 00:00:28,963
+He cut off a third, and a quarter,
+and shaded what was left.
+
+11
+00:00:30,017 --> 00:00:33,867
+One, minus a third,
+minus a quarter, is five twelfths.
+
+12
+00:00:33,917 --> 00:00:36,507
+So five twelfths of the
+book is fifty pages.
+
+13
+00:00:36,902 --> 00:00:38,612
+One twelfth is ten pages.
+
+14
+00:00:39,047 --> 00:00:41,977
+So the whole book is one
+hundred and twenty pages.
+
+15
+00:00:43,117 --> 00:00:45,127
+Then Sana looked at Zarak's problem.
+
+16
+00:00:45,417 --> 00:00:49,827
+Two numbers multiply to minus ten,
+so one is plus and one is minus.
+
+17
+00:00:50,207 --> 00:00:53,817
+They add to minus three,
+so the bigger one is the minus one.
+
+18
+00:00:54,072 --> 00:00:55,822
+Minus five and plus two.
+
+19
+00:00:56,097 --> 00:00:57,287
+Expand it to check.
+
+20
+00:00:57,662 --> 00:00:58,352
+It works.
+
+21
+00:00:59,550 --> 00:01:02,160
+Do the problems in order,
+from easy to hard.
+
+22
+00:01:02,470 --> 00:01:04,380
+Write every step on its own line.
+
+23
+00:01:04,665 --> 00:01:06,975
+Check where you can,
+by putting in a number.
+
+24
+00:01:07,260 --> 00:01:08,510
+Stuck for ten minutes?
+
+25
+00:01:08,880 --> 00:01:10,210
+Read only that hint.
+
+26
+00:01:11,250 --> 00:01:13,220
+Nobody is good at all of a subject.
+
+27
+00:01:13,695 --> 00:01:16,905
+Zarak was strong at drawing,
+and Sana was strong at signs.
+

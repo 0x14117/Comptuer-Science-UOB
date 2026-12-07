@@ -1,0 +1,6 @@
+0:00 A problem class
+0:15 The seventeen sheep
+0:36 Why it works
+0:55 Up 20, down 20
+1:15 The new sheep pen
+1:31 Factorising the field
