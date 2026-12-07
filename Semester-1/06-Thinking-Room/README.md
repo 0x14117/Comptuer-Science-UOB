@@ -4,7 +4,9 @@
 **Length:** 16 weeks, 5 days a week, **side by side** with your other five subjects (Week 1 here goes with Week 1 of ICT, Programming, Calculus, Statistics and English).
 **Time:** about **10 minutes** a day. Not more.
 
-> Your other subjects teach you **what** to think about: computers, code, numbers, data, words. The Thinking Room teaches you **how** to think. It asks questions that don't have easy answers, and it trains your mind to notice tricks, mistakes and hidden ideas. A good computer scientist is, first of all, a good thinker.
+> **Sheryaz, this subject is for you.** Your other subjects teach you **what** to think about: computers, code, numbers, data, words. The Thinking Room teaches you **how** to think. It asks questions that don't have easy answers, and it trains your mind to notice tricks, mistakes and hidden ideas. A good computer scientist is, first of all, a good thinker.
+>
+> Here we question **everything**: Are you awake right now, or dreaming? Could the whole world be a computer program, like in the film *The Matrix*? What is a mind? Who made the rules we all follow, and why do we follow them? Some days will twist your brain into a knot. That's the plan. The old word **philosophy** means "love of wisdom". By the end, we hope you'll love knowledge for its own sake, and go exploring on your own.
 
 ---
 
@@ -53,22 +55,24 @@ If one day takes you 20 minutes because you got interested, that's wonderful. If
 
 | Week | Day 1 🌌 Big question | Day 2 🔗 Logic | Day 3 🧩 Puzzle | Day 4 🔍 Clear thinking | Day 5 🤖 Tech and us | Status |
 |---|---|---|---|---|---|---|
-| [1](Week-01/) | Why ask why? | What is an argument? | The wolf, the goat and the grass | How do you know? | Can a machine think? | Ready |
-| [2](Week-02/) | Baba's axe (what stays the same?) | If ... then ... | The two water pots | Seeing what you want to see | Who owns your data? | Ready |
-| [3](Week-03/) | Are you your brain? | True or valid? | The truthful and the lying shepherd | The average that drowned | When software is wrong, who is to blame? | Ready |
-| [4](Week-04/) | Is a stone a number? | AND, OR, NOT | The heavy stone | One story is not data | The internet never forgets | Ready |
-| [5](Week-05/) | Does infinity exist? | The chicken's mistake | Rice on the chessboard | The planes that came back | Who chooses what you see? | Ready |
-| [6](Week-06/) | The race you can never win | Attack the idea, not the person | The handshake puzzle | The coin has no memory | Is copying stealing? | Ready |
-| [7](Week-07/) | The same river twice | Only two choices? | The tower of stones | Most accidents happen near home | Will machines take our jobs? | Ready |
-| [8](Week-08/) | Are you your marks? | Fallacy hunt | Think sideways | Why worry makes thinking worse | When nobody is watching | Ready |
-| [9](Week-09/) | The cave of shadows | Needed, or enough? | Three houses, three shepherds | The test that was wrong | Can a number be unfair? | Ready |
-| [10](Week-10/) | Do words shape thoughts? | What did you mean? | The secret message | Same fact, different feeling | Can you believe your eyes? | Ready |
-| [11](Week-11/) | What is "the best"? | Is it really like that? | Guess my number | Because everyone says so | The car that must choose | Ready |
-| [12](Week-12/) | I am because we are | When is it a heap? | The bridges of the river | Is "normal" normal? | Is the internet for everyone? | Ready |
-| [13](Week-13/) | If your memories were in the cloud | Too fast to the answer | The three caps | How sure are you? | Who owns knowledge? | Ready |
-| [14](Week-14/) | Why do we trust? | Can it be proved wrong? | The bag of false coins | The tricks of a scammer | Privacy or safety? | Ready |
-| [15](Week-15/) | This sentence is false | Together, but not because | The growing pattern | And then what? | Can a machine be creative? | Ready |
-| [16](Week-16/) | The life that asks questions | Build your own argument | The last puzzle trail | Changing your mind | Your own big question | Ready |
+| [1](Week-01/) | Are you dreaming right now? | What is an argument? | The wolf, the goat and the grass | How do you know anything? | Can a machine think? | Coming |
+| [2](Week-02/) | Baba's axe (are you still you?) | If ... then ... | The two water pots | Seeing what you want to see | Who owns your data? | Coming |
+| [3](Week-03/) | Is your red my red? | True or valid? | The truthful and the lying shepherd | The average that drowned | When software is wrong, who is to blame? | Coming |
+| [4](Week-04/) | Is the world made of numbers? | AND, OR, NOT | The heavy stone | One story is not data | The internet never forgets | Coming |
+| [5](Week-05/) | The hotel with no end | The chicken's mistake | Rice on the chessboard | The planes that came back | Who chooses what you see? | Coming |
+| [6](Week-06/) | The race you can never win | Attack the idea, not the person | The handshake puzzle | The coin has no memory | Is copying stealing? | Coming |
+| [7](Week-07/) | Are you free, or is it written? | Only two choices? | The tower of stones | Most accidents happen near home | Will machines take our jobs? | Coming |
+| [8](Week-08/) | Are you your marks? | Fallacy hunt | Think sideways | Why worry makes thinking worse | When nobody is watching | Coming |
+| [9](Week-09/) | The cave of shadows | Needed, or enough? | Three houses, three shepherds | The test that was wrong | Can a number be unfair? | Coming |
+| [10](Week-10/) | Do words shape thoughts? | What did you mean? | The secret message | Same fact, different feeling | Can you believe your eyes? | Coming |
+| [11](Week-11/) | Who made the rules? | Is it really like that? | Guess my number | Because everyone says so | The car that must choose | Coming |
+| [12](Week-12/) | I am because we are | When is it a heap? | The bridges of the river | Is "normal" normal? | Is the internet for everyone? | Coming |
+| [13](Week-13/) | Is the world a computer program? | Too fast to the answer | The three caps | How sure are you? | Who owns knowledge? | Coming |
+| [14](Week-14/) | The copy machine (which one is you?) | Can it be proved wrong? | The bag of false coins | The tricks of a scammer | Privacy or safety? | Coming |
+| [15](Week-15/) | This sentence is false | Together, but not because | The growing pattern | And then what? | Could a machine feel? | Coming |
+| [16](Week-16/) | The life that asks questions | Build your own argument | The last puzzle trail | Changing your mind | Your own big question | Coming |
+
+Every day also ends with **🔎 Go deeper**: one thing to search for if you want more. It's optional. But if a question grabs you, follow it. That's how real learning starts.
 
 ## F. Our story: the evening fire
 
@@ -80,4 +84,4 @@ The chapters are called "Thinking Room, Chapter N" (Week 1 is Chapters 1 to 5).
 
 ## G. A promise
 
-You don't have to agree with Baba, or with this book. You can disagree with anything here, **if you can give a reason**. That's the whole point.
+Sheryaz, you don't have to agree with Baba, or with this book. You can disagree with anything here, **if you can give a reason**. That's the whole point.
