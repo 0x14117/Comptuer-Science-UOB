@@ -27,3 +27,4 @@ Welcome, my friend. This is **your** course. Four years of Computer Science, one
 | 3 | [MTH1212 Calculus and Analytical Geometry](Semester-1/03-Calculus-and-Analytical-Geometry/) | **Complete**: all 16 weeks (midterm and final included) |
 | 4 | [ST1213 Probability and Statistics](Semester-1/04-Probability-and-Statistics/) | **Complete**: all 16 weeks (midterm and final included) |
 | 5 | [EN1317 Functional English](Semester-1/05-Functional-English/) | In progress: study it week by week alongside the other four |
+| + | [The Thinking Room](Semester-1/06-Thinking-Room/) (extra, 10 minutes a day) | In progress: philosophy, logic, puzzles and clear thinking, one small piece a day |
