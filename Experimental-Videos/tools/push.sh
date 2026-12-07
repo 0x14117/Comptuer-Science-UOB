@@ -8,5 +8,5 @@ git commit -q -m "$1
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01KUa9st4GtcW7mDVy2CZUKC" || { echo "nothing to commit"; exit 0; }
-for i in 1 2 3 4; do git push -q origin semester-1-start && break || sleep $((i*4)); done
+for i in 1 2 3 4; do git -c push.negotiate=true push -q origin semester-1-start && break || sleep $((i*4)); done
 git log --oneline -1
