@@ -1,0 +1,140 @@
+1
+00:00:00,350 --> 00:00:03,920
+In Chacha's computer shop,
+there was a new card on the counter.
+
+2
+00:00:04,245 --> 00:00:06,335
+Are you happy with our excellent service?
+
+3
+00:00:06,670 --> 00:00:07,860
+Tick yes or no.
+
+4
+00:00:08,175 --> 00:00:10,465
+After two weeks,
+there were forty one papers.
+
+5
+00:00:10,870 --> 00:00:12,560
+Forty yes, and one no.
+
+6
+00:00:12,860 --> 00:00:15,310
+Ninety eight percent happy, said Faheem.
+
+7
+00:00:16,357 --> 00:00:18,287
+Zarak thought about the four questions.
+
+8
+00:00:18,677 --> 00:00:19,527
+Who was asked?
+
+9
+00:00:19,947 --> 00:00:21,017
+How were they chosen?
+
+10
+00:00:21,457 --> 00:00:23,187
+What exactly was the question?
+
+11
+00:00:23,472 --> 00:00:25,002
+And who collected the answers?
+
+12
+00:00:26,150 --> 00:00:29,120
+Only customers who wanted to,
+filled in a paper.
+
+13
+00:00:29,460 --> 00:00:32,470
+And Chacha was standing right there,
+behind the counter.
+
+14
+00:00:32,815 --> 00:00:35,145
+The question itself
+said excellent service.
+
+15
+00:00:35,485 --> 00:00:38,485
+It is like asking Bibi's
+guests if they liked her food,
+
+16
+00:00:38,485 --> 00:00:40,875
+while she stands over them with the pot.
+
+17
+00:00:41,950 --> 00:00:45,200
+For today's practice,
+use two tests for kinds of data.
+
+18
+00:00:45,560 --> 00:00:46,770
+Can I average it?
+
+19
+00:00:47,045 --> 00:00:48,315
+Then it is numerical.
+
+20
+00:00:48,880 --> 00:00:50,690
+If not, it is categorical.
+
+21
+00:00:51,000 --> 00:00:52,190
+Counted or measured?
+
+22
+00:00:52,520 --> 00:00:55,390
+Counted is discrete,
+and measured is continuous.
+
+23
+00:00:56,550 --> 00:01:00,680
+Village A has sixty solar panels,
+and village B has twenty seven.
+
+24
+00:01:01,245 --> 00:01:02,575
+Village A has more.
+
+25
+00:01:02,875 --> 00:01:05,485
+But village A has two
+hundred and forty families,
+
+26
+00:01:05,955 --> 00:01:07,465
+and B has only ninety.
+
+27
+00:01:07,745 --> 00:01:08,635
+That is twenty five percent,
+
+28
+00:01:09,125 --> 00:01:10,315
+against thirty percent.
+
+29
+00:01:11,075 --> 00:01:12,585
+So B has the higher share.
+
+30
+00:01:13,170 --> 00:01:14,660
+Percentages are the fair way.
+
+31
+00:01:15,683 --> 00:01:18,673
+Ask the four questions,
+and compare with percentages.
+
+32
+00:01:19,258 --> 00:01:23,168
+The way you ask can decide the
+answer before anyone ticks a box.
+
