@@ -92,4 +92,4 @@ Fifteen weeks. This week you met sentences that eat themselves, separated "toget
 
 ## Notes (hard words explained)
 
-- **[N1] John Searle** (say *SURL*): an American philosopher, born 1932, famous for his work on the mind and language.
+- **[N1] John Searle** (say *SURL*): an American philosopher, famous for his work on the mind and language.
