@@ -32,7 +32,7 @@ Many free apps make money by collecting **data**[N1] about you: where you go, wh
 
 So who **owns** your data?
 
-- **The company says:** "You agreed! You clicked 'I accept' on our terms and conditions[N2]." (Did you read them? Nobody does. One study said reading all the terms you accept each year would take about **76 working days**.)
+- **The company says:** "You agreed! You clicked 'I accept' on our terms and conditions[N2]." (Did you read them? Almost nobody does. A study in America found that reading the privacy policies of all the websites one person visits in a year would take about **76 working days**.)
 - **Some people say:** "It's about **me**. It's mine, like my body or my diary. I should control it."
 - **Others say:** "Data is like footprints in the snow. Once you walk, anyone can see them."
 
