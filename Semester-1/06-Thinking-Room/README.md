@@ -70,7 +70,7 @@ If one day takes you 20 minutes because you got interested, that's wonderful. If
 | [13](Week-13/) | Is the world a computer program? | Too fast to the answer | The three caps | How sure are you? | Who owns knowledge? | Ready |
 | [14](Week-14/) | The copy machine (which one is you?) | Can it be proved wrong? | The bag of false coins | The tricks of a scammer | Privacy or safety? | Ready |
 | [15](Week-15/) | This sentence is false | Together, but not because | The growing pattern | And then what? | Could a machine feel? | Ready |
-| [16](Week-16/) | The life that asks questions | Build your own argument | The last puzzle trail | Changing your mind | Your own big question | Coming |
+| [16](Week-16/) | The life that asks questions | Build your own argument | The last puzzle trail | Changing your mind | Your own big question | Ready |
 
 Every day also ends with **🔎 Go deeper**: one thing to search for if you want more. It's optional. But if a question grabs you, follow it. That's how real learning starts.
 
