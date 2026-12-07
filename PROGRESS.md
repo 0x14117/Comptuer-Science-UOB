@@ -116,6 +116,29 @@ Update this after every Day 5 quiz.
 | 16 | Final test | | | |
 
 
+### The Thinking Room (extra, 10 minutes a day)
+
+No marks. Tick the week when you've done all 5 days and your week journal.
+
+| Week | All 5 days done? | Puzzle I liked most | Question I'm still thinking about |
+|---|---|---|---|
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+| 4 | | | |
+| 5 | | | |
+| 6 | | | |
+| 7 | | | |
+| 8 | | | |
+| 9 | | | |
+| 10 | | | |
+| 11 | | | |
+| 12 | | | |
+| 13 | | | |
+| 14 | | | |
+| 15 | | | |
+| 16 | | | |
+
 ## Projects finished
 
 | Project | Subject | Date |
